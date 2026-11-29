@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T12:37:43.310Z",
+  "generatedAt": "2026-11-29T19:20:43.404Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "c56fae38ba349750dbffb124eb3284f0711e85db",
             "event": "schedule",
-            "runStartedAt": "2026-11-28T12:40:10Z",
-            "lastUpdatedAt": "2026-11-28T12:41:27Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/46145807203",
+            "runStartedAt": "2026-11-29T12:54:51Z",
+            "lastUpdatedAt": "2026-11-29T12:56:08Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/46264711062",
             "isHead": true
           },
           {
@@ -433,9 +433,9 @@
             "headBranch": "main",
             "headSha": "e568f7a3bc6a6265499d3189afc72f2f3e2dbc1d",
             "event": "schedule",
-            "runStartedAt": "2026-11-28T12:45:57Z",
-            "lastUpdatedAt": "2026-11-28T12:46:44Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/46146273204",
+            "runStartedAt": "2026-11-29T13:00:31Z",
+            "lastUpdatedAt": "2026-11-29T13:00:44Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/46265170928",
             "isHead": true
           },
           {
@@ -849,12 +849,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9d0991437db3813f2b562af9c2054234ff3230b4",
+            "headSha": "dfa944b61df190cd9fbfa9f43247d5af4ee69a6c",
             "event": "schedule",
-            "runStartedAt": "2026-11-28T13:01:08Z",
-            "lastUpdatedAt": "2026-11-28T13:01:24Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46147494863",
-            "isHead": false
+            "runStartedAt": "2026-11-29T13:25:47Z",
+            "lastUpdatedAt": "2026-11-29T13:25:58Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46267409741",
+            "isHead": true
           }
         ]
       },
@@ -1601,9 +1601,9 @@
             "headBranch": "main",
             "headSha": "0cc371c7b6f45889f42a4e49df76fbd0359f62bf",
             "event": "schedule",
-            "runStartedAt": "2026-11-28T14:22:50Z",
-            "lastUpdatedAt": "2026-11-28T15:05:01Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/46154361050",
+            "runStartedAt": "2026-11-29T14:25:29Z",
+            "lastUpdatedAt": "2026-11-29T14:25:40Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/46272752817",
             "isHead": true
           }
         ]
@@ -1622,8 +1622,8 @@
             "owner": 3,
             "external": 0,
             "bot": 2,
-            "ownerReady": 0,
-            "ownerDraft": 3,
+            "ownerReady": 1,
+            "ownerDraft": 2,
             "draftUnknown": false
           }
         },
@@ -1687,9 +1687,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/679",
             "createdAt": "2026-11-26T23:54:30Z",
-            "updatedAt": "2026-11-29T06:19:06Z",
+            "updatedAt": "2026-11-29T14:01:46Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [],
             "milestone": null
           },
@@ -1734,7 +1734,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/654",
             "createdAt": "2026-11-12T00:50:30Z",
-            "updatedAt": "2026-11-26T23:54:37Z",
+            "updatedAt": "2026-11-29T13:56:13Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -3655,6 +3655,23 @@
       ]
     },
     {
+      "id": "work-maintainer-prs:centrs",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open maintainer PR (2 drafts excluded)",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
+      ]
+    },
+    {
       "id": "ci-run-not-head:centrs:Release",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -3706,24 +3723,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/45457099941"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=9d0991437db3813f2b562af9c2054234ff3230b4",
-        "repos.quickchr.ci.headSha=dfa944b61df190cd9fbfa9f43247d5af4ee69a6c"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/46147494863"
       ]
     },
     {

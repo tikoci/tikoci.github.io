@@ -1,21 +1,8 @@
 [
   {
-    "name": "fat-chr",
-    "description": "Builder for CHR images with UEFI support (testing)",
-    "stars": 65,
-    "language": "Shell",
-    "topics": [
-      "chr",
-      "routeros",
-      "uefi"
-    ],
-    "html_url": "https://github.com/tikoci/fat-chr",
-    "category": "virtualization"
-  },
-  {
     "name": "routeros-skills",
     "description": "Custom instruction SKILL.md for MikroTik RouterOS v7",
-    "stars": 98,
+    "stars": 99,
     "language": "Shell",
     "topics": [
       "claude",
@@ -32,6 +19,38 @@
     ],
     "html_url": "https://github.com/tikoci/routeros-skills",
     "category": "ai"
+  },
+  {
+    "name": "rosetta",
+    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
+    "stars": 58,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "bun",
+      "claude-code",
+      "copilot",
+      "mcp",
+      "mcp-server",
+      "mikrotik",
+      "routeros",
+      "typescript"
+    ],
+    "html_url": "https://github.com/tikoci/rosetta",
+    "category": "ai"
+  },
+  {
+    "name": "fat-chr",
+    "description": "Builder for CHR images with UEFI support (testing)",
+    "stars": 65,
+    "language": "Shell",
+    "topics": [
+      "chr",
+      "routeros",
+      "uefi"
+    ],
+    "html_url": "https://github.com/tikoci/fat-chr",
+    "category": "virtualization"
   },
   {
     "name": "mikropkl",
@@ -105,25 +124,6 @@
     ],
     "html_url": "https://github.com/tikoci/tzsp-sniff",
     "category": "dev-tools"
-  },
-  {
-    "name": "rosetta",
-    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
-    "stars": 57,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "bun",
-      "claude-code",
-      "copilot",
-      "mcp",
-      "mcp-server",
-      "mikrotik",
-      "routeros",
-      "typescript"
-    ],
-    "html_url": "https://github.com/tikoci/rosetta",
-    "category": "ai"
   },
   {
     "name": "centrs",
