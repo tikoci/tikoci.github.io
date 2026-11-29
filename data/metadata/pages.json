@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-11-22T12:00:31.893Z",
-  "attemptedAt": "2026-11-22T12:00:26.855Z",
+  "observedAt": "2026-11-29T12:37:57.640Z",
+  "attemptedAt": "2026-11-29T12:37:53.235Z",
   "error": null,
   "provenance": {
     "collector": "scripts/repo-github-pages.ts",

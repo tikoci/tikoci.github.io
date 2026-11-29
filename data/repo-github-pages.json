@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T12:00:31.893Z",
+  "generatedAt": "2026-11-29T12:37:57.640Z",
   "generatedBy": "scripts/repo-github-pages.ts (weekly/manual — bun run survey:pages)",
   "collection": {
     "mode": "manual",
@@ -95,9 +95,9 @@
         "probeFile": "/README.md"
       },
       "latestDeploy": {
-        "at": "2026-11-11T03:18:26Z",
+        "at": "2026-11-27T22:20:43Z",
         "ref": "main",
-        "sha": "037158b",
+        "sha": "ecaa6a8",
         "state": "success"
       }
     },
@@ -128,9 +128,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-16T22:46:22Z",
+        "at": "2026-11-26T23:29:20Z",
         "ref": "main",
-        "sha": "80a6f9f",
+        "sha": "0cc371c",
         "state": "success"
       },
       "plausible": {
@@ -380,9 +380,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-03T11:54:31Z",
+        "at": "2026-11-28T03:30:45Z",
         "ref": "(legacy build)",
-        "sha": "0e476ce",
+        "sha": "c56fae3",
         "state": "built"
       },
       "plausible": {
@@ -457,9 +457,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-22T11:59:34Z",
+        "at": "2026-11-29T12:37:12Z",
         "ref": "main",
-        "sha": "ac03376",
+        "sha": "84e7648",
         "state": "in_progress"
       },
       "plausible": {
