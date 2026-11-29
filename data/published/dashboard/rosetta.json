@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-11-28T20:58:52.889Z",
+  "generatedAt": "2026-11-29T02:10:26.947Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,23 +9,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 30,
-        "owner": 30,
+        "total": 37,
+        "owner": 37,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 31,
+      "fetched": 37,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,15 +33,99 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 255,
-        "title": "Lower table content floors for MikroTik's November manual rewrite",
+        "number": 262,
+        "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/255",
-        "createdAt": "2026-11-28T20:25:42Z",
-        "updatedAt": "2026-11-28T20:27:29Z",
-        "isPR": true,
-        "draft": false,
+        "url": "https://github.com/tikoci/rosetta/issues/262",
+        "createdAt": "2026-11-29T02:09:49Z",
+        "updatedAt": "2026-11-29T02:09:49Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 261,
+        "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/261",
+        "createdAt": "2026-11-29T02:05:47Z",
+        "updatedAt": "2026-11-29T02:05:47Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 260,
+        "title": "Surface restraml /app YAML schema as a related resource on /app docs",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/260",
+        "createdAt": "2026-11-29T01:52:17Z",
+        "updatedAt": "2026-11-29T01:52:17Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 259,
+        "title": "Docs alignment review: remove future-tense and stale claims across README, MANUAL, DESIGN and tool descriptions",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/259",
+        "createdAt": "2026-11-29T01:00:54Z",
+        "updatedAt": "2026-11-29T01:00:54Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 258,
+        "title": "Attach /hardware Quick Guides to their devices as documents",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/258",
+        "createdAt": "2026-11-29T01:00:36Z",
+        "updatedAt": "2026-11-29T01:00:36Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 257,
+        "title": "Property lookup: treat the CLI Reference as the primary property source as MikroTik retires manual property tables",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/257",
+        "createdAt": "2026-11-29T01:00:25Z",
+        "updatedAt": "2026-11-29T01:00:25Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 256,
+        "title": "Release workflow follow-ups from the 0.12.1 review: next-channel docs, prerelease republish target check",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/256",
+        "createdAt": "2026-11-29T00:54:06Z",
+        "updatedAt": "2026-11-29T01:01:01Z",
+        "isPR": false,
+        "draft": null,
         "labels": [],
         "milestone": null
       },
