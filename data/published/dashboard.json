@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T02:10:26.947Z",
+  "generatedAt": "2026-11-29T10:31:46.468Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -664,10 +664,10 @@
             "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "acd6566c090b9b8060a6bec849e8ad2ca8db5380",
-            "event": "workflow_dispatch",
-            "runStartedAt": "2026-11-28T12:46:18Z",
-            "lastUpdatedAt": "2026-11-28T12:46:31Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46146299792",
+            "event": "schedule",
+            "runStartedAt": "2026-11-29T06:04:28Z",
+            "lastUpdatedAt": "2026-11-29T06:04:40Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46231851959",
             "isHead": true
           }
         ]
@@ -1687,7 +1687,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/679",
             "createdAt": "2026-11-26T23:54:30Z",
-            "updatedAt": "2026-11-28T16:57:18Z",
+            "updatedAt": "2026-11-29T06:19:06Z",
             "isPR": true,
             "draft": true,
             "labels": [],

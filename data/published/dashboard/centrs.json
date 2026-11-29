@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-11-29T02:10:26.947Z",
+  "generatedAt": "2026-11-29T10:31:46.468Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -84,7 +84,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/679",
         "createdAt": "2026-11-26T23:54:30Z",
-        "updatedAt": "2026-11-28T16:57:18Z",
+        "updatedAt": "2026-11-29T06:19:06Z",
         "isPR": true,
         "draft": true,
         "labels": [],
