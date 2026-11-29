@@ -67,6 +67,7 @@ MIB
 mikropkl # declarative RouterOS VMs in Pkl, https://github.com/tikoci/mikropkl
 MikroTik
 mktemp
+mlag # MLAG, multi-chassis link aggregation (quickchr examples/mlag)
 MNDP # MikroTik Neighbor Discovery Protocol
 modelcontextprotocol # npm scope of the MCP SDK, @modelcontextprotocol/sdk
 MSYS
