@@ -174,6 +174,42 @@ a child script stubs quickchr with `mock.module` (one create rejects, one
 never settles) and puts a fake `pgrep` first on `PATH`. The test sends
 SIGINT twice and checks exit 130 and a `NOT REMOVED` line for each.
 
+## Signal the lab you started
+
+To try the handler by hand, signal the pid you launched, once the handler
+is installed:
+
+```sh
+bun lab.ts > lab.log 2>&1 & pid=$!   # the program itself, so $! is it
+echo "$pid" > lab.pid                # a later shell (a new agent tool call) reads it here
+for _ in $(seq 100); do grep -q '^ready' lab.log && break; sleep 0.1; done
+kill -INT "$pid"; wait "$pid"; echo "exit=$?"   # 130, after the cleanup lines
+```
+
+`$!` is the process only when the background job is that program: Bash
+runs `( cmd ) &` as `cmd`, but `( cmd; echo done ) &` stays a shell at
+`$!`, and a package script (`bun run lab`) starts the program as a child of
+another process. Wait for a line the lab prints after it installs the
+handler (`ready` above): SIGINT before that ends Bun with exit 130 and runs
+no cleanup.
+
+Finding the lab by name is a guess. An agent's command line runs in a
+shell (`bash -c '…'`) whose arguments contain everything on it, so
+`pgrep -f 'bun lab.ts'` in that command matches that shell, any `$(…)`
+subshell, and every run of the lab, in no order that tells them apart;
+`pkill -f` signals all of them. When there is no pid to use, list
+candidates with full arguments (`pgrep -af` with procps-ng on Linux;
+`pgrep -lf` on macOS and FreeBSD, where `-a` instead includes the
+tool's own ancestors), narrow with an anchored, escaped pattern
+(`'^bun lab\.ts( |$)'`), and check the one you signal belongs to this run.
+
+Reproduced with procps-ng 4.0.7, Bash 5.3 and Bun 1.4.5, with `lab.ts`
+registering a SIGINT handler, printing `ready`, then sleeping, all inside
+one agent tool call: the plain pattern returned four pids (the tool's
+shell, the `bash -c` shell, the lab, the `$(…)` subshell), the anchored one
+only the lab; SIGINT to `$!` after `ready` ran the handler; SIGINT straight
+after launch exited 130 with nothing logged.
+
 ## Undo a module mock
 
 ```ts

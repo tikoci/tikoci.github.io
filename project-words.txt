@@ -95,6 +95,7 @@ pids
 pipefail # bash set -o pipefail
 pkl # Apple's configuration language, used by mikropkl
 pmpm # part of a GHSA advisory id
+procps # procps-ng, Linux process tools (pgrep, pkill)
 PSScriptAnalyzer # PowerShell linter, https://github.com/PowerShell/PSScriptAnalyzer
 QGA # QEMU guest agent
 quickchr # CHR VMs under QEMU, https://github.com/tikoci/quickchr

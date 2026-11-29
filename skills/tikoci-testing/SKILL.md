@@ -217,14 +217,14 @@ re-download what the machine already has.
   anything left; a second signal exits at once, still naming every machine
   the run may have left, a create not yet settled included
   ([patterns](references/patterns.md)).
-- **Signal the process you started, not a match for its name.** Start it
-  as a single backgrounded command (`bun lab.ts > lab.log 2>&1 & pid=$!`)
-  and `kill -INT "$pid"`; a `( cmd; echo done )` group stays a shell, so
-  its `$!` is not the process. `pgrep -f` and `pkill -f` with a plain
-  pattern also match the shell running your own command line, which
-  contains the pattern, and the lowest pid, that shell, comes first.
-  Anchor the pattern (`'^bun lab.ts'`) and look with `pgrep -af` before
-  signalling.
+- **To test that handler, signal the process you started, not a match for
+  its name.** Launch the program that installs the handler directly
+  (`bun lab.ts`, not a package script, which runs it under a shell), keep
+  its `$!`, wait for a line it prints once the handler is in place, then
+  send SIGINT to that pid; a signal sent earlier ends it with exit 130 and
+  no cleanup. `pgrep -f` and `pkill -f` with a plain pattern also match the
+  shell running your own command line, which contains the pattern, and any
+  other run of the same lab ([patterns](references/patterns.md)).
 - **Short socket paths**: Unix sockets go under a short temp directory
   (`os.tmpdir()`), never deep in the checkout; the path limit is about 104 to
   108 bytes and some FUSE mounts do not support sockets.
