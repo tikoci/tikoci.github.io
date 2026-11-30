@@ -182,7 +182,9 @@ is installed:
 ```sh
 bun lab.ts > lab.log 2>&1 & pid=$!   # the program itself, so $! is it
 echo "$pid" > lab.pid                # a later shell (a new agent tool call) reads it here
-for _ in $(seq 100); do grep -q '^ready' lab.log && break; sleep 0.1; done
+ready=
+for _ in $(seq 100); do grep -q '^ready' lab.log && { ready=1; break; }; sleep 0.1; done
+if [ -z "$ready" ]; then echo "lab not ready after 10 s" >&2; kill "$pid"; exit 1; fi
 kill -INT "$pid"; wait "$pid"; echo "exit=$?"   # 130, after the cleanup lines
 ```
 
@@ -193,11 +195,14 @@ another process. Wait for a line the lab prints after it installs the
 handler (`ready` above): SIGINT before that ends Bun with exit 130 and runs
 no cleanup.
 
-Finding the lab by name is a guess. An agent's command line runs in a
-shell (`bash -c '…'`) whose arguments contain everything on it, so
-`pgrep -f 'bun lab.ts'` in that command matches that shell, any `$(…)`
-subshell, and every run of the lab, in no order that tells them apart;
-`pkill -f` signals all of them. When there is no pid to use, list
+Finding the lab by name is a guess. `pgrep -f 'bun lab.ts'` matches every
+run of the lab, in no order that tells them apart, and `pkill -f` signals
+all of them. On Linux (procps-ng) it also matches the agent's own shell:
+the command line runs in a shell (`bash -c '…'`) whose arguments contain
+everything on it, and pgrep leaves out only itself, so that shell and any
+`$(…)` subshell match too. macOS and FreeBSD leave out pgrep's ancestors
+unless `-a` is given, so there only other runs match. When there is no pid
+to use, list
 candidates with full arguments (`pgrep -af` with procps-ng on Linux;
 `pgrep -lf` on macOS and FreeBSD, where `-a` instead includes the
 tool's own ancestors), narrow with an anchored, escaped pattern

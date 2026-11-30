@@ -222,9 +222,10 @@ re-download what the machine already has.
   (`bun lab.ts`, not a package script, which runs it under a shell), keep
   its `$!`, wait for a line it prints once the handler is in place, then
   send SIGINT to that pid; a signal sent earlier ends it with exit 130 and
-  no cleanup. `pgrep -f` and `pkill -f` with a plain pattern also match the
-  shell running your own command line, which contains the pattern, and any
-  other run of the same lab ([patterns](references/patterns.md)).
+  no cleanup. `pgrep -f` and `pkill -f` with a plain pattern match any
+  other run of the same lab and, on Linux (procps-ng), also the shell
+  running your own command line, which contains the pattern
+  ([patterns](references/patterns.md)).
 - **Short socket paths**: Unix sockets go under a short temp directory
   (`os.tmpdir()`), never deep in the checkout; the path limit is about 104 to
   108 bytes and some FUSE mounts do not support sockets.
