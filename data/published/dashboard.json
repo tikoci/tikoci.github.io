@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T19:20:43.404Z",
+  "generatedAt": "2026-11-30T01:58:29.980Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4835
+    "rateLimitRemaining": 4803
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -862,29 +862,117 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 53,
-            "owner": 53,
+            "total": 57,
+            "owner": 57,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
+            "ownerReady": 1,
             "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 54,
+          "fetched": 59,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 337,
+            "title": "research(networking): ground TCP named-pair recovery after either endpoint restarts",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/337",
+            "createdAt": "2026-11-30T00:04:45Z",
+            "updatedAt": "2026-11-30T00:04:45Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "area:qemu",
+              "area:networking",
+              "P2",
+              "research",
+              "platform:windows"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 336,
+            "title": "networking: expose the named-socket lifecycle API to library consumers",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/336",
+            "createdAt": "2026-11-29T21:34:04Z",
+            "updatedAt": "2026-11-30T00:06:14Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:networking",
+              "area:library-api",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 335,
+            "title": "networking: NIC speed/duplex — RouterOS LACP needs full duplex, virtio-net leaves it unspecified",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/335",
+            "createdAt": "2026-11-29T21:33:58Z",
+            "updatedAt": "2026-11-30T00:19:56Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:qemu",
+              "area:networking",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 334,
+            "title": "networking: link state control (set_link) by port name, in the library and CLI",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/334",
+            "createdAt": "2026-11-29T21:33:52Z",
+            "updatedAt": "2026-11-30T00:06:11Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:networking",
+              "area:cli",
+              "area:library-api",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 333,
+            "title": "examples(mlag): MLAG switch pair and LACP-bonded hosts on socket links",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/333",
+            "createdAt": "2026-11-29T20:07:48Z",
+            "updatedAt": "2026-11-30T01:31:35Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 332,
             "title": "test(unit): port-block tests depend on live host ports and flake on CI (\"reserved blocks do not use up the live-probe budget\")",
@@ -972,84 +1060,6 @@
               "P3"
             ],
             "milestone": null
-          },
-          {
-            "number": 325,
-            "title": "research: provisioning through CHR's cloud-metadata path (SMBIOS vendor + 169.254.169.254)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/325",
-            "createdAt": "2026-11-27T08:36:45Z",
-            "updatedAt": "2026-11-27T09:08:28Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:provisioning",
-              "P3",
-              "research"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 323,
-            "title": "Read MikroTik.com license credentials from files: MIKROTIK_WEB_PASSWORD_FILE (+ _ACCOUNT_FILE, --license-password-file)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/323",
-            "createdAt": "2026-11-25T22:59:23Z",
-            "updatedAt": "2026-11-25T22:59:23Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 321,
-            "title": "console exec: the typed-ahead sentinel quits interactive RouterOS views ([Q quit…]), cutting the command short",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/321",
-            "createdAt": "2026-11-24T18:57:50Z",
-            "updatedAt": "2026-11-24T18:57:50Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:library-api",
-              "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 313,
-            "title": "fix(qemu): pin disks to fixed PCI slots so NIC changes don't rename them (#257)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/313",
-            "createdAt": "2026-11-23T17:09:12Z",
-            "updatedAt": "2026-11-23T20:45:37Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 306,
-            "title": "agents: review and adopt tikoci house conventions (AGENTS.md entry, CLAUDE.md import, instructions → skills)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/306",
-            "createdAt": "2026-11-21T18:06:40Z",
-            "updatedAt": "2026-11-21T18:06:40Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "documentation",
-              "area:docs",
-              "P3",
-              "needs-decision"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1057,8 +1067,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 53,
-        "totalPRs": 1,
+        "totalIssues": 57,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1612,8 +1622,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 20,
-            "owner": 20,
+            "total": 21,
+            "owner": 21,
             "external": 0,
             "bot": 0
           },
@@ -1628,13 +1638,30 @@
           }
         },
         "page": {
-          "fetched": 25,
+          "fetched": 26,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 683,
+            "title": "CI: record exact CHR boot counts by uploading quickchr's boot log",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/683",
+            "createdAt": "2026-11-29T21:22:22Z",
+            "updatedAt": "2026-11-29T21:22:22Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "QA",
+              "CI",
+              "provider-quickchr"
+            ],
+            "milestone": null
+          },
           {
             "number": 682,
             "title": "build(deps): bump the npm group with 4 updates",
@@ -1776,21 +1803,6 @@
               "proto-btest"
             ],
             "milestone": null
-          },
-          {
-            "number": 637,
-            "title": "docs: collect LYSS security rules as a future reference",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/637",
-            "createdAt": "2026-11-08T06:15:47Z",
-            "updatedAt": "2026-11-21T02:50:28Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [
-              "skip-review"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1798,7 +1810,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 20,
+        "totalIssues": 21,
         "totalPRs": 5,
         "truncated": false,
         "byLabel": {},
@@ -3669,6 +3681,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/centrs/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:quickchr",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: 1 open maintainer PR (1 draft excluded)",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.quickchr.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/pulls"
       ]
     },
     {

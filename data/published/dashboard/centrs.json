@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-11-29T19:20:43.404Z",
+  "generatedAt": "2026-11-30T01:58:29.980Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 20,
-        "owner": 20,
+        "total": 21,
+        "owner": 21,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,30 @@
       }
     },
     "page": {
-      "fetched": 25,
+      "fetched": 26,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 683,
+        "title": "CI: record exact CHR boot counts by uploading quickchr's boot log",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/683",
+        "createdAt": "2026-11-29T21:22:22Z",
+        "updatedAt": "2026-11-29T21:22:22Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "QA",
+          "CI",
+          "provider-quickchr"
+        ],
+        "milestone": null
+      },
       {
         "number": 682,
         "title": "build(deps): bump the npm group with 4 updates",
