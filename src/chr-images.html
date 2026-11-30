@@ -210,7 +210,7 @@
             </label>
             <label>
                 Type
-                <select id="type-select" title="QEMU: cross-platform emulation &amp; native virt. Apple: macOS Virtualization.framework via UTM (faster startup, fewer device options)" aria-label="Virtualization backend type">
+                <select id="type-select" title="QEMU: cross-platform emulation &amp; native virt. Apple: macOS Virtualization.framework via UTM, x86_64 on Intel Macs only" aria-label="Virtualization backend type">
                 </select>
             </label>
         </div>
@@ -319,7 +319,11 @@
                     The <code>qemu.sh</code> script auto-detects the best accelerator.</p>
                 <p><strong>Apple</strong> &mdash; Uses macOS <a href="https://docs.getutm.app/settings-apple/settings-apple/" target="_blank" rel="noopener">Virtualization.framework</a>
                     via UTM. Faster startup, but limited device support and macOS-only.
-                    Uses a third-party EFI-bootable CHR image from <a href="https://github.com/tikoci/fat-chr" target="_blank" rel="noopener">tikoci/fat-chr</a>.</p>
+                    Offered for x86_64 on Intel Macs only, with a third-party EFI-bootable CHR image from <a href="https://github.com/tikoci/fat-chr" target="_blank" rel="noopener">tikoci/fat-chr</a>.</p>
+                <p><small>There is no ARM64 Apple option. ARM64 CHR still runs 32-bit ARM code at boot, which
+                    Apple Silicon cannot execute, so Virtualization.framework cannot start it. On Apple Silicon use the
+                    aarch64 QEMU package, which runs under TCG emulation
+                    (<a href="https://github.com/tikoci/mikropkl/issues/13" target="_blank" rel="noopener">mikropkl#13</a>).</small></p>
                 <hr>
                 <header><strong>ROSE Variant</strong></header>
                 <p>The <code>rose.*</code> images are standard CHR plus 4&times;10 GB empty qcow2 disks
@@ -375,6 +379,23 @@
         const KNOWN_TYPES  = ['apple', 'qemu']
         const ARCH_LABELS  = { aarch64: 'aarch64 (ARM64)', x86_64: 'x86_64 (Intel/AMD)' }
         const TYPE_LABELS  = { qemu: 'QEMU', apple: 'Apple' }
+
+        // Combinations mikropkl still builds but that cannot boot. They are
+        // left out of the selector; landing on one (an old link, or switching
+        // arch) falls back to QEMU and shows the note.
+        const UNSUPPORTED = {
+            'aarch64.apple': {
+                label: 'Apple (won’t boot on ARM64)',
+                note: '<strong>Apple Virtualization can&rsquo;t boot ARM64 CHR</strong> &mdash; showing the QEMU package instead. '
+                    + 'ARM64 CHR images still start a 32-bit ARM (AArch32) <code>/init</code> and userspace. '
+                    + 'Apple Silicon has no AArch32 support, so UTM&rsquo;s Apple Virtualization backend cannot run them. '
+                    + 'The QEMU package works on any Mac: UTM and <code>qemu.sh</code> both use TCG emulation, which runs the 32-bit code. '
+                    + 'mikropkl still builds <code>chr.aarch64.apple</code> in case a future CHR fixes this. See '
+                    + '<a href="https://github.com/tikoci/mikropkl/issues/13" target="_blank" rel="noopener">mikropkl#13</a> and the '
+                    + '<a href="https://github.com/tikoci/quickchr/blob/main/docs/m4-hvf-arm64-investigation.md#root-cause-chain" target="_blank" rel="noopener">quickchr investigation</a>.'
+            }
+        }
+        function unsupported(arch, type) { return UNSUPPORTED[arch + '.' + type] }
 
         const VARIANT_INFO = {
             'chr': {
@@ -444,6 +465,7 @@
         let allReleases   = []
         let currentRelease = null
         let currentAssets  = []
+        let fallbackNote   = ''
 
         // --- DOM refs ---
         const versionEl      = document.getElementById('version-select')
@@ -486,6 +508,7 @@
             if (!currentRelease) return
             const version = versionFromTag(currentRelease.tag_name)
             currentAssets = extractAssetsFromBody(currentRelease.body, version)
+                .filter(a => !unsupported(a.arch, a.type))
 
             // Show release date
             if (currentRelease.published_at) {
@@ -522,6 +545,7 @@
         // --- Filter variants by current arch+type, with smart fallback ---
         function updateVariants() {
             let arch = archEl.value, type = typeEl.value
+            fallbackNote = unsupported(arch, type)?.note || ''
             let matching = currentAssets.filter(a => a.arch === arch && a.type === type)
 
             // Fallback: if no assets for this type, try the other type
@@ -554,6 +578,13 @@
                         matching = altMatching
                     }
                 }
+            }
+
+            // Mark types that cannot boot on the chosen arch
+            for (const o of typeEl.options) {
+                const u = unsupported(arch, o.value)
+                o.disabled = Boolean(u)
+                o.textContent = u ? u.label : (TYPE_LABELS[o.value] || o.value)
             }
 
             const variants = [...new Set(matching.map(a => a.variant))].sort()
@@ -646,9 +677,13 @@
         // --- Callouts ---
         function renderCallouts(asset) {
             let html = ''
+            if (fallbackNote) {
+                html += '<div class="callout warning"><small>' + fallbackNote + '</small></div>'
+            }
             if (asset.type === 'apple') {
                 html += '<div class="callout warning"><small>'
                     + '<strong>Apple Virtualization.framework</strong> &mdash; '
+                    + 'Intel Macs only: Apple Silicon cannot run x86_64 guests with this backend. '
                     + 'This image uses an EFI-bootable CHR disk from '
                     + '<a href="https://github.com/tikoci/fat-chr" target="_blank" rel="noopener">tikoci/fat-chr</a> '
                     + '(third-party build) to support UEFI boot required by Apple&rsquo;s virtualization framework. '

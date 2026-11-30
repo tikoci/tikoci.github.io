@@ -248,7 +248,7 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 repo: "fat-chr",
                 title: "fat-chr",
                 description:
-                    "Rebuilds RouterOS CHR <code>.raw</code> images into UEFI-bootable images using a FAT EFI partition &mdash; required for UTM, Apple Silicon, and UEFI-strict platforms.",
+                    "Rebuilds RouterOS CHR <code>.raw</code> images into UEFI-bootable images using a FAT EFI partition &mdash; needed for Apple Virtualization (UTM on Intel Macs) and other UEFI-strict platforms.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/fat-chr" },
                 ],
