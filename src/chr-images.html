@@ -386,16 +386,20 @@
         const UNSUPPORTED = {
             'aarch64.apple': {
                 label: 'Apple (won’t boot on ARM64)',
-                note: '<strong>Apple Virtualization can&rsquo;t boot ARM64 CHR</strong> &mdash; showing the QEMU package instead. '
+                note: '<strong>Apple Virtualization can&rsquo;t boot ARM64 CHR</strong> &mdash; showing a QEMU package instead. '
                     + 'ARM64 CHR images still start a 32-bit ARM (AArch32) <code>/init</code> and userspace. '
                     + 'Apple Silicon has no AArch32 support, so UTM&rsquo;s Apple Virtualization backend cannot run them. '
-                    + 'The QEMU package works on any Mac: UTM and <code>qemu.sh</code> both use TCG emulation, which runs the 32-bit code. '
+                    + 'The aarch64 QEMU package works on any Mac under TCG emulation, which runs the 32-bit code. '
                     + 'mikropkl still builds <code>chr.aarch64.apple</code> in case a future CHR fixes this. See '
                     + '<a href="https://github.com/tikoci/mikropkl/issues/13" target="_blank" rel="noopener">mikropkl#13</a> and the '
                     + '<a href="https://github.com/tikoci/quickchr/blob/main/docs/m4-hvf-arm64-investigation.md#root-cause-chain" target="_blank" rel="noopener">quickchr investigation</a>.'
             }
         }
         function unsupported(arch, type) { return UNSUPPORTED[arch + '.' + type] }
+
+        // mikropkl#12: qemu.sh in aarch64 bundles published before this date
+        // picks HVF on Apple Silicon, which cannot boot ARM64 CHR.
+        const ARM64_TCG_SCRIPT_SINCE = '2026-07-25'
 
         const VARIANT_INFO = {
             'chr': {
@@ -466,6 +470,7 @@
         let currentRelease = null
         let currentAssets  = []
         let fallbackNote   = ''
+        let requestedNote  = ''  // set by init for a link to an unsupported combination
 
         // --- DOM refs ---
         const versionEl      = document.getElementById('version-select')
@@ -545,7 +550,8 @@
         // --- Filter variants by current arch+type, with smart fallback ---
         function updateVariants() {
             let arch = archEl.value, type = typeEl.value
-            fallbackNote = unsupported(arch, type)?.note || ''
+            fallbackNote = requestedNote || unsupported(arch, type)?.note || ''
+            requestedNote = ''
             let matching = currentAssets.filter(a => a.arch === arch && a.type === type)
 
             // Fallback: if no assets for this type, try the other type
@@ -775,6 +781,9 @@
 
         function buildQemuInstructions(plat, asset, dlUrl, dirname, version) {
             let h = ''
+            const forceTcg = plat === 'mac' && asset.arch === 'aarch64'
+                && (currentRelease.published_at || '') < ARM64_TCG_SCRIPT_SINCE
+            const run = forceTcg ? 'QEMU_ACCEL=tcg ./qemu.sh' : './qemu.sh'
 
             // Install QEMU
             if (plat === 'mac') {
@@ -817,13 +826,18 @@
                 + '  ' + escapeHtml(dlUrl) + '\n'
                 + 'unzip ' + escapeHtml(asset.filename) + '\n'
                 + 'cd ' + escapeHtml(dirname) + '\n'
-                + './qemu.sh</code></pre>'
-                + '<p>Default login: <strong>admin</strong> with empty password (press Enter). '
+                + run + '</code></pre>'
+            if (forceTcg) {
+                h += '<p><small>This older bundle&rsquo;s <code>qemu.sh</code> picks HVF on Apple Silicon, '
+                    + 'which cannot boot ARM64 CHR. <code>QEMU_ACCEL=tcg</code> forces TCG emulation; '
+                    + 'bundles published since ' + ARM64_TCG_SCRIPT_SINCE + ' do this themselves.</small></p>'
+            }
+            h += '<p>Default login: <strong>admin</strong> with empty password (press Enter). '
                 + 'Type <kbd>/quit</kbd> to exit, or press <kbd>Ctrl-A</kbd> then <kbd>X</kbd>.</p>'
 
             // Background mode
             h += '<h4>Background Mode</h4>'
-                + '<pre><code>./qemu.sh --background</code></pre>'
+                + '<pre><code>' + run + ' --background</code></pre>'
                 + '<p>Connect to serial console:</p>'
                 + '<pre><code>socat - UNIX-CONNECT:/tmp/qemu-'
                 + escapeHtml(dirname.replace(/\.utm$/, ''))
@@ -836,9 +850,9 @@
                     + '(requires <code>sudo</code>):</p>'
                     + '<pre><code>'
                     + '# Shared NAT network:\n'
-                    + 'sudo ./qemu.sh --shared\n\n'
+                    + 'sudo ' + run + ' --shared\n\n'
                     + '# Bridge to physical interface (full LAN access):\n'
-                    + 'sudo ./qemu.sh --bridge en0</code></pre>'
+                    + 'sudo ' + run + ' --bridge en0</code></pre>'
                     + '<p><small>The VM gets its own IP &mdash; access RouterOS directly, '
                     + 'no port forwarding needed. Great for testing DHCP, OSPF, or BGP.</small></p>'
             }
@@ -1002,11 +1016,16 @@
             versionEl.value = targetTag
             selectRelease(targetTag)
 
-            // Override from query params
+            // Override from query params. A link to an unsupported combination
+            // gets its note even when this release's options no longer list it.
+            const blocked = unsupported(params.arch, params.type)
             if (params.arch && [...archEl.options].some(o => o.value === params.arch)) {
                 archEl.value = params.arch
             }
-            if (params.type && [...typeEl.options].some(o => o.value === params.type)) {
+            if (blocked) {
+                requestedNote = blocked.note
+                if ([...typeEl.options].some(o => o.value === 'qemu')) typeEl.value = 'qemu'
+            } else if (params.type && [...typeEl.options].some(o => o.value === params.type)) {
                 typeEl.value = params.type
             }
             updateVariants()  // re-filter after arch/type overrides
@@ -1023,6 +1042,7 @@
                 methodEl.value = params.method
             }
             renderInstructions()
+            syncQueryParams()  // keep os/method overrides in the rewritten URL
 
             plausible('CHR Page Load', { props: { version: versionFromTag(targetTag), platform: hostPlatform } })
         }
