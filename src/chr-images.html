@@ -323,7 +323,8 @@
                 <p><small>There is no ARM64 Apple option. ARM64 CHR still runs 32-bit ARM code at boot, which
                     Apple Silicon cannot execute, so Virtualization.framework cannot start it. On Apple Silicon use the
                     aarch64 QEMU package, which runs under TCG emulation
-                    (<a href="https://github.com/tikoci/mikropkl/issues/13" target="_blank" rel="noopener">mikropkl#13</a>).</small></p>
+                    (<a href="https://github.com/tikoci/mikropkl/issues/13" target="_blank" rel="noopener">mikropkl#13</a>;
+                    <a href="https://github.com/tikoci/quickchr/blob/main/docs/m4-hvf-arm64-investigation.md#root-cause-chain" target="_blank" rel="noopener">root cause</a>).</small></p>
                 <hr>
                 <header><strong>ROSE Variant</strong></header>
                 <p>The <code>rose.*</code> images are standard CHR plus 4&times;10 GB empty qcow2 disks
@@ -397,9 +398,24 @@
         }
         function unsupported(arch, type) { return UNSUPPORTED[arch + '.' + type] }
 
-        // mikropkl#12: qemu.sh in aarch64 bundles published before this date
-        // picks HVF on Apple Silicon, which cannot boot ARM64 CHR.
+        // mikropkl#12: qemu.sh in aarch64 bundles from before this date picks
+        // HVF on Apple Silicon, which cannot boot ARM64 CHR. mikropkl's
+        // refresh-scripts workflow re-uploads older bundles with a current
+        // qemu.sh and notes the date in the release body.
         const ARM64_TCG_SCRIPT_SINCE = '2026-07-25'
+        function scriptDate(release) {
+            let d = (release.published_at || '').slice(0, 10)
+            const re = /QEMU launch scripts refreshed\*\* (\d{4}-\d{2}-\d{2})/g
+            let m
+            while ((m = re.exec(release.body || '')) !== null) if (m[1] > d) d = m[1]
+            return d
+        }
+        // The launch command for the QEMU CLI steps
+        function qemuRun(plat, asset) {
+            const forceTcg = plat === 'mac' && asset.arch === 'aarch64'
+                && scriptDate(currentRelease) < ARM64_TCG_SCRIPT_SINCE
+            return forceTcg ? 'QEMU_ACCEL=tcg,tb-size=256 ./qemu.sh' : './qemu.sh'
+        }
 
         const VARIANT_INFO = {
             'chr': {
@@ -471,6 +487,7 @@
         let currentAssets  = []
         let fallbackNote   = ''
         let requestedNote  = ''  // set by init for a link to an unsupported combination
+        let blockedLink    = null  // that link's arch/type, kept in the URL when nothing replaces it
 
         // --- DOM refs ---
         const versionEl      = document.getElementById('version-select')
@@ -668,7 +685,14 @@
 
         function syncQueryParams() {
             const asset = getSelectedAsset()
-            if (!asset) return
+            if (!asset) {
+                // Keep an unsupported link as given, so a reload shows its note
+                // again instead of an earlier default such as Intel Apple
+                if (blockedLink && currentRelease) {
+                    writeQueryParams({ v: versionFromTag(currentRelease.tag_name), ...blockedLink })
+                }
+                return
+            }
             const params = {
                 v: asset.version,
                 arch: asset.arch,
@@ -775,7 +799,7 @@
                     + '# Open WebFig in browser\n'
                     + 'open http://localhost:9180/'
                     + '</code></pre>'
-                    + '<p><small>Change the port with <code>./qemu.sh --port 8080</code></small></p>'
+                    + '<p><small>Change the port with <code>' + qemuRun(plat, asset) + ' --port 8080</code></small></p>'
             }
 
             instructionsEl.innerHTML = html
@@ -783,9 +807,8 @@
 
         function buildQemuInstructions(plat, asset, dlUrl, dirname, version) {
             let h = ''
-            const forceTcg = plat === 'mac' && asset.arch === 'aarch64'
-                && (currentRelease.published_at || '') < ARM64_TCG_SCRIPT_SINCE
-            const run = forceTcg ? 'QEMU_ACCEL=tcg ./qemu.sh' : './qemu.sh'
+            const run = qemuRun(plat, asset)
+            const forceTcg = run !== './qemu.sh'
 
             // Install QEMU
             if (plat === 'mac') {
@@ -831,8 +854,8 @@
                 + run + '</code></pre>'
             if (forceTcg) {
                 h += '<p><small>This older bundle&rsquo;s <code>qemu.sh</code> picks HVF on Apple Silicon, '
-                    + 'which cannot boot ARM64 CHR. <code>QEMU_ACCEL=tcg</code> forces TCG emulation; '
-                    + 'bundles published since ' + ARM64_TCG_SCRIPT_SINCE + ' do this themselves.</small></p>'
+                    + 'which cannot boot ARM64 CHR. <code>QEMU_ACCEL</code> forces TCG emulation; '
+                    + 'bundles built or refreshed since ' + ARM64_TCG_SCRIPT_SINCE + ' do this themselves.</small></p>'
             }
             h += '<p>Default login: <strong>admin</strong> with empty password (press Enter). '
                 + 'Type <kbd>/quit</kbd> to exit, or press <kbd>Ctrl-A</kbd> then <kbd>X</kbd>.</p>'
@@ -1026,7 +1049,9 @@
             }
             if (blocked) {
                 requestedNote = blocked.note
-                if ([...typeEl.options].some(o => o.value === 'qemu')) typeEl.value = 'qemu'
+                blockedLink = { arch: params.arch, type: params.type }
+                // No QEMU package: select nothing rather than the Intel-only Apple one
+                typeEl.value = [...typeEl.options].some(o => o.value === 'qemu') ? 'qemu' : ''
             } else if (params.type && [...typeEl.options].some(o => o.value === params.type)) {
                 typeEl.value = params.type
             }
