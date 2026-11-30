@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-11-30T01:58:29.980Z",
+  "generatedAt": "2026-11-30T11:44:14.484Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,8 +72,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 57,
-        "owner": 57,
+        "total": 59,
+        "owner": 59,
         "external": 0,
         "bot": 0
       },
@@ -88,13 +88,62 @@
       }
     },
     "page": {
-      "fetched": 59,
+      "fetched": 61,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 340,
+        "title": "feat(network): per-NIC speed and duplex (#335)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/340",
+        "createdAt": "2026-11-30T02:25:53Z",
+        "updatedAt": "2026-11-30T03:44:32Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 339,
+        "title": "research(networking): link impairment (delay, loss) on quickchr links without netem",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/339",
+        "createdAt": "2026-11-30T01:58:56Z",
+        "updatedAt": "2026-11-30T01:58:56Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:qemu",
+          "area:networking",
+          "P3",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 338,
+        "title": "networking: per-link packet capture (QEMU filter-dump) as a first-class option",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/338",
+        "createdAt": "2026-11-30T01:58:46Z",
+        "updatedAt": "2026-11-30T01:58:46Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:qemu",
+          "area:networking",
+          "P3"
+        ],
+        "milestone": null
+      },
       {
         "number": 337,
         "title": "research(networking): ground TCP named-pair recovery after either endpoint restarts",
@@ -140,7 +189,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/335",
         "createdAt": "2026-11-29T21:33:58Z",
-        "updatedAt": "2026-11-30T00:19:56Z",
+        "updatedAt": "2026-11-30T02:57:15Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -168,19 +217,6 @@
           "area:library-api",
           "P3"
         ],
-        "milestone": null
-      },
-      {
-        "number": 333,
-        "title": "examples(mlag): MLAG switch pair and LACP-bonded hosts on socket links",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/333",
-        "createdAt": "2026-11-29T20:07:48Z",
-        "updatedAt": "2026-11-30T01:31:35Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       },
       {

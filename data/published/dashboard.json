@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T01:58:29.980Z",
+  "generatedAt": "2026-11-30T11:44:14.484Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4803
+    "rateLimitRemaining": 4835
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -665,9 +665,9 @@
             "headBranch": "main",
             "headSha": "acd6566c090b9b8060a6bec849e8ad2ca8db5380",
             "event": "schedule",
-            "runStartedAt": "2026-11-29T06:04:28Z",
-            "lastUpdatedAt": "2026-11-29T06:04:40Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46231851959",
+            "runStartedAt": "2026-11-30T06:45:22Z",
+            "lastUpdatedAt": "2026-11-30T06:45:35Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46368608226",
             "isHead": true
           }
         ]
@@ -802,8 +802,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "dfa944b61df190cd9fbfa9f43247d5af4ee69a6c",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/dfa944b61df190cd9fbfa9f43247d5af4ee69a6c",
+        "headSha": "d6466ff03600c534ee72baa121f521fcc31f2929",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/d6466ff03600c534ee72baa121f521fcc31f2929",
         "workflows": [
           {
             "configured": "CI",
@@ -815,11 +815,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "dfa944b61df190cd9fbfa9f43247d5af4ee69a6c",
+            "headSha": "d6466ff03600c534ee72baa121f521fcc31f2929",
             "event": "push",
-            "runStartedAt": "2026-11-28T14:54:27Z",
-            "lastUpdatedAt": "2026-11-28T14:57:38Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46157052161",
+            "runStartedAt": "2026-11-30T01:59:24Z",
+            "lastUpdatedAt": "2026-11-30T02:02:28Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46338089817",
             "isHead": true
           },
           {
@@ -854,7 +854,7 @@
             "runStartedAt": "2026-11-29T13:25:47Z",
             "lastUpdatedAt": "2026-11-29T13:25:58Z",
             "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46267409741",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -862,8 +862,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 57,
-            "owner": 57,
+            "total": 59,
+            "owner": 59,
             "external": 0,
             "bot": 0
           },
@@ -878,13 +878,62 @@
           }
         },
         "page": {
-          "fetched": 59,
+          "fetched": 61,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 340,
+            "title": "feat(network): per-NIC speed and duplex (#335)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/340",
+            "createdAt": "2026-11-30T02:25:53Z",
+            "updatedAt": "2026-11-30T03:44:32Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 339,
+            "title": "research(networking): link impairment (delay, loss) on quickchr links without netem",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/339",
+            "createdAt": "2026-11-30T01:58:56Z",
+            "updatedAt": "2026-11-30T01:58:56Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:qemu",
+              "area:networking",
+              "P3",
+              "research"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 338,
+            "title": "networking: per-link packet capture (QEMU filter-dump) as a first-class option",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/338",
+            "createdAt": "2026-11-30T01:58:46Z",
+            "updatedAt": "2026-11-30T01:58:46Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:qemu",
+              "area:networking",
+              "P3"
+            ],
+            "milestone": null
+          },
           {
             "number": 337,
             "title": "research(networking): ground TCP named-pair recovery after either endpoint restarts",
@@ -930,7 +979,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/335",
             "createdAt": "2026-11-29T21:33:58Z",
-            "updatedAt": "2026-11-30T00:19:56Z",
+            "updatedAt": "2026-11-30T02:57:15Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -958,19 +1007,6 @@
               "area:library-api",
               "P3"
             ],
-            "milestone": null
-          },
-          {
-            "number": 333,
-            "title": "examples(mlag): MLAG switch pair and LACP-bonded hosts on socket links",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/333",
-            "createdAt": "2026-11-29T20:07:48Z",
-            "updatedAt": "2026-11-30T01:31:35Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
             "milestone": null
           },
           {
@@ -1025,41 +1061,6 @@
               "research"
             ],
             "milestone": null
-          },
-          {
-            "number": 328,
-            "title": "Research: UEFI boot for x86 CHR on Apple Silicon (SeaBIOS vs fat-chr/OVMF under cross-arch TCG)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/328",
-            "createdAt": "2026-11-27T09:25:05Z",
-            "updatedAt": "2026-11-27T09:25:05Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:qemu",
-              "P4",
-              "research",
-              "platform:mac"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 327,
-            "title": "Disable firmware network boot (iPXE ROM / EDK2 PXE) by default; opt-in flag",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/327",
-            "createdAt": "2026-11-27T09:24:48Z",
-            "updatedAt": "2026-11-27T22:58:57Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:qemu",
-              "P3"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1067,7 +1068,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 57,
+        "totalIssues": 59,
         "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
@@ -1622,8 +1623,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 21,
-            "owner": 21,
+            "total": 22,
+            "owner": 22,
             "external": 0,
             "bot": 0
           },
@@ -1638,13 +1639,29 @@
           }
         },
         "page": {
-          "fetched": 26,
+          "fetched": 27,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 684,
+            "title": "native-api: use RouterOS .json replies (7.26beta7+) as a parsing test oracle",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/684",
+            "createdAt": "2026-11-30T03:32:15Z",
+            "updatedAt": "2026-11-30T04:13:13Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "proto-native-api"
+            ],
+            "milestone": null
+          },
           {
             "number": 683,
             "title": "CI: record exact CHR boot counts by uploading quickchr's boot log",
@@ -1786,23 +1803,6 @@
               "proto-btest"
             ],
             "milestone": null
-          },
-          {
-            "number": 652,
-            "title": "btest UDP: feedback-paced transmit is capped near 900 pps (~7 Mbps at 1000 B)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/652",
-            "createdAt": "2026-11-12T00:15:28Z",
-            "updatedAt": "2026-11-12T00:15:28Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-btest",
-              "proto-btest"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1810,7 +1810,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 21,
+        "totalIssues": 22,
         "totalPRs": 5,
         "truncated": false,
         "byLabel": {},
@@ -2037,7 +2037,7 @@
             "headSha": "e89ece92b29b5dffef344efe7b66cab6aa6d7875",
             "event": "workflow_dispatch",
             "runStartedAt": "2026-04-25T04:40:32Z",
-            "lastUpdatedAt": "2026-04-25T04:43:29Z",
+            "lastUpdatedAt": "2026-11-30T05:22:15Z",
             "lastUrl": "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315",
             "isHead": false
           }
@@ -3748,10 +3748,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7",
-        "repos.quickchr.ci.headSha=dfa944b61df190cd9fbfa9f43247d5af4ee69a6c"
+        "repos.quickchr.ci.headSha=d6466ff03600c534ee72baa121f521fcc31f2929"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/45457099941"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=dfa944b61df190cd9fbfa9f43247d5af4ee69a6c",
+        "repos.quickchr.ci.headSha=d6466ff03600c534ee72baa121f521fcc31f2929"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions/runs/46267409741"
       ]
     },
     {

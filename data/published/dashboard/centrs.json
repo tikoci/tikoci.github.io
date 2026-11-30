@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-11-30T01:58:29.980Z",
+  "generatedAt": "2026-11-30T11:44:14.484Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 21,
-        "owner": 21,
+        "total": 22,
+        "owner": 22,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,29 @@
       }
     },
     "page": {
-      "fetched": 26,
+      "fetched": 27,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 684,
+        "title": "native-api: use RouterOS .json replies (7.26beta7+) as a parsing test oracle",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/684",
+        "createdAt": "2026-11-30T03:32:15Z",
+        "updatedAt": "2026-11-30T04:13:13Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "proto-native-api"
+        ],
+        "milestone": null
+      },
       {
         "number": 683,
         "title": "CI: record exact CHR boot counts by uploading quickchr's boot log",
