@@ -180,12 +180,17 @@ To try the handler by hand, signal the pid you launched, once the handler
 is installed:
 
 ```sh
-bun lab.ts > lab.log 2>&1 & pid=$!   # the program itself, so $! is it
-echo "$pid" > lab.pid                # a later shell (a new agent tool call) reads it here
+run=$(mktemp -d); echo "run files: $run"   # per run, so two runs never share them
+bun lab.ts > "$run/lab.log" 2>&1 & pid=$!   # the program itself, so $! is it
+echo "$pid" > "$run/lab.pid"                # a later shell (a new agent tool call) reads it here
 ready=
-for _ in $(seq 100); do grep -q '^ready' lab.log && { ready=1; break; }; sleep 0.1; done
-if [ -z "$ready" ]; then echo "lab not ready after 10 s" >&2; kill "$pid"; exit 1; fi
-kill -INT "$pid"; wait "$pid"; echo "exit=$?"   # 130, after the cleanup lines
+for _ in $(seq 100); do grep -qs '^ready' "$run/lab.log" && { ready=1; break; }; sleep 0.1; done
+if [ -z "$ready" ]; then
+  echo "lab not ready after 10 s" >&2
+  kill "$pid"; wait "$pid"; cat "$run/lab.log" >&2; exit 1   # its cleanup finishes first
+fi
+kill -INT "$pid"; wait "$pid"; rc=$?; cat "$run/lab.log"; rm -rf "$run"
+echo "exit=$rc"   # 130, after the cleanup lines
 ```
 
 `$!` is the process only when the background job is that program: Bash
