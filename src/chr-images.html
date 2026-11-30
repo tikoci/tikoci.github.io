@@ -386,7 +386,7 @@
         const UNSUPPORTED = {
             'aarch64.apple': {
                 label: 'Apple (won’t boot on ARM64)',
-                note: '<strong>Apple Virtualization can&rsquo;t boot ARM64 CHR</strong> &mdash; showing a QEMU package instead. '
+                note: '<strong>Apple Virtualization can&rsquo;t boot ARM64 CHR</strong> &mdash; use a QEMU package instead. '
                     + 'ARM64 CHR images still start a 32-bit ARM (AArch32) <code>/init</code> and userspace. '
                     + 'Apple Silicon has no AArch32 support, so UTM&rsquo;s Apple Virtualization backend cannot run them. '
                     + 'The aarch64 QEMU package works on any Mac under TCG emulation, which runs the 32-bit code. '
@@ -640,7 +640,9 @@
                 downloadBtn.style.display = 'none'
                 utmBtn.style.display = 'none'
                 shareBtn.style.display = 'none'
-                calloutsEl.innerHTML = ''
+                calloutsEl.innerHTML = fallbackNote
+                    ? '<div class="callout warning"><small>' + fallbackNote + '</small></div>'
+                    : ''
                 return
             }
             const tag = currentRelease.tag_name
