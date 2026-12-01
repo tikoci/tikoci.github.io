@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T02:20:44.547Z",
+  "generatedAt": "2026-12-01T21:17:50.514Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4835
+    "rateLimitRemaining": 4836
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -615,12 +615,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "acd6566c090b9b8060a6bec849e8ad2ca8db5380",
+            "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-11-30T06:45:22Z",
-            "lastUpdatedAt": "2026-11-30T06:45:35Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46368608226",
-            "isHead": false
+            "runStartedAt": "2026-12-01T14:48:29Z",
+            "lastUpdatedAt": "2026-12-01T14:48:44Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/46671638339",
+            "isHead": true
           }
         ]
       },
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "71b19a61344e01bc0520c96ed6fd44f7e8606aca",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/71b19a61344e01bc0520c96ed6fd44f7e8606aca",
+        "headSha": "17a5fc6cfffcbf73c09397e420f05a1ff10f099e",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/17a5fc6cfffcbf73c09397e420f05a1ff10f099e",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "71b19a61344e01bc0520c96ed6fd44f7e8606aca",
+            "headSha": "17a5fc6cfffcbf73c09397e420f05a1ff10f099e",
             "event": "push",
-            "runStartedAt": "2026-12-01T01:33:21Z",
-            "lastUpdatedAt": "2026-12-01T01:36:29Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46550903389",
+            "runStartedAt": "2026-12-01T20:37:48Z",
+            "lastUpdatedAt": "2026-12-01T20:41:02Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/46739843946",
             "isHead": true
           },
           {
@@ -814,23 +814,23 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 63,
-            "owner": 63,
+            "total": 65,
+            "owner": 65,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 4,
-            "owner": 4,
+            "total": 3,
+            "owner": 3,
             "external": 0,
             "bot": 0,
-            "ownerReady": 3,
+            "ownerReady": 2,
             "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 67,
+          "fetched": 68,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -838,16 +838,130 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 359,
-            "title": "feat(network): prune dead named-socket members on remove and join; doctor reports them (#352)",
+            "number": 372,
+            "title": "ci: restore main integration after listen-connect failure-path regressions",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/359",
-            "createdAt": "2026-12-01T01:54:28Z",
-            "updatedAt": "2026-12-01T02:13:53Z",
+            "url": "https://github.com/tikoci/quickchr/issues/372",
+            "createdAt": "2026-12-01T19:16:53Z",
+            "updatedAt": "2026-12-01T19:16:53Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 370,
+            "title": "api: start({ qemuArgs: [] }) on an existing machine silently boots with the stored qemuArgs",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/370",
+            "createdAt": "2026-12-01T18:42:11Z",
+            "updatedAt": "2026-12-01T18:42:11Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:qemu",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 369,
+            "title": "networking: one-way drop on a NIC that keeps carrier (half-failed link fault)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/369",
+            "createdAt": "2026-12-01T18:41:52Z",
+            "updatedAt": "2026-12-01T19:05:47Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:qemu",
+              "area:networking",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 368,
+            "title": "research(lab): QEMU netfilters for link impairment (#339)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/368",
+            "createdAt": "2026-12-01T18:27:26Z",
+            "updatedAt": "2026-12-01T20:59:12Z",
             "isPR": true,
             "draft": false,
             "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 367,
+            "title": "feat(network): per-NIC packet capture with QEMU filter-dump (#338)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/367",
+            "createdAt": "2026-12-01T16:32:25Z",
+            "updatedAt": "2026-12-01T20:54:20Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 366,
+            "title": "sudo quickchr: root-created config/data directories and root following user-controlled paths",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/366",
+            "createdAt": "2026-12-01T13:07:42Z",
+            "updatedAt": "2026-12-01T13:21:38Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "area:provisioning",
+              "P3",
+              "needs-decision"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 364,
+            "title": "research(qemu): pause and in-place power cycle — hung-switch and reset faults without restarting QEMU",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/364",
+            "createdAt": "2026-12-01T12:51:57Z",
+            "updatedAt": "2026-12-01T12:51:57Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:qemu",
+              "area:networking",
+              "P3",
+              "research"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 363,
+            "title": "Instance credentials collide across QUICKCHR_DATA_DIR roots with same machine names",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/363",
+            "createdAt": "2026-12-01T12:06:52Z",
+            "updatedAt": "2026-12-01T12:06:52Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "area:provisioning",
+              "P3",
+              "needs-decision"
+            ],
             "milestone": null
           },
           {
@@ -869,133 +983,19 @@
             "milestone": null
           },
           {
-            "number": 357,
-            "title": "fix(network): bind TCP socket listeners to loopback (#355)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/357",
-            "createdAt": "2026-12-01T01:53:06Z",
-            "updatedAt": "2026-12-01T02:16:53Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 356,
-            "title": "networking: listen-connect links survive a listener restart — stream backend with reconnect (from #337)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/356",
-            "createdAt": "2026-12-01T01:49:18Z",
-            "updatedAt": "2026-12-01T02:04:46Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:networking",
-              "P2"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 355,
-            "title": "networking: TCP socket listeners bind every interface, not loopback",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/355",
-            "createdAt": "2026-12-01T01:41:57Z",
-            "updatedAt": "2026-12-01T01:53:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:networking",
-              "P2"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 354,
-            "title": "research(lab): TCP named-pair recovery with -netdev stream and reconnect (#337)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/354",
-            "createdAt": "2026-12-01T01:41:39Z",
-            "updatedAt": "2026-12-01T01:51:54Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 352,
-            "title": "networking: prune dead named-socket members on remove and join, and report them in doctor",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/352",
-            "createdAt": "2026-11-30T20:18:50Z",
-            "updatedAt": "2026-12-01T02:05:08Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:networking",
-              "area:library-api",
-              "P3"
-            ],
-            "milestone": null
-          },
-          {
             "number": 346,
             "title": "examples(mlag): add capture, reboot and peer-link faults from #343's gap list",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/346",
             "createdAt": "2026-11-30T18:41:49Z",
-            "updatedAt": "2026-11-30T18:41:49Z",
+            "updatedAt": "2026-12-01T18:42:25Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:examples",
               "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 345,
-            "title": "examples: mlag-two-pair — two MLAG pairs, reboot vs power loss of a primary",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/345",
-            "createdAt": "2026-11-30T18:41:47Z",
-            "updatedAt": "2026-11-30T18:41:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:networking",
-              "area:examples",
-              "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 344,
-            "title": "networking: refuse mcast links on Windows — QEMU can't bind the group there",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/344",
-            "createdAt": "2026-11-30T18:31:55Z",
-            "updatedAt": "2026-11-30T18:31:55Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:networking",
-              "P3",
-              "platform:windows"
             ],
             "milestone": null
           }
@@ -1005,8 +1005,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 63,
-        "totalPRs": 4,
+        "totalIssues": 65,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1244,12 +1244,12 @@
             "conclusion": "failure",
             "lastConclusion": "failure",
             "headBranch": "main",
-            "headSha": "54d5e4b5718f67757309bd7e784810694da1fd71",
+            "headSha": "8a0238263ce34befb685a1c521db1ceb8d70a937",
             "event": "workflow_dispatch",
-            "runStartedAt": "2026-10-27T22:49:57Z",
-            "lastUpdatedAt": "2026-10-27T23:09:49Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/40597758516",
-            "isHead": false
+            "runStartedAt": "2026-12-01T15:49:51Z",
+            "lastUpdatedAt": "2026-12-01T16:05:54Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/46683801736",
+            "isHead": true
           },
           {
             "configured": "Device Map Refresh",
@@ -3522,10 +3522,10 @@
       "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
       "evidence": [
         "repos.rosetta.ci.workflows[QA].conclusion=failure",
-        "repos.rosetta.ci.workflows[QA].headSha=54d5e4b5718f67757309bd7e784810694da1fd71"
+        "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937"
       ],
       "urls": [
-        "https://github.com/tikoci/rosetta/actions/runs/40597758516"
+        "https://github.com/tikoci/rosetta/actions/runs/46683801736"
       ]
     },
     {
@@ -3658,10 +3658,10 @@
       "repos": [
         "quickchr"
       ],
-      "summary": "quickchr: 3 open maintainer PRs (1 draft excluded)",
+      "summary": "quickchr: 2 open maintainer PRs (1 draft excluded)",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.quickchr.work.counts.prs.ownerReady=3"
+        "repos.quickchr.work.counts.prs.ownerReady=2"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/pulls"
@@ -3683,24 +3683,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/45843469274"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:fat-chr:Streamlined-Build",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "fat-chr"
-      ],
-      "summary": "fat-chr: Streamlined Build latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.fat-chr.ci.workflows[Streamlined Build].headSha=acd6566c090b9b8060a6bec849e8ad2ca8db5380",
-        "repos.fat-chr.ci.headSha=e39b57ff83873247ccd0a623ef8c2f2925d985da"
-      ],
-      "urls": [
-        "https://github.com/tikoci/fat-chr/actions/runs/46368608226"
       ]
     },
     {
@@ -3769,7 +3751,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7",
-        "repos.quickchr.ci.headSha=71b19a61344e01bc0520c96ed6fd44f7e8606aca"
+        "repos.quickchr.ci.headSha=17a5fc6cfffcbf73c09397e420f05a1ff10f099e"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/45457099941"
@@ -3787,7 +3769,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[RouterOS Versions].headSha=63043c5b2a27ee5a4f3deababbe5a5e1a5594511",
-        "repos.quickchr.ci.headSha=71b19a61344e01bc0520c96ed6fd44f7e8606aca"
+        "repos.quickchr.ci.headSha=17a5fc6cfffcbf73c09397e420f05a1ff10f099e"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/46450973918"
@@ -3827,24 +3809,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/actions/runs/46033371039"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:rosetta:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "rosetta"
-      ],
-      "summary": "rosetta: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.rosetta.ci.workflows[QA].headSha=54d5e4b5718f67757309bd7e784810694da1fd71",
-        "repos.rosetta.ci.headSha=8a0238263ce34befb685a1c521db1ceb8d70a937"
-      ],
-      "urls": [
-        "https://github.com/tikoci/rosetta/actions/runs/40597758516"
       ]
     },
     {
