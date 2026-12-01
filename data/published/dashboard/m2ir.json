@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2026-11-30T11:44:14.484Z",
+  "generatedAt": "2026-12-01T02:20:44.547Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,36 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 3,
+      "fetched": 4,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 17,
+        "title": "RoMON R0: harvest + static recon + plan",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/m2ir/pull/17",
+        "createdAt": "2026-11-30T18:31:29Z",
+        "updatedAt": "2026-11-30T18:36:43Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 15,
         "title": "Workflow: get research work onto main (landing cadence, draft PRs, tikoci-house skills)",

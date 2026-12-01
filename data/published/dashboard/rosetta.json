@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-11-30T11:44:14.484Z",
+  "generatedAt": "2026-12-01T02:20:44.547Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,10 +9,10 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 37,
-        "owner": 37,
+        "total": 39,
+        "owner": 38,
         "external": 0,
-        "bot": 0
+        "bot": 1
       },
       "prs": {
         "total": 0,
@@ -25,13 +25,41 @@
       }
     },
     "page": {
-      "fetched": 37,
+      "fetched": 39,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 264,
+        "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",
+        "author": "github-actions[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/rosetta/issues/264",
+        "createdAt": "2026-11-30T22:49:55Z",
+        "updatedAt": "2026-11-30T22:49:55Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 263,
+        "title": "Extract 'List of menus with sensitive parameters' per manual tree and surface sensitive in lookup/explain",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/263",
+        "createdAt": "2026-11-30T16:09:01Z",
+        "updatedAt": "2026-11-30T16:09:24Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
       {
         "number": 262,
         "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-11-30T11:44:14.484Z",
+  "generatedAt": "2026-12-01T02:20:44.547Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 59,
-        "owner": 59,
+        "total": 63,
+        "owner": 63,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 2,
+        "total": 4,
+        "owner": 4,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 3,
         "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 61,
+      "fetched": 67,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,16 +96,165 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 340,
-        "title": "feat(network): per-NIC speed and duplex (#335)",
+        "number": 359,
+        "title": "feat(network): prune dead named-socket members on remove and join; doctor reports them (#352)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/340",
-        "createdAt": "2026-11-30T02:25:53Z",
-        "updatedAt": "2026-11-30T03:44:32Z",
+        "url": "https://github.com/tikoci/quickchr/pull/359",
+        "createdAt": "2026-12-01T01:54:28Z",
+        "updatedAt": "2026-12-01T02:13:53Z",
         "isPR": true,
         "draft": false,
         "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 358,
+        "title": "test(windows): where.exe oracle in windows-paths.test.ts hides its own failures",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/358",
+        "createdAt": "2026-12-01T01:53:22Z",
+        "updatedAt": "2026-12-01T01:53:22Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:ci",
+          "P3",
+          "platform:windows"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 357,
+        "title": "fix(network): bind TCP socket listeners to loopback (#355)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/357",
+        "createdAt": "2026-12-01T01:53:06Z",
+        "updatedAt": "2026-12-01T02:16:53Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 356,
+        "title": "networking: listen-connect links survive a listener restart — stream backend with reconnect (from #337)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/356",
+        "createdAt": "2026-12-01T01:49:18Z",
+        "updatedAt": "2026-12-01T02:04:46Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "P2"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 355,
+        "title": "networking: TCP socket listeners bind every interface, not loopback",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/355",
+        "createdAt": "2026-12-01T01:41:57Z",
+        "updatedAt": "2026-12-01T01:53:07Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:networking",
+          "P2"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 354,
+        "title": "research(lab): TCP named-pair recovery with -netdev stream and reconnect (#337)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/354",
+        "createdAt": "2026-12-01T01:41:39Z",
+        "updatedAt": "2026-12-01T01:51:54Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 352,
+        "title": "networking: prune dead named-socket members on remove and join, and report them in doctor",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/352",
+        "createdAt": "2026-11-30T20:18:50Z",
+        "updatedAt": "2026-12-01T02:05:08Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 346,
+        "title": "examples(mlag): add capture, reboot and peer-link faults from #343's gap list",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/346",
+        "createdAt": "2026-11-30T18:41:49Z",
+        "updatedAt": "2026-11-30T18:41:49Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:examples",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 345,
+        "title": "examples: mlag-two-pair — two MLAG pairs, reboot vs power loss of a primary",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/345",
+        "createdAt": "2026-11-30T18:41:47Z",
+        "updatedAt": "2026-11-30T18:41:47Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:examples",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 344,
+        "title": "networking: refuse mcast links on Windows — QEMU can't bind the group there",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/344",
+        "createdAt": "2026-11-30T18:31:55Z",
+        "updatedAt": "2026-11-30T18:31:55Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:networking",
+          "P3",
+          "platform:windows"
+        ],
         "milestone": null
       },
       {
@@ -133,7 +282,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/338",
         "createdAt": "2026-11-30T01:58:46Z",
-        "updatedAt": "2026-11-30T01:58:46Z",
+        "updatedAt": "2026-11-30T22:41:13Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -151,7 +300,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/337",
         "createdAt": "2026-11-30T00:04:45Z",
-        "updatedAt": "2026-11-30T00:04:45Z",
+        "updatedAt": "2026-12-01T01:49:27Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -161,61 +310,6 @@
           "P2",
           "research",
           "platform:windows"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 336,
-        "title": "networking: expose the named-socket lifecycle API to library consumers",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/336",
-        "createdAt": "2026-11-29T21:34:04Z",
-        "updatedAt": "2026-11-30T00:06:14Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "area:library-api",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 335,
-        "title": "networking: NIC speed/duplex — RouterOS LACP needs full duplex, virtio-net leaves it unspecified",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/335",
-        "createdAt": "2026-11-29T21:33:58Z",
-        "updatedAt": "2026-11-30T02:57:15Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "area:networking",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 334,
-        "title": "networking: link state control (set_link) by port name, in the library and CLI",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/334",
-        "createdAt": "2026-11-29T21:33:52Z",
-        "updatedAt": "2026-11-30T00:06:11Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "area:cli",
-          "area:library-api",
-          "P3"
         ],
         "milestone": null
       },

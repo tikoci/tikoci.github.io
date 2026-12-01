@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "mikropkl",
-  "generatedAt": "2026-11-30T11:44:14.484Z",
+  "generatedAt": "2026-12-01T02:20:44.547Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -135,9 +135,9 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 3,
+        "total": 1,
         "owner": 1,
-        "external": 2,
+        "external": 0,
         "bot": 0
       },
       "prs": {
@@ -151,7 +151,7 @@
       }
     },
     "page": {
-      "fetched": 3,
+      "fetched": 1,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -166,32 +166,6 @@
         "url": "https://github.com/tikoci/mikropkl/issues/14",
         "createdAt": "2026-09-03T13:07:57Z",
         "updatedAt": "2026-10-09T12:27:30Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 13,
-        "title": "aarch64 CHR image backed by UTM with Virtualization.Framework does not work on Apple Silicon",
-        "author": "iskanred",
-        "authorClass": "external",
-        "url": "https://github.com/tikoci/mikropkl/issues/13",
-        "createdAt": "2026-08-01T18:34:21Z",
-        "updatedAt": "2026-09-03T13:04:52Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 4,
-        "title": "Release chr-7.21.3 for aarch64: /system/check-installation yields \"damaged system package: bad image\"",
-        "author": "dave-rr",
-        "authorClass": "external",
-        "url": "https://github.com/tikoci/mikropkl/issues/4",
-        "createdAt": "2026-02-24T21:14:32Z",
-        "updatedAt": "2026-04-10T02:39:27Z",
         "isPR": false,
         "draft": null,
         "labels": [],

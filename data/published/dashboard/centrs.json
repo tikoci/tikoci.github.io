@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-11-30T11:44:14.484Z",
+  "generatedAt": "2026-12-01T02:20:44.547Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 22,
-        "owner": 22,
+        "total": 23,
+        "owner": 23,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,30 @@
       }
     },
     "page": {
-      "fetched": 27,
+      "fetched": 28,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 685,
+        "title": "explain: surface sensitive RouterOS arguments from the manual and inspect signals (parked: Auth and secrets)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/685",
+        "createdAt": "2026-11-30T16:09:16Z",
+        "updatedAt": "2026-11-30T16:09:16Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "needs-decision",
+          "hardening",
+          "cmd-explain"
+        ],
+        "milestone": null
+      },
       {
         "number": 684,
         "title": "native-api: use RouterOS .json replies (7.26beta7+) as a parsing test oracle",
@@ -104,7 +121,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/680",
         "createdAt": "2026-11-27T00:06:35Z",
-        "updatedAt": "2026-11-28T09:16:23Z",
+        "updatedAt": "2026-11-30T21:53:33Z",
         "isPR": true,
         "draft": true,
         "labels": [],
