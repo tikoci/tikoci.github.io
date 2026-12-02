@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-01T21:17:50.514Z",
+  "generatedAt": "2026-12-02T17:29:07.344Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 65,
-        "owner": 65,
+        "total": 61,
+        "owner": 61,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 3,
-        "owner": 3,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 2,
-        "ownerDraft": 1,
+        "ownerReady": 0,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 68,
+      "fetched": 63,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,16 +96,69 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 372,
-        "title": "ci: restore main integration after listen-connect failure-path regressions",
+        "number": 377,
+        "title": "macOS/HVF: a first pause() ≥20 s after boot crashes the guest kernel on continue",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/372",
-        "createdAt": "2026-12-01T19:16:53Z",
-        "updatedAt": "2026-12-01T19:16:53Z",
+        "url": "https://github.com/tikoci/quickchr/issues/377",
+        "createdAt": "2026-12-02T13:36:38Z",
+        "updatedAt": "2026-12-02T13:36:38Z",
         "isPR": false,
         "draft": null,
+        "labels": [
+          "bug",
+          "area:qemu"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 376,
+        "title": "feat(qemu): pause() and in-place reset() — paused marker, CLI verbs (#375)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/376",
+        "createdAt": "2026-12-02T13:13:08Z",
+        "updatedAt": "2026-12-02T13:42:34Z",
+        "isPR": true,
+        "draft": true,
         "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 375,
+        "title": "feat(qemu): pause() and in-place reset() — paused marker, CLI verbs",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/375",
+        "createdAt": "2026-12-02T12:56:30Z",
+        "updatedAt": "2026-12-02T13:13:12Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:qemu",
+          "area:cli",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 374,
+        "title": "flake: /rest/execute answered HTTP 400 \"Session closed\" on linux-arm64 TCG (nic-properties.test.ts)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/374",
+        "createdAt": "2026-12-02T01:08:28Z",
+        "updatedAt": "2026-12-02T05:48:22Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:rest",
+          "P3",
+          "waiting"
+        ],
         "milestone": null
       },
       {
@@ -115,57 +168,13 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/370",
         "createdAt": "2026-12-01T18:42:11Z",
-        "updatedAt": "2026-12-01T18:42:11Z",
+        "updatedAt": "2026-12-01T23:42:36Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "area:qemu",
           "P3"
         ],
-        "milestone": null
-      },
-      {
-        "number": 369,
-        "title": "networking: one-way drop on a NIC that keeps carrier (half-failed link fault)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/369",
-        "createdAt": "2026-12-01T18:41:52Z",
-        "updatedAt": "2026-12-01T19:05:47Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "area:networking",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 368,
-        "title": "research(lab): QEMU netfilters for link impairment (#339)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/368",
-        "createdAt": "2026-12-01T18:27:26Z",
-        "updatedAt": "2026-12-01T20:59:12Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 367,
-        "title": "feat(network): per-NIC packet capture with QEMU filter-dump (#338)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/367",
-        "createdAt": "2026-12-01T16:32:25Z",
-        "updatedAt": "2026-12-01T20:54:20Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       },
       {
@@ -175,49 +184,13 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/366",
         "createdAt": "2026-12-01T13:07:42Z",
-        "updatedAt": "2026-12-01T13:21:38Z",
+        "updatedAt": "2026-12-01T23:42:39Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
           "area:provisioning",
-          "P3",
-          "needs-decision"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 364,
-        "title": "research(qemu): pause and in-place power cycle — hung-switch and reset faults without restarting QEMU",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/364",
-        "createdAt": "2026-12-01T12:51:57Z",
-        "updatedAt": "2026-12-01T12:51:57Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:qemu",
-          "area:networking",
-          "P3",
-          "research"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 363,
-        "title": "Instance credentials collide across QUICKCHR_DATA_DIR roots with same machine names",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/363",
-        "createdAt": "2026-12-01T12:06:52Z",
-        "updatedAt": "2026-12-01T12:06:52Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:provisioning",
-          "P3",
+          "P4",
           "needs-decision"
         ],
         "milestone": null
@@ -229,7 +202,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/358",
         "createdAt": "2026-12-01T01:53:22Z",
-        "updatedAt": "2026-12-01T01:53:22Z",
+        "updatedAt": "2026-12-01T23:42:34Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -247,7 +220,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/346",
         "createdAt": "2026-11-30T18:41:49Z",
-        "updatedAt": "2026-12-01T18:42:25Z",
+        "updatedAt": "2026-12-01T23:42:33Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -264,7 +237,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/345",
         "createdAt": "2026-11-30T18:41:47Z",
-        "updatedAt": "2026-12-01T18:42:26Z",
+        "updatedAt": "2026-12-01T23:42:31Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -282,69 +255,13 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/344",
         "createdAt": "2026-11-30T18:31:55Z",
-        "updatedAt": "2026-11-30T18:31:55Z",
+        "updatedAt": "2026-12-01T23:42:35Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
           "area:networking",
           "P3",
-          "platform:windows"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 339,
-        "title": "research(networking): link impairment (delay, loss) on quickchr links without netem",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/339",
-        "createdAt": "2026-11-30T01:58:56Z",
-        "updatedAt": "2026-12-01T19:09:39Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:qemu",
-          "area:networking",
-          "P3",
-          "research"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 338,
-        "title": "networking: per-link packet capture (QEMU filter-dump) as a first-class option",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/338",
-        "createdAt": "2026-11-30T01:58:46Z",
-        "updatedAt": "2026-12-01T16:33:38Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "area:networking",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 337,
-        "title": "research(networking): ground TCP named-pair recovery after either endpoint restarts",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/337",
-        "createdAt": "2026-11-30T00:04:45Z",
-        "updatedAt": "2026-12-01T01:49:27Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:qemu",
-          "area:networking",
-          "P2",
-          "research",
           "platform:windows"
         ],
         "milestone": null

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-01T21:17:50.514Z",
+  "generatedAt": "2026-12-02T17:29:07.344Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,111 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 39,
-        "owner": 38,
+        "total": 40,
+        "owner": 39,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 39,
+      "fetched": 42,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 270,
+        "title": "QA floors follow the CLI Reference migration; remove stale and future-tense claims",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/pull/270",
+        "createdAt": "2026-12-01T23:07:25Z",
+        "updatedAt": "2026-12-01T23:09:58Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 269,
+        "title": "Collector of MikroTik public information: align answers and derived datasets with the new manual.mikrotik.com",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/269",
+        "createdAt": "2026-12-01T23:03:00Z",
+        "updatedAt": "2026-12-01T23:03:00Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "umbrella"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 268,
+        "title": "Research: collect observed RouterOS property defaults per version (CHR, restraml-style) and test whether defaults are conditional",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/268",
+        "createdAt": "2026-12-01T23:02:39Z",
+        "updatedAt": "2026-12-01T23:02:39Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 267,
+        "title": "Deprecate default_val in property/explain answers: MikroTik does not publish defaults",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/267",
+        "createdAt": "2026-12-01T23:02:37Z",
+        "updatedAt": "2026-12-01T23:02:37Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 266,
+        "title": "Adopt tikoci house layout: AGENTS.md entry, .agents/skills, house exceptions",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/pull/266",
+        "createdAt": "2026-12-01T22:43:33Z",
+        "updatedAt": "2026-12-01T23:10:59Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 265,
+        "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/265",
+        "createdAt": "2026-12-01T22:43:03Z",
+        "updatedAt": "2026-12-01T23:09:57Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 264,
         "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",
@@ -112,7 +194,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/issues/259",
         "createdAt": "2026-11-29T01:00:54Z",
-        "updatedAt": "2026-11-29T01:00:54Z",
+        "updatedAt": "2026-12-01T23:07:28Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -164,7 +246,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/issues/253",
         "createdAt": "2026-11-18T12:03:32Z",
-        "updatedAt": "2026-11-18T12:03:32Z",
+        "updatedAt": "2026-12-01T22:43:35Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -370,21 +452,6 @@
         "milestone": "next"
       },
       {
-        "number": 211,
-        "title": "Investigate non-blocking self-supervised section recall regression in fresh QA corpus",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/211",
-        "createdAt": "2026-10-27T20:14:38Z",
-        "updatedAt": "2026-10-27T20:54:49Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "priority:low"
-        ],
-        "milestone": null
-      },
-      {
         "number": 206,
         "title": "Windows install/lifecycle tests time out on unchanged runtime source",
         "author": "mobileskyfi",
@@ -413,19 +480,6 @@
           "enhancement"
         ],
         "milestone": null
-      },
-      {
-        "number": 186,
-        "title": "Extract per-version manual prose: versioned docs (7.24/7.25) now expose .md + llms.txt",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/186",
-        "createdAt": "2026-10-20T19:21:06Z",
-        "updatedAt": "2026-10-23T16:42:27Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": "next"
       },
       {
         "number": 174,
@@ -559,19 +613,6 @@
         "url": "https://github.com/tikoci/rosetta/issues/25",
         "createdAt": "2026-07-10T18:08:17Z",
         "updatedAt": "2026-10-23T16:45:59Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": "0.12 — MCP surface"
-      },
-      {
-        "number": 21,
-        "title": "Video transcript-source classification and quality-signal presentation",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/21",
-        "createdAt": "2026-07-10T18:07:22Z",
-        "updatedAt": "2026-10-23T16:46:04Z",
         "isPR": false,
         "draft": null,
         "labels": [],
