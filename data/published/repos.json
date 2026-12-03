@@ -1,5 +1,20 @@
 [
   {
+    "name": "netinstall",
+    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
+    "stars": 20,
+    "language": "Shell",
+    "topics": [
+      "containers",
+      "makefile",
+      "mikrotik",
+      "netinstall",
+      "routeros"
+    ],
+    "html_url": "https://github.com/tikoci/netinstall",
+    "category": "containers"
+  },
+  {
     "name": "quickchr",
     "description": "`quickchr` - Fastest path to MikroTik RouterOS CHR instance for testing and scripts -– agent ready, human friendly",
     "stars": 11,
@@ -234,21 +249,6 @@
       "serial"
     ],
     "html_url": "https://github.com/tikoci/serial2http",
-    "category": "containers"
-  },
-  {
-    "name": "netinstall",
-    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
-    "stars": 19,
-    "language": "Shell",
-    "topics": [
-      "containers",
-      "makefile",
-      "mikrotik",
-      "netinstall",
-      "routeros"
-    ],
-    "html_url": "https://github.com/tikoci/netinstall",
     "category": "containers"
   },
   {

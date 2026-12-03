@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-02T17:29:07.344Z",
+  "generatedAt": "2026-12-03T19:33:55.811Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 40,
-        "owner": 39,
+        "total": 41,
+        "owner": 40,
         "external": 0,
         "bot": 1
       },
@@ -19,13 +19,13 @@
         "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 2,
+        "ownerReady": 2,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 42,
+      "fetched": 43,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,16 +33,31 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 271,
+        "title": "Search ranking for the CLI Reference era: index CLI Reference, grow the golden set, catch drift early",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/271",
+        "createdAt": "2026-12-02T19:38:33Z",
+        "updatedAt": "2026-12-02T19:58:14Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 270,
         "title": "QA floors follow the CLI Reference migration; remove stale and future-tense claims",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/pull/270",
         "createdAt": "2026-12-01T23:07:25Z",
-        "updatedAt": "2026-12-01T23:09:58Z",
+        "updatedAt": "2026-12-02T19:58:36Z",
         "isPR": true,
-        "draft": true,
-        "labels": [],
+        "draft": false,
+        "labels": [
+          "skip-review"
+        ],
         "milestone": null
       },
       {
@@ -52,7 +67,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/issues/269",
         "createdAt": "2026-12-01T23:03:00Z",
-        "updatedAt": "2026-12-01T23:03:00Z",
+        "updatedAt": "2026-12-02T19:23:17Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -95,10 +110,12 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/pull/266",
         "createdAt": "2026-12-01T22:43:33Z",
-        "updatedAt": "2026-12-01T23:10:59Z",
+        "updatedAt": "2026-12-02T19:39:11Z",
         "isPR": true,
-        "draft": true,
-        "labels": [],
+        "draft": false,
+        "labels": [
+          "skip-review"
+        ],
         "milestone": null
       },
       {
@@ -194,7 +211,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/issues/259",
         "createdAt": "2026-11-29T01:00:54Z",
-        "updatedAt": "2026-12-01T23:07:28Z",
+        "updatedAt": "2026-12-02T19:58:37Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -246,7 +263,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/issues/253",
         "createdAt": "2026-11-18T12:03:32Z",
-        "updatedAt": "2026-12-01T22:43:35Z",
+        "updatedAt": "2026-12-02T19:39:12Z",
         "isPR": false,
         "draft": null,
         "labels": [

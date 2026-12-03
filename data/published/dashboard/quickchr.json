@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-02T17:29:07.344Z",
+  "generatedAt": "2026-12-03T19:33:55.811Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,29 +72,99 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 61,
-        "owner": 61,
+        "total": 63,
+        "owner": 63,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 2,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 2,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 63,
+      "fetched": 64,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 388,
+        "title": "examples(mlag): possible future cases from the forum — spanning tree, two-cable peer link, VRRP, active-backup",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/388",
+        "createdAt": "2026-12-03T18:29:22Z",
+        "updatedAt": "2026-12-03T18:29:26Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:examples",
+          "P4",
+          "waiting"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 387,
+        "title": "research(forum): review MLAG thread 274744 against #343/#380 and draft a reply",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/387",
+        "createdAt": "2026-12-03T18:04:29Z",
+        "updatedAt": "2026-12-03T18:30:04Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:examples",
+          "P3",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 381,
+        "title": "networking: expose the listen-connect backend (reconnecting stream vs legacy) to callers",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/381",
+        "createdAt": "2026-12-02T20:46:10Z",
+        "updatedAt": "2026-12-02T20:46:10Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 379,
+        "title": "examples: mlag-cli — friendly sh + centrs MLAG walkthrough (same lab as examples/mlag)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/379",
+        "createdAt": "2026-12-02T20:10:11Z",
+        "updatedAt": "2026-12-02T20:15:05Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:examples",
+          "P3"
+        ],
+        "milestone": null
+      },
       {
         "number": 377,
         "title": "macOS/HVF: a first pause() ≥20 s after boot crashes the guest kernel on continue",
@@ -108,38 +178,6 @@
         "labels": [
           "bug",
           "area:qemu"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 376,
-        "title": "feat(qemu): pause() and in-place reset() — paused marker, CLI verbs (#375)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/376",
-        "createdAt": "2026-12-02T13:13:08Z",
-        "updatedAt": "2026-12-02T13:42:34Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 375,
-        "title": "feat(qemu): pause() and in-place reset() — paused marker, CLI verbs",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/375",
-        "createdAt": "2026-12-02T12:56:30Z",
-        "updatedAt": "2026-12-02T13:13:12Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "area:cli",
-          "area:library-api",
-          "P3"
         ],
         "milestone": null
       },
@@ -214,30 +252,13 @@
         "milestone": null
       },
       {
-        "number": 346,
-        "title": "examples(mlag): add capture, reboot and peer-link faults from #343's gap list",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/346",
-        "createdAt": "2026-11-30T18:41:49Z",
-        "updatedAt": "2026-12-01T23:42:33Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:examples",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
         "number": 345,
-        "title": "examples: mlag-two-pair — two MLAG pairs, reboot vs power loss of a primary",
+        "title": "examples(mlag): two-pair topology — two MLAG pairs, reboot vs power loss of a primary",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/345",
         "createdAt": "2026-11-30T18:41:47Z",
-        "updatedAt": "2026-12-01T23:42:31Z",
+        "updatedAt": "2026-12-03T18:30:06Z",
         "isPR": false,
         "draft": null,
         "labels": [
