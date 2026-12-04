@@ -1,5 +1,22 @@
 [
   {
+    "name": "lsp-routeros-ts",
+    "description": "RouterOS LSP for syntax checking and accurate completions in VSCode, NeoVim, and others.",
+    "stars": 33,
+    "language": "RouterOS Script",
+    "topics": [
+      "lsp",
+      "mikrotik",
+      "neovim-plugin",
+      "routeros",
+      "vscode",
+      "vscode-extension",
+      "vscode-language"
+    ],
+    "html_url": "https://github.com/tikoci/lsp-routeros-ts",
+    "category": "dev-tools"
+  },
+  {
     "name": "netinstall",
     "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
     "stars": 20,
@@ -220,23 +237,6 @@
     ],
     "html_url": "https://github.com/tikoci/restraml",
     "category": "web-tools"
-  },
-  {
-    "name": "lsp-routeros-ts",
-    "description": "RouterOS LSP for syntax checking and accurate completions in VSCode, NeoVim, and others.",
-    "stars": 32,
-    "language": "RouterOS Script",
-    "topics": [
-      "lsp",
-      "mikrotik",
-      "neovim-plugin",
-      "routeros",
-      "vscode",
-      "vscode-extension",
-      "vscode-language"
-    ],
-    "html_url": "https://github.com/tikoci/lsp-routeros-ts",
-    "category": "dev-tools"
   },
   {
     "name": "serial2http",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-04T10:17:18.548Z",
+  "generatedAt": "2026-12-04T19:15:18.695Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,8 +72,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 55,
-        "owner": 55,
+        "total": 54,
+        "owner": 54,
         "external": 0,
         "bot": 0
       },
@@ -88,7 +88,7 @@
       }
     },
     "page": {
-      "fetched": 56,
+      "fetched": 55,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,13 +96,254 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 410,
+        "title": "credentials: drop the OS keychain (Bun.secrets) for MikroTik.com license credentials",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/410",
+        "createdAt": "2026-12-04T19:14:44Z",
+        "updatedAt": "2026-12-04T19:14:44Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:provisioning",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 409,
+        "title": "networking: confine mcast links to loopback (localaddr=127.0.0.1) and warn on macOS at create time",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/409",
+        "createdAt": "2026-12-04T19:14:38Z",
+        "updatedAt": "2026-12-04T19:14:38Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:networking",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 408,
+        "title": "CLI: set --add-network / --remove-network on an existing (stopped) machine",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/408",
+        "createdAt": "2026-12-04T19:14:31Z",
+        "updatedAt": "2026-12-04T19:14:31Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:cli",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 407,
+        "title": "ports: new default port ranges and a uniform block layout (implements #56 + #57)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/407",
+        "createdAt": "2026-12-04T18:58:16Z",
+        "updatedAt": "2026-12-04T18:58:16Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:qemu",
+          "area:networking",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 406,
+        "title": "research: can a quickchr VM have an emulated Wi-Fi interface (mock wifi-qcom) under QEMU?",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/406",
+        "createdAt": "2026-12-04T18:40:45Z",
+        "updatedAt": "2026-12-04T18:40:45Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:qemu",
+          "area:networking",
+          "P4",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 405,
+        "title": "CLI: table output — borderless columns, and an optional live QEMU stats column in list",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/405",
+        "createdAt": "2026-12-04T13:28:50Z",
+        "updatedAt": "2026-12-04T13:28:50Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:cli",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 404,
+        "title": "snapshot: optional RouterOS :export saved alongside a VM snapshot",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/404",
+        "createdAt": "2026-12-04T13:28:46Z",
+        "updatedAt": "2026-12-04T13:28:46Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:cli",
+          "area:library-api",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 403,
+        "title": "CLI: --json for disk and the networks overview / interfaces / sockets",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/403",
+        "createdAt": "2026-12-04T13:28:41Z",
+        "updatedAt": "2026-12-04T13:28:41Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:cli",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 402,
+        "title": "bun: re-test the node:http req.destroy() silence on current Bun; report upstream or retire the workaround",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/402",
+        "createdAt": "2026-12-04T13:28:12Z",
+        "updatedAt": "2026-12-04T13:28:12Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:rest",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 401,
+        "title": "research(rest): reconcile the RouterOS REST timeout contract (normal REST, /rest/execute, blocking endpoints)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/401",
+        "createdAt": "2026-12-04T13:28:07Z",
+        "updatedAt": "2026-12-04T13:28:07Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:rest",
+          "P3",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 400,
+        "title": "CLI: device profiles (--emulate-device) — shortcuts to ports/CPU/RAM from device data",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/400",
+        "createdAt": "2026-12-04T13:27:17Z",
+        "updatedAt": "2026-12-04T18:40:35Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:cli",
+          "P4",
+          "needs-decision"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 398,
+        "title": "test: audit for assertions that cannot fail (checks on paths/values the code never produces)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/398",
+        "createdAt": "2026-12-04T13:26:00Z",
+        "updatedAt": "2026-12-04T13:26:00Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:ci",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 397,
+        "title": "ci: a red ci.yml on main must not be silent — extend the freshness gate (or equivalent) beyond main.yml",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/397",
+        "createdAt": "2026-12-04T13:25:55Z",
+        "updatedAt": "2026-12-04T13:25:55Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:ci",
+          "P2"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 395,
+        "title": "docs: umbrella-triage handoff — #110 rules, BACKLOG anchors, netinstall/WHPX decisions, no-umbrella rule",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/395",
+        "createdAt": "2026-12-04T13:24:31Z",
+        "updatedAt": "2026-12-04T18:59:25Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "skip-review"
+        ],
+        "milestone": null
+      },
+      {
         "number": 392,
         "title": "ci: add windows-arm64 as an opt-in integration platform using the native arm64 QEMU",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/392",
         "createdAt": "2026-12-03T22:50:11Z",
-        "updatedAt": "2026-12-04T02:03:48Z",
+        "updatedAt": "2026-12-04T18:48:38Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -190,12 +431,14 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/377",
         "createdAt": "2026-12-02T13:36:38Z",
-        "updatedAt": "2026-12-02T13:36:38Z",
+        "updatedAt": "2026-12-04T18:55:03Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
-          "area:qemu"
+          "area:qemu",
+          "P3",
+          "platform:mac"
         ],
         "milestone": null
       },
@@ -224,14 +467,13 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/366",
         "createdAt": "2026-12-01T13:07:42Z",
-        "updatedAt": "2026-12-01T23:42:39Z",
+        "updatedAt": "2026-12-04T19:08:31Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
           "area:provisioning",
-          "P4",
-          "needs-decision"
+          "P4"
         ],
         "milestone": null
       },
@@ -272,31 +514,13 @@
         "milestone": null
       },
       {
-        "number": 329,
-        "title": "Research: PXE / netinstall boot of RouterOS in quickchr VMs (incl. CHR netinstall package as server)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/329",
-        "createdAt": "2026-11-27T09:25:20Z",
-        "updatedAt": "2026-11-27T09:25:20Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:qemu",
-          "area:networking",
-          "P4",
-          "research"
-        ],
-        "milestone": null
-      },
-      {
         "number": 328,
         "title": "Research: UEFI boot for x86 CHR on Apple Silicon (SeaBIOS vs fat-chr/OVMF under cross-arch TCG)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/328",
         "createdAt": "2026-11-27T09:25:05Z",
-        "updatedAt": "2026-11-27T09:25:05Z",
+        "updatedAt": "2026-12-04T13:29:00Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -314,7 +538,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/327",
         "createdAt": "2026-11-27T09:24:48Z",
-        "updatedAt": "2026-11-27T22:58:57Z",
+        "updatedAt": "2026-12-04T13:24:47Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -359,26 +583,13 @@
         "milestone": null
       },
       {
-        "number": 313,
-        "title": "fix(qemu): fixed PCI slots for disks, NICs and QGA on new machines (#257)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/313",
-        "createdAt": "2026-11-23T17:09:12Z",
-        "updatedAt": "2026-12-04T05:09:24Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
         "number": 306,
         "title": "agents: review and adopt tikoci house conventions (AGENTS.md entry, CLAUDE.md import, instructions → skills)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/306",
         "createdAt": "2026-11-21T18:06:40Z",
-        "updatedAt": "2026-11-21T18:06:40Z",
+        "updatedAt": "2026-12-04T19:08:33Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -427,24 +638,6 @@
         "milestone": null
       },
       {
-        "number": 283,
-        "title": "credentials: decide how (or whether) MikroTik.com license credentials use the OS keychain (Bun.secrets) — hang risk for agents",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/283",
-        "createdAt": "2026-11-17T17:19:02Z",
-        "updatedAt": "2026-11-17T17:19:02Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:provisioning",
-          "area:library-api",
-          "P3",
-          "needs-decision"
-        ],
-        "milestone": null
-      },
-      {
         "number": 280,
         "title": "provisioning: add a managed, batch-verified SSH key to an already-booted machine (set --ssh-key)",
         "author": "mobileskyfi",
@@ -470,7 +663,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/279",
         "createdAt": "2026-11-16T22:46:44Z",
-        "updatedAt": "2026-11-21T19:37:12Z",
+        "updatedAt": "2026-12-04T18:58:57Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -478,24 +671,6 @@
           "area:ci",
           "P2",
           "waiting"
-        ],
-        "milestone": "next"
-      },
-      {
-        "number": 271,
-        "title": "networking(macos): named shared (and host-only) managed networks — shared:<name> with its own subnet",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/271",
-        "createdAt": "2026-11-11T17:40:46Z",
-        "updatedAt": "2026-11-17T03:19:09Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "needs-decision",
-          "platform:mac"
         ],
         "milestone": null
       },
@@ -506,15 +681,14 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/263",
         "createdAt": "2026-11-11T13:43:11Z",
-        "updatedAt": "2026-11-27T22:59:03Z",
+        "updatedAt": "2026-12-04T13:29:17Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "area:networking",
           "P3",
           "research",
-          "platform:windows",
-          "waiting"
+          "platform:windows"
         ],
         "milestone": null
       },
@@ -525,7 +699,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/258",
         "createdAt": "2026-11-07T19:34:57Z",
-        "updatedAt": "2026-11-11T14:49:55Z",
+        "updatedAt": "2026-12-04T19:15:15Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -539,51 +713,13 @@
         "milestone": null
       },
       {
-        "number": 257,
-        "title": "qemu: adding a NIC renumbers RouterOS disk slots (if=virtio drives land after every -device)",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/257",
-        "createdAt": "2026-11-07T19:34:56Z",
-        "updatedAt": "2026-12-04T04:02:58Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:qemu",
-          "P2",
-          "consumer:app-t3code"
-        ],
-        "milestone": "next"
-      },
-      {
-        "number": 256,
-        "title": "networking(macos): quickchr-managed vmnet networks — one disclosed sudo per network, unprivileged machines",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/256",
-        "createdAt": "2026-11-07T19:34:53Z",
-        "updatedAt": "2026-11-21T20:06:40Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "P2",
-          "needs-decision",
-          "platform:mac",
-          "consumer:app-t3code"
-        ],
-        "milestone": null
-      },
-      {
         "number": 243,
         "title": "download: configurable download base URL (MikroTik layout); quickchr does not host images",
         "author": "Amm0Bot",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/243",
         "createdAt": "2026-10-30T20:27:23Z",
-        "updatedAt": "2026-11-21T20:06:38Z",
+        "updatedAt": "2026-12-04T18:55:01Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -600,7 +736,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/230",
         "createdAt": "2026-10-29T17:32:03Z",
-        "updatedAt": "2026-11-17T03:19:28Z",
+        "updatedAt": "2026-12-04T18:58:59Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -608,7 +744,7 @@
           "area:examples",
           "P4"
         ],
-        "milestone": "next"
+        "milestone": null
       },
       {
         "number": 228,
@@ -670,15 +806,14 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/167",
         "createdAt": "2026-09-20T17:34:20Z",
-        "updatedAt": "2026-11-17T03:19:12Z",
+        "updatedAt": "2026-12-04T19:15:05Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "area:qemu",
           "area:networking",
-          "P3",
+          "P4",
           "research",
-          "needs-decision",
           "platform:mac"
         ],
         "milestone": null
@@ -698,42 +833,6 @@
           "area:cli",
           "area:library-api",
           "P4"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 151,
-        "title": "ci: gate integrity & failure notice — running log toward a CI-improvements phase",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/151",
-        "createdAt": "2026-09-18T17:30:05Z",
-        "updatedAt": "2026-11-21T18:28:51Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:ci",
-          "P2",
-          "waiting"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 146,
-        "title": "research(download): determine whether cdn.mikrotik.com is a safe artifact origin or failover",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/146",
-        "createdAt": "2026-09-17T06:59:44Z",
-        "updatedAt": "2026-11-21T20:26:05Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:library-api",
-          "area:ci",
-          "P3",
-          "research"
         ],
         "milestone": null
       },
@@ -782,7 +881,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/125",
         "createdAt": "2026-08-02T16:57:08Z",
-        "updatedAt": "2026-11-24T09:51:30Z",
+        "updatedAt": "2026-12-04T13:26:11Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -815,7 +914,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/110",
         "createdAt": "2026-07-30T17:13:10Z",
-        "updatedAt": "2026-10-31T23:27:48Z",
+        "updatedAt": "2026-12-04T13:47:40Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -832,7 +931,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/106",
         "createdAt": "2026-07-28T21:18:07Z",
-        "updatedAt": "2026-11-21T17:40:43Z",
+        "updatedAt": "2026-12-04T13:25:25Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -858,58 +957,6 @@
           "area:docs",
           "P4",
           "consumer:centrs"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 58,
-        "title": "decision: split desired config from runtime state in machine.json",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/58",
-        "createdAt": "2026-07-03T16:45:02Z",
-        "updatedAt": "2026-07-03T23:06:10Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:library-api",
-          "P3",
-          "needs-decision"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 57,
-        "title": "decision: fixed service-block redesign (Windows +6..+8 IPC collision)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/57",
-        "createdAt": "2026-07-03T16:45:00Z",
-        "updatedAt": "2026-11-24T01:09:12Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:networking",
-          "P3",
-          "needs-decision",
-          "platform:windows"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 56,
-        "title": "decision: move off the fixed 9100 port base",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/56",
-        "createdAt": "2026-07-03T16:44:58Z",
-        "updatedAt": "2026-11-21T19:37:09Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "P3"
         ],
         "milestone": null
       },
@@ -953,7 +1000,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/52",
         "createdAt": "2026-07-03T16:44:48Z",
-        "updatedAt": "2026-11-17T03:19:16Z",
+        "updatedAt": "2026-12-04T13:27:28Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -992,74 +1039,6 @@
           "enhancement",
           "area:cli",
           "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 44,
-        "title": "CLI/UX polish & follow-ups (umbrella)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/44",
-        "createdAt": "2026-07-03T16:44:29Z",
-        "updatedAt": "2026-11-19T19:01:20Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:cli",
-          "P4"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 43,
-        "title": "REST behaviour: standalone lab grounding (blocking / async / error edges)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/43",
-        "createdAt": "2026-07-03T16:44:26Z",
-        "updatedAt": "2026-10-22T03:40:20Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:rest",
-          "P3",
-          "research"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 41,
-        "title": "Platform gaps: host networking (macOS / Linux) (umbrella)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/41",
-        "createdAt": "2026-07-03T16:44:21Z",
-        "updatedAt": "2026-11-11T13:43:32Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:networking",
-          "P3",
-          "research"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 40,
-        "title": "Windows support: first-class support research and alignment (umbrella)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/40",
-        "createdAt": "2026-07-03T16:44:19Z",
-        "updatedAt": "2026-11-21T17:40:44Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:networking",
-          "P3",
-          "research",
-          "platform:windows"
         ],
         "milestone": null
       },

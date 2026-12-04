@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T10:17:18.548Z",
+  "generatedAt": "2026-12-04T19:15:18.695Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "86d12c135b793656bd2bfff879d55e633e249068",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/86d12c135b793656bd2bfff879d55e633e249068",
+        "headSha": "0fc3f687354b765fe368a4f03b91cf7681eb41be",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/0fc3f687354b765fe368a4f03b91cf7681eb41be",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "86d12c135b793656bd2bfff879d55e633e249068",
+            "headSha": "0fc3f687354b765fe368a4f03b91cf7681eb41be",
             "event": "push",
-            "runStartedAt": "2026-12-04T02:21:43Z",
-            "lastUpdatedAt": "2026-12-04T02:25:09Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47250976886",
+            "runStartedAt": "2026-12-04T12:46:27Z",
+            "lastUpdatedAt": "2026-12-04T12:49:43Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47337367532",
             "isHead": true
           },
           {
@@ -806,7 +806,7 @@
             "runStartedAt": "2026-12-04T05:14:41Z",
             "lastUpdatedAt": "2026-12-04T05:14:53Z",
             "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47272412469",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -814,8 +814,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 55,
-            "owner": 55,
+            "total": 54,
+            "owner": 54,
             "external": 0,
             "bot": 0
           },
@@ -830,7 +830,7 @@
           }
         },
         "page": {
-          "fetched": 56,
+          "fetched": 55,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -838,178 +838,176 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 392,
-            "title": "ci: add windows-arm64 as an opt-in integration platform using the native arm64 QEMU",
+            "number": 410,
+            "title": "credentials: drop the OS keychain (Bun.secrets) for MikroTik.com license credentials",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/392",
-            "createdAt": "2026-12-03T22:50:11Z",
-            "updatedAt": "2026-12-04T02:03:48Z",
+            "url": "https://github.com/tikoci/quickchr/issues/410",
+            "createdAt": "2026-12-04T19:14:44Z",
+            "updatedAt": "2026-12-04T19:14:44Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
-              "area:ci",
-              "P4",
-              "platform:windows"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 388,
-            "title": "examples(mlag): possible future cases from the forum — spanning tree, two-cable peer link, VRRP, active-backup",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/388",
-            "createdAt": "2026-12-03T18:29:22Z",
-            "updatedAt": "2026-12-03T18:29:26Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:examples",
-              "P4",
-              "waiting"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 387,
-            "title": "research(forum): review MLAG thread 274744 against #343/#380 and draft a reply",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/387",
-            "createdAt": "2026-12-03T18:04:29Z",
-            "updatedAt": "2026-12-03T23:56:27Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:examples",
-              "P3",
-              "research"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 381,
-            "title": "networking: expose the listen-connect backend (reconnecting stream vs legacy) to callers",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/381",
-            "createdAt": "2026-12-02T20:46:10Z",
-            "updatedAt": "2026-12-02T20:46:10Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:networking",
+              "area:provisioning",
               "area:library-api",
               "P3"
             ],
             "milestone": null
           },
           {
-            "number": 379,
-            "title": "examples: mlag-cli — friendly sh + centrs MLAG walkthrough (same lab as examples/mlag)",
+            "number": 409,
+            "title": "networking: confine mcast links to loopback (localaddr=127.0.0.1) and warn on macOS at create time",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/379",
-            "createdAt": "2026-12-02T20:10:11Z",
-            "updatedAt": "2026-12-02T20:15:05Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:examples",
-              "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 377,
-            "title": "macOS/HVF: a first pause() ≥20 s after boot crashes the guest kernel on continue",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/377",
-            "createdAt": "2026-12-02T13:36:38Z",
-            "updatedAt": "2026-12-02T13:36:38Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:qemu"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 374,
-            "title": "flake: /rest/execute answered HTTP 400 \"Session closed\" on linux-arm64 TCG (nic-properties.test.ts)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/374",
-            "createdAt": "2026-12-02T01:08:28Z",
-            "updatedAt": "2026-12-04T02:03:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:rest",
-              "P3",
-              "waiting"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 366,
-            "title": "sudo quickchr: root-created config/data directories and root following user-controlled paths",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/366",
-            "createdAt": "2026-12-01T13:07:42Z",
-            "updatedAt": "2026-12-01T23:42:39Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:provisioning",
-              "P4",
-              "needs-decision"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 358,
-            "title": "test(windows): where.exe oracle in windows-paths.test.ts hides its own failures",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/358",
-            "createdAt": "2026-12-01T01:53:22Z",
-            "updatedAt": "2026-12-01T23:42:34Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "area:ci",
-              "P3",
-              "platform:windows"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 344,
-            "title": "networking: refuse mcast links on Windows — QEMU can't bind the group there",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/344",
-            "createdAt": "2026-11-30T18:31:55Z",
-            "updatedAt": "2026-12-01T23:42:35Z",
+            "url": "https://github.com/tikoci/quickchr/issues/409",
+            "createdAt": "2026-12-04T19:14:38Z",
+            "updatedAt": "2026-12-04T19:14:38Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "bug",
               "area:networking",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 408,
+            "title": "CLI: set --add-network / --remove-network on an existing (stopped) machine",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/408",
+            "createdAt": "2026-12-04T19:14:31Z",
+            "updatedAt": "2026-12-04T19:14:31Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:networking",
+              "area:cli",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 407,
+            "title": "ports: new default port ranges and a uniform block layout (implements #56 + #57)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/407",
+            "createdAt": "2026-12-04T18:58:16Z",
+            "updatedAt": "2026-12-04T18:58:16Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:qemu",
+              "area:networking",
+              "P3"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 406,
+            "title": "research: can a quickchr VM have an emulated Wi-Fi interface (mock wifi-qcom) under QEMU?",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/406",
+            "createdAt": "2026-12-04T18:40:45Z",
+            "updatedAt": "2026-12-04T18:40:45Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:qemu",
+              "area:networking",
+              "P4",
+              "research"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 405,
+            "title": "CLI: table output — borderless columns, and an optional live QEMU stats column in list",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/405",
+            "createdAt": "2026-12-04T13:28:50Z",
+            "updatedAt": "2026-12-04T13:28:50Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:cli",
+              "P4"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 404,
+            "title": "snapshot: optional RouterOS :export saved alongside a VM snapshot",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/404",
+            "createdAt": "2026-12-04T13:28:46Z",
+            "updatedAt": "2026-12-04T13:28:46Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:cli",
+              "area:library-api",
+              "P4"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 403,
+            "title": "CLI: --json for disk and the networks overview / interfaces / sockets",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/403",
+            "createdAt": "2026-12-04T13:28:41Z",
+            "updatedAt": "2026-12-04T13:28:41Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:cli",
+              "P4"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 402,
+            "title": "bun: re-test the node:http req.destroy() silence on current Bun; report upstream or retire the workaround",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/402",
+            "createdAt": "2026-12-04T13:28:12Z",
+            "updatedAt": "2026-12-04T13:28:12Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:rest",
+              "P4"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 401,
+            "title": "research(rest): reconcile the RouterOS REST timeout contract (normal REST, /rest/execute, blocking endpoints)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/401",
+            "createdAt": "2026-12-04T13:28:07Z",
+            "updatedAt": "2026-12-04T13:28:07Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:rest",
               "P3",
-              "platform:windows"
+              "research"
             ],
             "milestone": null
           }
@@ -1019,7 +1017,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 55,
+        "totalIssues": 54,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -3765,10 +3763,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7",
-        "repos.quickchr.ci.headSha=86d12c135b793656bd2bfff879d55e633e249068"
+        "repos.quickchr.ci.headSha=0fc3f687354b765fe368a4f03b91cf7681eb41be"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/45457099941"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=86d12c135b793656bd2bfff879d55e633e249068",
+        "repos.quickchr.ci.headSha=0fc3f687354b765fe368a4f03b91cf7681eb41be"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions/runs/47272412469"
       ]
     },
     {
