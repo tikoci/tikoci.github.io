@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T19:15:18.695Z",
+  "generatedAt": "2026-12-05T01:54:20.828Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4835
+    "rateLimitRemaining": 4836
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "0fc3f687354b765fe368a4f03b91cf7681eb41be",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/0fc3f687354b765fe368a4f03b91cf7681eb41be",
+        "headSha": "e1baaf97a7661b5454cefc93dddff88af2e2edfa",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/e1baaf97a7661b5454cefc93dddff88af2e2edfa",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0fc3f687354b765fe368a4f03b91cf7681eb41be",
+            "headSha": "e1baaf97a7661b5454cefc93dddff88af2e2edfa",
             "event": "push",
-            "runStartedAt": "2026-12-04T12:46:27Z",
-            "lastUpdatedAt": "2026-12-04T12:49:43Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47337367532",
+            "runStartedAt": "2026-12-05T01:12:47Z",
+            "lastUpdatedAt": "2026-12-05T01:16:08Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47459826323",
             "isHead": true
           },
           {
@@ -781,14 +781,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7",
+            "headSha": "51a0a228f4b9e5dcc658bf238c837b287b4fc7ae",
             "event": "workflow_dispatch",
-            "runStartedAt": "2026-11-24T18:13:08Z",
-            "lastUpdatedAt": "2026-11-24T18:16:07Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/45457099941",
+            "runStartedAt": "2026-12-04T21:16:09Z",
+            "lastUpdatedAt": "2026-12-04T21:16:32Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47423658941",
             "isHead": false
           },
           {
@@ -814,8 +814,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 54,
-            "owner": 54,
+            "total": 52,
+            "owner": 52,
             "external": 0,
             "bot": 0
           },
@@ -830,7 +830,7 @@
           }
         },
         "page": {
-          "fetched": 55,
+          "fetched": 53,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -838,13 +838,43 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 416,
+            "title": "fix(network): confine mcast links to loopback and warn on macOS (#409)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/416",
+            "createdAt": "2026-12-05T01:22:29Z",
+            "updatedAt": "2026-12-05T01:44:29Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 415,
+            "title": "ports: detect Windows excluded port ranges in the block probe",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/415",
+            "createdAt": "2026-12-04T22:01:37Z",
+            "updatedAt": "2026-12-04T23:30:00Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:networking",
+              "P4"
+            ],
+            "milestone": null
+          },
+          {
             "number": 410,
             "title": "credentials: drop the OS keychain (Bun.secrets) for MikroTik.com license credentials",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/410",
             "createdAt": "2026-12-04T19:14:44Z",
-            "updatedAt": "2026-12-04T19:14:44Z",
+            "updatedAt": "2026-12-04T19:22:22Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -853,7 +883,7 @@
               "area:library-api",
               "P3"
             ],
-            "milestone": null
+            "milestone": "0.9.0"
           },
           {
             "number": 409,
@@ -862,7 +892,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/409",
             "createdAt": "2026-12-04T19:14:38Z",
-            "updatedAt": "2026-12-04T19:14:38Z",
+            "updatedAt": "2026-12-05T01:38:26Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -870,7 +900,7 @@
               "area:networking",
               "P3"
             ],
-            "milestone": null
+            "milestone": "0.9.0"
           },
           {
             "number": 408,
@@ -886,24 +916,6 @@
               "enhancement",
               "area:networking",
               "area:cli",
-              "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 407,
-            "title": "ports: new default port ranges and a uniform block layout (implements #56 + #57)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/407",
-            "createdAt": "2026-12-04T18:58:16Z",
-            "updatedAt": "2026-12-04T18:58:16Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:qemu",
-              "area:networking",
               "P3"
             ],
             "milestone": null
@@ -993,23 +1005,6 @@
               "P4"
             ],
             "milestone": null
-          },
-          {
-            "number": 401,
-            "title": "research(rest): reconcile the RouterOS REST timeout contract (normal REST, /rest/execute, blocking endpoints)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/401",
-            "createdAt": "2026-12-04T13:28:07Z",
-            "updatedAt": "2026-12-04T13:28:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:rest",
-              "P3",
-              "research"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1017,7 +1012,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 54,
+        "totalIssues": 52,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -1027,12 +1022,12 @@
       "npm": {
         "package": "@tikoci/quickchr",
         "expected": true,
-        "repoVersion": "0.7.0",
+        "repoVersion": "0.8.0",
         "repoPrerelease": false,
         "latestVersion": "0.6.0",
         "distTags": {
           "latest": "0.6.0",
-          "next": "0.7.0"
+          "next": "0.8.0"
         },
         "repoVersionPublished": true,
         "publishedAt": "2026-11-19T20:45:29.278Z",
@@ -1043,9 +1038,9 @@
       },
       "release": {
         "state": "ok",
-        "latestTag": "v0.7.0",
-        "latestDate": "2026-11-24T13:38:31Z",
-        "latestUrl": "https://github.com/tikoci/quickchr/releases/tag/v0.7.0",
+        "latestTag": "v0.8.0",
+        "latestDate": "2026-12-04T20:59:58Z",
+        "latestUrl": "https://github.com/tikoci/quickchr/releases/tag/v0.8.0",
         "prerelease": true,
         "stable": {
           "tag": "v0.6.0",
@@ -1054,9 +1049,9 @@
           "prerelease": false
         },
         "newest": {
-          "tag": "v0.7.0",
-          "date": "2026-11-24T13:38:31Z",
-          "url": "https://github.com/tikoci/quickchr/releases/tag/v0.7.0",
+          "tag": "v0.8.0",
+          "date": "2026-12-04T20:59:58Z",
+          "url": "https://github.com/tikoci/quickchr/releases/tag/v0.8.0",
           "prerelease": true
         },
         "prereleaseChannel": true,
@@ -3488,24 +3483,6 @@
       ]
     },
     {
-      "id": "ci-default-branch-failing:quickchr:Release",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: Release failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.quickchr.ci.workflows[Release].conclusion=failure",
-        "repos.quickchr.ci.workflows[Release].headSha=e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/45457099941"
-      ]
-    },
-    {
       "id": "ci-default-branch-failing:rosetta:Device-Map-Refresh",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -3585,10 +3562,10 @@
       "repos": [
         "quickchr"
       ],
-      "summary": "quickchr: 0.7.0 ahead of registry 0.6.0 — publish pending",
+      "summary": "quickchr: 0.8.0 ahead of registry 0.6.0 — publish pending",
       "detail": "The repo's package.json carries a stable version newer than the registry's latest tag. Either cut a release or confirm the bump is intentional and unreleased.",
       "evidence": [
-        "repos.quickchr.npm.repoVersion=0.7.0",
+        "repos.quickchr.npm.repoVersion=0.8.0",
         "repos.quickchr.npm.latestVersion=0.6.0"
       ],
       "urls": [
@@ -3762,11 +3739,11 @@
       "summary": "quickchr: Release latest run is not on the current head commit",
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.quickchr.ci.workflows[Release].headSha=e90c0f9089b3892b5d9b37c651c5ddb855c5e6c7",
-        "repos.quickchr.ci.headSha=0fc3f687354b765fe368a4f03b91cf7681eb41be"
+        "repos.quickchr.ci.workflows[Release].headSha=51a0a228f4b9e5dcc658bf238c837b287b4fc7ae",
+        "repos.quickchr.ci.headSha=e1baaf97a7661b5454cefc93dddff88af2e2edfa"
       ],
       "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/45457099941"
+        "https://github.com/tikoci/quickchr/actions/runs/47423658941"
       ]
     },
     {
@@ -3781,7 +3758,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[RouterOS Versions].headSha=86d12c135b793656bd2bfff879d55e633e249068",
-        "repos.quickchr.ci.headSha=0fc3f687354b765fe368a4f03b91cf7681eb41be"
+        "repos.quickchr.ci.headSha=e1baaf97a7661b5454cefc93dddff88af2e2edfa"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47272412469"
@@ -4006,14 +3983,14 @@
       "repos": [
         "quickchr"
       ],
-      "summary": "quickchr: newest release v0.7.0 is a prerelease (stable v0.6.0)",
+      "summary": "quickchr: newest release v0.8.0 is a prerelease (stable v0.6.0)",
       "detail": "The newest release is flagged prerelease while a stable release exists. Routine for repos that ship -next builds; the stable tag is the installable one.",
       "evidence": [
-        "repos.quickchr.release.newest.tag=v0.7.0",
+        "repos.quickchr.release.newest.tag=v0.8.0",
         "repos.quickchr.release.stable.tag=v0.6.0"
       ],
       "urls": [
-        "https://github.com/tikoci/quickchr/releases/tag/v0.7.0"
+        "https://github.com/tikoci/quickchr/releases/tag/v0.8.0"
       ]
     },
     {

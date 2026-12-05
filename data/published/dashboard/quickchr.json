@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-04T19:15:18.695Z",
+  "generatedAt": "2026-12-05T01:54:20.828Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,8 +72,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 54,
-        "owner": 54,
+        "total": 52,
+        "owner": 52,
         "external": 0,
         "bot": 0
       },
@@ -88,7 +88,7 @@
       }
     },
     "page": {
-      "fetched": 55,
+      "fetched": 53,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,13 +96,43 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 416,
+        "title": "fix(network): confine mcast links to loopback and warn on macOS (#409)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/416",
+        "createdAt": "2026-12-05T01:22:29Z",
+        "updatedAt": "2026-12-05T01:44:29Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 415,
+        "title": "ports: detect Windows excluded port ranges in the block probe",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/415",
+        "createdAt": "2026-12-04T22:01:37Z",
+        "updatedAt": "2026-12-04T23:30:00Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
         "number": 410,
         "title": "credentials: drop the OS keychain (Bun.secrets) for MikroTik.com license credentials",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/410",
         "createdAt": "2026-12-04T19:14:44Z",
-        "updatedAt": "2026-12-04T19:14:44Z",
+        "updatedAt": "2026-12-04T19:22:22Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -111,7 +141,7 @@
           "area:library-api",
           "P3"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 409,
@@ -120,7 +150,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/409",
         "createdAt": "2026-12-04T19:14:38Z",
-        "updatedAt": "2026-12-04T19:14:38Z",
+        "updatedAt": "2026-12-05T01:38:26Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -128,7 +158,7 @@
           "area:networking",
           "P3"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 408,
@@ -144,24 +174,6 @@
           "enhancement",
           "area:networking",
           "area:cli",
-          "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 407,
-        "title": "ports: new default port ranges and a uniform block layout (implements #56 + #57)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/407",
-        "createdAt": "2026-12-04T18:58:16Z",
-        "updatedAt": "2026-12-04T18:58:16Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "area:networking",
           "P3"
         ],
         "milestone": null
@@ -322,21 +334,6 @@
         "milestone": null
       },
       {
-        "number": 395,
-        "title": "docs: umbrella-triage handoff — #110 rules, BACKLOG anchors, netinstall/WHPX decisions, no-umbrella rule",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/395",
-        "createdAt": "2026-12-04T13:24:31Z",
-        "updatedAt": "2026-12-04T18:59:25Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "skip-review"
-        ],
-        "milestone": null
-      },
-      {
         "number": 392,
         "title": "ci: add windows-arm64 as an opt-in integration platform using the native arm64 QEMU",
         "author": "mobileskyfi",
@@ -467,7 +464,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/366",
         "createdAt": "2026-12-01T13:07:42Z",
-        "updatedAt": "2026-12-04T19:08:31Z",
+        "updatedAt": "2026-12-04T20:45:12Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -607,14 +604,13 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/295",
         "createdAt": "2026-11-19T22:02:18Z",
-        "updatedAt": "2026-11-19T22:17:47Z",
+        "updatedAt": "2026-12-04T19:19:08Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:library-api",
           "P4",
-          "needs-decision",
           "consumer:tzsp-sniff"
         ],
         "milestone": null
@@ -639,19 +635,18 @@
       },
       {
         "number": 280,
-        "title": "provisioning: add a managed, batch-verified SSH key to an already-booted machine (set --ssh-key)",
+        "title": "provisioning: retrofit the managed login and batch-verified SSH key onto a running machine (set --secure-login)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/280",
         "createdAt": "2026-11-17T03:20:08Z",
-        "updatedAt": "2026-11-17T03:20:08Z",
+        "updatedAt": "2026-12-04T20:45:10Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:provisioning",
           "P3",
-          "needs-decision",
           "consumer:centrs"
         ],
         "milestone": null
@@ -681,7 +676,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/263",
         "createdAt": "2026-11-11T13:43:11Z",
-        "updatedAt": "2026-12-04T13:29:17Z",
+        "updatedAt": "2026-12-04T20:45:13Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -763,24 +758,6 @@
         "milestone": null
       },
       {
-        "number": 216,
-        "title": "CLI: design a full QEMU argv preview beyond dry-run options JSON",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/216",
-        "createdAt": "2026-10-28T22:03:21Z",
-        "updatedAt": "2026-11-17T03:19:32Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:cli",
-          "P4",
-          "needs-decision"
-        ],
-        "milestone": null
-      },
-      {
         "number": 169,
         "title": "networking: probe for denied UDP sends and refuse mcast instead of booting into silent loss",
         "author": "mobileskyfi",
@@ -801,12 +778,12 @@
       },
       {
         "number": 167,
-        "title": "networking: no N-way rootless L2 on macOS — QEMU's mcast netdev omits SO_REUSEPORT",
+        "title": "networking: no N-way rootless L2 on macOS — QEMU's mcast netdev binds the group address, so sends fail (file upstream)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/167",
         "createdAt": "2026-09-20T17:34:20Z",
-        "updatedAt": "2026-12-04T19:15:05Z",
+        "updatedAt": "2026-12-05T01:51:09Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -904,23 +881,6 @@
           "enhancement",
           "area:library-api",
           "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 110,
-        "title": "CI reliability program: make cross-platform failures bounded, attributable, and reproducible (umbrella)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/110",
-        "createdAt": "2026-07-30T17:13:10Z",
-        "updatedAt": "2026-12-04T13:47:40Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:ci",
-          "P1"
         ],
         "milestone": null
       },
