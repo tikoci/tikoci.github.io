@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-05T01:54:05.465Z",
+  "attemptedAt": "2026-12-05T10:49:25.125Z",
   "repositories": {
-    "observedAtMs": 1796435660815,
-    "observedAt": "2026-12-05T01:54:20.815Z",
+    "observedAtMs": 1796467779392,
+    "observedAt": "2026-12-05T10:49:39.392Z",
     "error": null
   },
   "note": "See per-signal state/error and generatedAt; failed signals may retain last-known-good observations."
