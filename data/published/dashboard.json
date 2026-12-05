@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T10:49:39.402Z",
+  "generatedAt": "2026-12-05T19:20:21.163Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4836
+    "rateLimitRemaining": 4806
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "c56fae38ba349750dbffb124eb3284f0711e85db",
             "event": "schedule",
-            "runStartedAt": "2026-12-04T04:56:45Z",
-            "lastUpdatedAt": "2026-12-04T04:58:01Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/47270216775",
+            "runStartedAt": "2026-12-05T12:53:56Z",
+            "lastUpdatedAt": "2026-12-05T12:55:00Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/47522077970",
             "isHead": true
           },
           {
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-04T05:00:13Z",
-            "lastUpdatedAt": "2026-12-04T05:00:27Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/47270614042",
+            "runStartedAt": "2026-12-05T13:00:47Z",
+            "lastUpdatedAt": "2026-12-05T13:01:00Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/47522661202",
             "isHead": true
           },
           {
@@ -801,12 +801,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "86d12c135b793656bd2bfff879d55e633e249068",
+            "headSha": "e1baaf97a7661b5454cefc93dddff88af2e2edfa",
             "event": "schedule",
-            "runStartedAt": "2026-12-04T05:14:41Z",
-            "lastUpdatedAt": "2026-12-04T05:14:53Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47272412469",
-            "isHead": false
+            "runStartedAt": "2026-12-05T13:22:50Z",
+            "lastUpdatedAt": "2026-12-05T13:23:02Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47524693670",
+            "isHead": true
           }
         ]
       },
@@ -844,7 +844,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/pull/416",
             "createdAt": "2026-12-05T01:22:29Z",
-            "updatedAt": "2026-12-05T02:32:13Z",
+            "updatedAt": "2026-12-05T19:20:18Z",
             "isPR": true,
             "draft": false,
             "labels": [],
@@ -874,14 +874,15 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/410",
             "createdAt": "2026-12-04T19:14:44Z",
-            "updatedAt": "2026-12-04T19:22:22Z",
+            "updatedAt": "2026-12-05T17:40:19Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:provisioning",
               "area:library-api",
-              "P3"
+              "P3",
+              "on-radar"
             ],
             "milestone": "0.9.0"
           },
@@ -909,14 +910,15 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/408",
             "createdAt": "2026-12-04T19:14:31Z",
-            "updatedAt": "2026-12-04T19:14:31Z",
+            "updatedAt": "2026-12-05T17:39:47Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:networking",
               "area:cli",
-              "P3"
+              "P3",
+              "on-radar"
             ],
             "milestone": null
           },
@@ -945,13 +947,14 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/405",
             "createdAt": "2026-12-04T13:28:50Z",
-            "updatedAt": "2026-12-04T13:28:50Z",
+            "updatedAt": "2026-12-05T17:39:46Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:cli",
-              "P4"
+              "P4",
+              "on-radar"
             ],
             "milestone": null
           },
@@ -962,14 +965,14 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/404",
             "createdAt": "2026-12-04T13:28:46Z",
-            "updatedAt": "2026-12-04T13:28:46Z",
+            "updatedAt": "2026-12-05T17:29:04Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:cli",
               "area:library-api",
-              "P4"
+              "P3"
             ],
             "milestone": null
           },
@@ -980,13 +983,14 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/403",
             "createdAt": "2026-12-04T13:28:41Z",
-            "updatedAt": "2026-12-04T13:28:41Z",
+            "updatedAt": "2026-12-05T17:39:46Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "enhancement",
               "area:cli",
-              "P4"
+              "P4",
+              "on-radar"
             ],
             "milestone": null
           },
@@ -1117,9 +1121,9 @@
             "headBranch": "main",
             "headSha": "3f8863249e7d944c935b3a58bcbebb1e9b307b58",
             "event": "schedule",
-            "runStartedAt": "2026-12-03T01:42:39Z",
-            "lastUpdatedAt": "2026-12-03T01:43:10Z",
-            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/47013815232",
+            "runStartedAt": "2026-12-05T11:42:10Z",
+            "lastUpdatedAt": "2026-12-05T11:42:37Z",
+            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/47515808888",
             "isHead": true
           }
         ]
@@ -1559,9 +1563,9 @@
             "headBranch": "main",
             "headSha": "0cc371c7b6f45889f42a4e49df76fbd0359f62bf",
             "event": "schedule",
-            "runStartedAt": "2026-12-04T06:12:11Z",
-            "lastUpdatedAt": "2026-12-04T06:12:22Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/47279494610",
+            "runStartedAt": "2026-12-05T14:33:49Z",
+            "lastUpdatedAt": "2026-12-05T14:34:02Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/47531234658",
             "isHead": true
           }
         ]
@@ -2380,7 +2384,7 @@
             "headSha": "c8fddd232a66680a1ce30393836c05f538e364c2",
             "event": "push",
             "runStartedAt": "2026-05-31T17:26:01Z",
-            "lastUpdatedAt": "2026-05-31T17:26:19Z",
+            "lastUpdatedAt": "2026-12-05T14:33:19Z",
             "lastUrl": "https://github.com/tikoci/vscode-tikbook/actions/runs/26719402532",
             "isHead": true
           }
@@ -3744,24 +3748,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47423658941"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=86d12c135b793656bd2bfff879d55e633e249068",
-        "repos.quickchr.ci.headSha=e1baaf97a7661b5454cefc93dddff88af2e2edfa"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/47272412469"
       ]
     },
     {
