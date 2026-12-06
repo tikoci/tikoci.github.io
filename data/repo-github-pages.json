@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:37:57.640Z",
+  "generatedAt": "2026-12-06T12:39:23.982Z",
   "generatedBy": "scripts/repo-github-pages.ts (weekly/manual — bun run survey:pages)",
   "collection": {
     "mode": "manual",
@@ -12,7 +12,7 @@
     "otherHttpCalls": 34,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4778
+    "rateLimitRemaining": 4749
   },
   "sources": {
     "pagesApi": "GET repos/{owner}/{repo}/pages (404 = off; 401/403 = unknown)",
@@ -457,9 +457,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-29T12:37:12Z",
+        "at": "2026-12-06T12:38:32Z",
         "ref": "main",
-        "sha": "84e7648",
+        "sha": "99ee276",
         "state": "in_progress"
       },
       "plausible": {
