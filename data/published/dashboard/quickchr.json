@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-06T12:39:08.422Z",
+  "generatedAt": "2026-12-06T19:20:49.436Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 50,
-        "owner": 50,
+        "total": 48,
+        "owner": 48,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 50,
+      "fetched": 49,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,13 +96,26 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 423,
+        "title": "feat(qemu): new machines boot without the iPXE NIC ROM; drop ipxe-qemu (#327)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/423",
+        "createdAt": "2026-12-06T18:02:12Z",
+        "updatedAt": "2026-12-06T18:18:52Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 421,
         "title": "device-mode: power-cycle can fire before RouterOS arms the update on slow (TCG) guests",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/421",
         "createdAt": "2026-12-06T01:04:05Z",
-        "updatedAt": "2026-12-06T01:04:05Z",
+        "updatedAt": "2026-12-06T15:24:47Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -111,7 +124,7 @@
           "P2",
           "ci:slow-platform-flake"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 415,
@@ -187,24 +200,6 @@
         "milestone": null
       },
       {
-        "number": 405,
-        "title": "CLI: table output — borderless columns, and an optional live QEMU stats column in list",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/405",
-        "createdAt": "2026-12-04T13:28:50Z",
-        "updatedAt": "2026-12-05T17:39:46Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:cli",
-          "P4",
-          "on-radar"
-        ],
-        "milestone": null
-      },
-      {
         "number": 404,
         "title": "snapshot: optional RouterOS :export saved alongside a VM snapshot",
         "author": "mobileskyfi",
@@ -219,24 +214,6 @@
           "area:cli",
           "area:library-api",
           "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 403,
-        "title": "CLI: --json for disk and the networks overview / interfaces / sockets",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/403",
-        "createdAt": "2026-12-04T13:28:41Z",
-        "updatedAt": "2026-12-05T17:39:46Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:cli",
-          "P4",
-          "on-radar"
         ],
         "milestone": null
       },
@@ -280,7 +257,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/400",
         "createdAt": "2026-12-04T13:27:17Z",
-        "updatedAt": "2026-12-04T18:40:35Z",
+        "updatedAt": "2026-12-06T15:31:54Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -493,7 +470,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/327",
         "createdAt": "2026-11-27T09:24:48Z",
-        "updatedAt": "2026-12-05T21:04:19Z",
+        "updatedAt": "2026-12-06T18:02:13Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -564,7 +541,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/295",
         "createdAt": "2026-11-19T22:02:18Z",
-        "updatedAt": "2026-12-04T19:19:08Z",
+        "updatedAt": "2026-12-06T15:31:13Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -573,7 +550,7 @@
           "P4",
           "consumer:tzsp-sniff"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 292,
@@ -582,7 +559,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/292",
         "createdAt": "2026-11-19T21:34:40Z",
-        "updatedAt": "2026-11-21T18:06:07Z",
+        "updatedAt": "2026-12-06T15:31:13Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -591,7 +568,7 @@
           "P2",
           "consumer:tzsp-sniff"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 280,

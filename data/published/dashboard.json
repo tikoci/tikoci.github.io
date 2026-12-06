@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T12:39:08.422Z",
+  "generatedAt": "2026-12-06T19:20:49.436Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "c56fae38ba349750dbffb124eb3284f0711e85db",
             "event": "schedule",
-            "runStartedAt": "2026-12-05T12:53:56Z",
-            "lastUpdatedAt": "2026-12-05T12:55:00Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/47522077970",
+            "runStartedAt": "2026-12-06T12:51:14Z",
+            "lastUpdatedAt": "2026-12-06T12:52:22Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/47651589105",
             "isHead": true
           },
           {
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-05T13:00:47Z",
-            "lastUpdatedAt": "2026-12-05T13:01:00Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/47522661202",
+            "runStartedAt": "2026-12-06T12:57:45Z",
+            "lastUpdatedAt": "2026-12-06T12:58:10Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/47652171043",
             "isHead": true
           },
           {
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "bf86bca29599cb9c4a47541a44a9be4968af7524",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/bf86bca29599cb9c4a47541a44a9be4968af7524",
+        "headSha": "4a8c3fbcad6c8a778ee520e293ab777192a406f3",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/4a8c3fbcad6c8a778ee520e293ab777192a406f3",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "bf86bca29599cb9c4a47541a44a9be4968af7524",
+            "headSha": "4a8c3fbcad6c8a778ee520e293ab777192a406f3",
             "event": "push",
-            "runStartedAt": "2026-12-06T00:45:51Z",
-            "lastUpdatedAt": "2026-12-06T00:49:13Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47589499268",
+            "runStartedAt": "2026-12-06T17:37:37Z",
+            "lastUpdatedAt": "2026-12-06T17:41:04Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47680253493",
             "isHead": true
           },
           {
@@ -801,11 +801,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "e1baaf97a7661b5454cefc93dddff88af2e2edfa",
+            "headSha": "bf86bca29599cb9c4a47541a44a9be4968af7524",
             "event": "schedule",
-            "runStartedAt": "2026-12-05T13:22:50Z",
-            "lastUpdatedAt": "2026-12-05T13:23:02Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47524693670",
+            "runStartedAt": "2026-12-06T13:32:26Z",
+            "lastUpdatedAt": "2026-12-06T13:32:36Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47655569050",
             "isHead": false
           }
         ]
@@ -814,23 +814,23 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 50,
-            "owner": 50,
+            "total": 48,
+            "owner": 48,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 50,
+          "fetched": 49,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -838,13 +838,26 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 423,
+            "title": "feat(qemu): new machines boot without the iPXE NIC ROM; drop ipxe-qemu (#327)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/423",
+            "createdAt": "2026-12-06T18:02:12Z",
+            "updatedAt": "2026-12-06T18:18:52Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 421,
             "title": "device-mode: power-cycle can fire before RouterOS arms the update on slow (TCG) guests",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/421",
             "createdAt": "2026-12-06T01:04:05Z",
-            "updatedAt": "2026-12-06T01:04:05Z",
+            "updatedAt": "2026-12-06T15:24:47Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -853,7 +866,7 @@
               "P2",
               "ci:slow-platform-flake"
             ],
-            "milestone": null
+            "milestone": "0.9.0"
           },
           {
             "number": 415,
@@ -929,24 +942,6 @@
             "milestone": null
           },
           {
-            "number": 405,
-            "title": "CLI: table output — borderless columns, and an optional live QEMU stats column in list",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/405",
-            "createdAt": "2026-12-04T13:28:50Z",
-            "updatedAt": "2026-12-05T17:39:46Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:cli",
-              "P4",
-              "on-radar"
-            ],
-            "milestone": null
-          },
-          {
             "number": 404,
             "title": "snapshot: optional RouterOS :export saved alongside a VM snapshot",
             "author": "mobileskyfi",
@@ -961,24 +956,6 @@
               "area:cli",
               "area:library-api",
               "P3"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 403,
-            "title": "CLI: --json for disk and the networks overview / interfaces / sockets",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/403",
-            "createdAt": "2026-12-04T13:28:41Z",
-            "updatedAt": "2026-12-05T17:39:46Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:cli",
-              "P4",
-              "on-radar"
             ],
             "milestone": null
           },
@@ -1014,6 +991,25 @@
               "research"
             ],
             "milestone": null
+          },
+          {
+            "number": 400,
+            "title": "CLI: device profiles (--emulate-device) — shortcuts to ports/CPU/RAM from device data",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/400",
+            "createdAt": "2026-12-04T13:27:17Z",
+            "updatedAt": "2026-12-06T15:31:54Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:networking",
+              "area:cli",
+              "P4",
+              "needs-decision"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1021,8 +1017,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 50,
-        "totalPRs": 0,
+        "totalIssues": 48,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1568,9 +1564,9 @@
             "headBranch": "main",
             "headSha": "0cc371c7b6f45889f42a4e49df76fbd0359f62bf",
             "event": "schedule",
-            "runStartedAt": "2026-12-05T14:33:49Z",
-            "lastUpdatedAt": "2026-12-05T14:34:02Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/47531234658",
+            "runStartedAt": "2026-12-06T14:33:36Z",
+            "lastUpdatedAt": "2026-12-06T14:33:49Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/47661566931",
             "isHead": true
           }
         ]
@@ -3732,7 +3728,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=51a0a228f4b9e5dcc658bf238c837b287b4fc7ae",
-        "repos.quickchr.ci.headSha=bf86bca29599cb9c4a47541a44a9be4968af7524"
+        "repos.quickchr.ci.headSha=4a8c3fbcad6c8a778ee520e293ab777192a406f3"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47423658941"
@@ -3749,11 +3745,11 @@
       "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=e1baaf97a7661b5454cefc93dddff88af2e2edfa",
-        "repos.quickchr.ci.headSha=bf86bca29599cb9c4a47541a44a9be4968af7524"
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=bf86bca29599cb9c4a47541a44a9be4968af7524",
+        "repos.quickchr.ci.headSha=4a8c3fbcad6c8a778ee520e293ab777192a406f3"
       ],
       "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/47524693670"
+        "https://github.com/tikoci/quickchr/actions/runs/47655569050"
       ]
     },
     {
