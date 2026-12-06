@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-05T19:20:21.163Z",
+  "generatedAt": "2026-12-06T01:44:48.392Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 52,
-        "owner": 52,
+        "total": 50,
+        "owner": 50,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 53,
+      "fetched": 50,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,16 +96,21 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 416,
-        "title": "fix(network): confine mcast links to loopback and warn on macOS (#409)",
+        "number": 421,
+        "title": "device-mode: power-cycle can fire before RouterOS arms the update on slow (TCG) guests",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/416",
-        "createdAt": "2026-12-05T01:22:29Z",
-        "updatedAt": "2026-12-05T19:20:18Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
+        "url": "https://github.com/tikoci/quickchr/issues/421",
+        "createdAt": "2026-12-06T01:04:05Z",
+        "updatedAt": "2026-12-06T01:04:05Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:provisioning",
+          "P2",
+          "ci:slow-platform-flake"
+        ],
         "milestone": null
       },
       {
@@ -132,7 +137,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/410",
         "createdAt": "2026-12-04T19:14:44Z",
-        "updatedAt": "2026-12-05T17:40:19Z",
+        "updatedAt": "2026-12-05T20:32:55Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -145,30 +150,13 @@
         "milestone": "0.9.0"
       },
       {
-        "number": 409,
-        "title": "networking: confine mcast links to loopback (localaddr=127.0.0.1) and warn on macOS at create time",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/409",
-        "createdAt": "2026-12-04T19:14:38Z",
-        "updatedAt": "2026-12-05T01:38:26Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:networking",
-          "P3"
-        ],
-        "milestone": "0.9.0"
-      },
-      {
         "number": 408,
         "title": "CLI: set --add-network / --remove-network on an existing (stopped) machine",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/408",
         "createdAt": "2026-12-04T19:14:31Z",
-        "updatedAt": "2026-12-05T17:39:47Z",
+        "updatedAt": "2026-12-05T20:32:54Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -374,24 +362,6 @@
         "milestone": null
       },
       {
-        "number": 387,
-        "title": "research(forum): review MLAG thread 274744 against #343/#380 and draft a reply",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/387",
-        "createdAt": "2026-12-03T18:04:29Z",
-        "updatedAt": "2026-12-05T17:39:45Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:examples",
-          "P3",
-          "research",
-          "on-radar"
-        ],
-        "milestone": null
-      },
-      {
         "number": 381,
         "title": "networking: expose the listen-connect backend (reconnecting stream vs legacy) to callers",
         "author": "mobileskyfi",
@@ -416,14 +386,14 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/379",
         "createdAt": "2026-12-02T20:10:11Z",
-        "updatedAt": "2026-12-05T17:39:44Z",
+        "updatedAt": "2026-12-05T20:33:04Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:examples",
           "P3",
-          "on-radar"
+          "waiting"
         ],
         "milestone": null
       },
@@ -499,24 +469,6 @@
         "milestone": null
       },
       {
-        "number": 344,
-        "title": "networking: refuse mcast links on Windows — QEMU can't bind the group there",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/344",
-        "createdAt": "2026-11-30T18:31:55Z",
-        "updatedAt": "2026-12-05T17:34:38Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:networking",
-          "P3",
-          "platform:windows"
-        ],
-        "milestone": null
-      },
-      {
         "number": 328,
         "title": "Research: UEFI boot for x86 CHR on Apple Silicon (SeaBIOS vs fat-chr/OVMF under cross-arch TCG)",
         "author": "mobileskyfi",
@@ -541,7 +493,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/327",
         "createdAt": "2026-11-27T09:24:48Z",
-        "updatedAt": "2026-12-05T17:39:43Z",
+        "updatedAt": "2026-12-05T21:04:19Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -550,7 +502,7 @@
           "P3",
           "on-radar"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 325,
@@ -848,7 +800,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/141",
         "createdAt": "2026-08-12T23:55:03Z",
-        "updatedAt": "2026-12-05T17:42:07Z",
+        "updatedAt": "2026-12-05T20:32:53Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -867,7 +819,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/125",
         "createdAt": "2026-08-02T16:57:08Z",
-        "updatedAt": "2026-12-04T13:26:11Z",
+        "updatedAt": "2026-12-06T01:04:14Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -1001,7 +953,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/47",
         "createdAt": "2026-07-03T16:44:36Z",
-        "updatedAt": "2026-10-21T13:57:54Z",
+        "updatedAt": "2026-12-05T19:38:50Z",
         "isPR": false,
         "draft": null,
         "labels": [
