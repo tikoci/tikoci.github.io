@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-06T19:20:49.436Z",
+  "generatedAt": "2026-12-07T01:54:53.415Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 48,
-        "owner": 48,
+        "total": 46,
+        "owner": 46,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 49,
+      "fetched": 46,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,33 +96,20 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 423,
-        "title": "feat(qemu): new machines boot without the iPXE NIC ROM; drop ipxe-qemu (#327)",
+        "number": 424,
+        "title": "test: CLI subprocess tests can hang into Bun's 5 s limit with no diagnostic (cli-settings round-trip on main)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/423",
-        "createdAt": "2026-12-06T18:02:12Z",
-        "updatedAt": "2026-12-06T18:18:52Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 421,
-        "title": "device-mode: power-cycle can fire before RouterOS arms the update on slow (TCG) guests",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/421",
-        "createdAt": "2026-12-06T01:04:05Z",
-        "updatedAt": "2026-12-06T15:24:47Z",
+        "url": "https://github.com/tikoci/quickchr/issues/424",
+        "createdAt": "2026-12-06T21:16:49Z",
+        "updatedAt": "2026-12-07T01:18:07Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
-          "area:provisioning",
-          "P2",
-          "ci:slow-platform-flake"
+          "area:ci",
+          "P3",
+          "on-radar"
         ],
         "milestone": "0.9.0"
       },
@@ -224,14 +211,15 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/402",
         "createdAt": "2026-12-04T13:28:12Z",
-        "updatedAt": "2026-12-04T13:28:12Z",
+        "updatedAt": "2026-12-07T01:20:29Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "area:rest",
-          "P4"
+          "P4",
+          "on-radar"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 401,
@@ -428,24 +416,6 @@
         "milestone": null
       },
       {
-        "number": 358,
-        "title": "test(windows): where.exe oracle in windows-paths.test.ts hides its own failures",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/358",
-        "createdAt": "2026-12-01T01:53:22Z",
-        "updatedAt": "2026-12-01T23:42:34Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:ci",
-          "P3",
-          "platform:windows"
-        ],
-        "milestone": null
-      },
-      {
         "number": 328,
         "title": "Research: UEFI boot for x86 CHR on Apple Silicon (SeaBIOS vs fat-chr/OVMF under cross-arch TCG)",
         "author": "mobileskyfi",
@@ -462,24 +432,6 @@
           "platform:mac"
         ],
         "milestone": null
-      },
-      {
-        "number": 327,
-        "title": "Disable firmware network boot (iPXE ROM / EDK2 PXE) by default; opt-in flag",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/327",
-        "createdAt": "2026-11-27T09:24:48Z",
-        "updatedAt": "2026-12-06T18:02:13Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:qemu",
-          "P3",
-          "on-radar"
-        ],
-        "milestone": "0.9.0"
       },
       {
         "number": 325,
@@ -541,14 +493,15 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/295",
         "createdAt": "2026-11-19T22:02:18Z",
-        "updatedAt": "2026-12-06T15:31:13Z",
+        "updatedAt": "2026-12-07T01:21:38Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:library-api",
           "P4",
-          "consumer:tzsp-sniff"
+          "consumer:tzsp-sniff",
+          "on-radar"
         ],
         "milestone": "0.9.0"
       },
@@ -559,14 +512,15 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/292",
         "createdAt": "2026-11-19T21:34:40Z",
-        "updatedAt": "2026-12-06T15:31:13Z",
+        "updatedAt": "2026-12-07T01:21:38Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:library-api",
           "P2",
-          "consumer:tzsp-sniff"
+          "consumer:tzsp-sniff",
+          "on-radar"
         ],
         "milestone": "0.9.0"
       },
@@ -595,16 +549,17 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/279",
         "createdAt": "2026-11-16T22:46:44Z",
-        "updatedAt": "2026-12-04T18:58:57Z",
+        "updatedAt": "2026-12-07T01:21:37Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:ci",
           "P2",
-          "waiting"
+          "waiting",
+          "on-radar"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 263,
@@ -930,7 +885,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/47",
         "createdAt": "2026-07-03T16:44:36Z",
-        "updatedAt": "2026-12-05T19:38:50Z",
+        "updatedAt": "2026-12-06T21:18:01Z",
         "isPR": false,
         "draft": null,
         "labels": [

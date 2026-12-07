@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T19:20:49.436Z",
+  "generatedAt": "2026-12-07T01:54:53.415Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "4a8c3fbcad6c8a778ee520e293ab777192a406f3",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/4a8c3fbcad6c8a778ee520e293ab777192a406f3",
+        "headSha": "29356fb9f3f5a6774f28df292bd68cb8915fd6a6",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/29356fb9f3f5a6774f28df292bd68cb8915fd6a6",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "4a8c3fbcad6c8a778ee520e293ab777192a406f3",
+            "headSha": "29356fb9f3f5a6774f28df292bd68cb8915fd6a6",
             "event": "push",
-            "runStartedAt": "2026-12-06T17:37:37Z",
-            "lastUpdatedAt": "2026-12-06T17:41:04Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47680253493",
+            "runStartedAt": "2026-12-07T01:15:02Z",
+            "lastUpdatedAt": "2026-12-07T01:18:56Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/47727765995",
             "isHead": true
           },
           {
@@ -814,23 +814,23 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 48,
-            "owner": 48,
+            "total": 46,
+            "owner": 46,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 49,
+          "fetched": 46,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -838,33 +838,20 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 423,
-            "title": "feat(qemu): new machines boot without the iPXE NIC ROM; drop ipxe-qemu (#327)",
+            "number": 424,
+            "title": "test: CLI subprocess tests can hang into Bun's 5 s limit with no diagnostic (cli-settings round-trip on main)",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/423",
-            "createdAt": "2026-12-06T18:02:12Z",
-            "updatedAt": "2026-12-06T18:18:52Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 421,
-            "title": "device-mode: power-cycle can fire before RouterOS arms the update on slow (TCG) guests",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/421",
-            "createdAt": "2026-12-06T01:04:05Z",
-            "updatedAt": "2026-12-06T15:24:47Z",
+            "url": "https://github.com/tikoci/quickchr/issues/424",
+            "createdAt": "2026-12-06T21:16:49Z",
+            "updatedAt": "2026-12-07T01:18:07Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "bug",
-              "area:provisioning",
-              "P2",
-              "ci:slow-platform-flake"
+              "area:ci",
+              "P3",
+              "on-radar"
             ],
             "milestone": "0.9.0"
           },
@@ -966,14 +953,15 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/402",
             "createdAt": "2026-12-04T13:28:12Z",
-            "updatedAt": "2026-12-04T13:28:12Z",
+            "updatedAt": "2026-12-07T01:20:29Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "area:rest",
-              "P4"
+              "P4",
+              "on-radar"
             ],
-            "milestone": null
+            "milestone": "0.9.0"
           },
           {
             "number": 401,
@@ -1010,6 +998,22 @@
               "needs-decision"
             ],
             "milestone": null
+          },
+          {
+            "number": 398,
+            "title": "test: audit for assertions that cannot fail (checks on paths/values the code never produces)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/398",
+            "createdAt": "2026-12-04T13:26:00Z",
+            "updatedAt": "2026-12-04T13:26:00Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:ci",
+              "P3"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1017,8 +1021,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 48,
-        "totalPRs": 1,
+        "totalIssues": 46,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3728,7 +3732,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=51a0a228f4b9e5dcc658bf238c837b287b4fc7ae",
-        "repos.quickchr.ci.headSha=4a8c3fbcad6c8a778ee520e293ab777192a406f3"
+        "repos.quickchr.ci.headSha=29356fb9f3f5a6774f28df292bd68cb8915fd6a6"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47423658941"
@@ -3746,7 +3750,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[RouterOS Versions].headSha=bf86bca29599cb9c4a47541a44a9be4968af7524",
-        "repos.quickchr.ci.headSha=4a8c3fbcad6c8a778ee520e293ab777192a406f3"
+        "repos.quickchr.ci.headSha=29356fb9f3f5a6774f28df292bd68cb8915fd6a6"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47655569050"
