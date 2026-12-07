@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T01:54:53.415Z",
+  "generatedAt": "2026-12-07T11:41:03.463Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -13,13 +13,13 @@
     },
     "testing": {
       "state": "ok",
-      "version": "7.25.2",
-      "raw": "7.25.2 1795173070"
+      "version": "7.26rc1",
+      "raw": "7.26rc1 1796386861"
     },
     "development": {
       "state": "ok",
-      "version": "7.26beta8",
-      "raw": "7.26beta8 1795778789"
+      "version": "7.26rc1",
+      "raw": "7.26rc1 1796386861"
     },
     "long-term": {
       "state": "ok",

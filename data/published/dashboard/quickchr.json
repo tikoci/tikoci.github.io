@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-07T01:54:53.415Z",
+  "generatedAt": "2026-12-07T11:41:03.463Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -56,12 +56,12 @@
         "covered": true
       },
       "testing": {
-        "version": "7.25.2",
-        "covered": true
+        "version": "7.26rc1",
+        "covered": false
       },
       "development": {
-        "version": "7.26beta8",
-        "covered": true
+        "version": "7.26rc1",
+        "covered": false
       },
       "long-term": {
         "version": "7.24.7",
@@ -72,23 +72,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 46,
-        "owner": 46,
+        "total": 44,
+        "owner": 44,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 46,
+      "fetched": 45,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -96,13 +96,44 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 430,
+        "title": "feat!: drop the OS keychain for MikroTik.com license credentials (#410, #283)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/430",
+        "createdAt": "2026-12-07T05:53:09Z",
+        "updatedAt": "2026-12-07T06:25:31Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 429,
+        "title": "ci-data: metrics records carry no run attempt — a rerun leg that dies before upload inherits the previous attempt's metrics",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/429",
+        "createdAt": "2026-12-07T03:34:55Z",
+        "updatedAt": "2026-12-07T03:34:55Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:ci",
+          "P3",
+          "on-radar"
+        ],
+        "milestone": null
+      },
+      {
         "number": 424,
         "title": "test: CLI subprocess tests can hang into Bun's 5 s limit with no diagnostic (cli-settings round-trip on main)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/424",
         "createdAt": "2026-12-06T21:16:49Z",
-        "updatedAt": "2026-12-07T01:18:07Z",
+        "updatedAt": "2026-12-07T02:46:26Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -137,7 +168,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/410",
         "createdAt": "2026-12-04T19:14:44Z",
-        "updatedAt": "2026-12-05T20:32:55Z",
+        "updatedAt": "2026-12-07T06:08:25Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -156,7 +187,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/408",
         "createdAt": "2026-12-04T19:14:31Z",
-        "updatedAt": "2026-12-05T20:32:54Z",
+        "updatedAt": "2026-12-07T02:46:27Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -203,23 +234,6 @@
           "P3"
         ],
         "milestone": null
-      },
-      {
-        "number": 402,
-        "title": "bun: re-test the node:http req.destroy() silence on current Bun; report upstream or retire the workaround",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/402",
-        "createdAt": "2026-12-04T13:28:12Z",
-        "updatedAt": "2026-12-07T01:20:29Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:rest",
-          "P4",
-          "on-radar"
-        ],
-        "milestone": "0.9.0"
       },
       {
         "number": 401,
@@ -270,23 +284,6 @@
         "labels": [
           "area:ci",
           "P3"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 397,
-        "title": "ci: a red ci.yml on main must not be silent — extend the freshness gate (or equivalent) beyond main.yml",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/397",
-        "createdAt": "2026-12-04T13:25:55Z",
-        "updatedAt": "2026-12-04T13:25:55Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:ci",
-          "P2"
         ],
         "milestone": null
       },
@@ -457,7 +454,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/321",
         "createdAt": "2026-11-24T18:57:50Z",
-        "updatedAt": "2026-12-05T17:42:08Z",
+        "updatedAt": "2026-12-07T02:46:15Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -466,7 +463,7 @@
           "P3",
           "on-radar"
         ],
-        "milestone": null
+        "milestone": "0.9.0"
       },
       {
         "number": 306,
@@ -493,17 +490,16 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/295",
         "createdAt": "2026-11-19T22:02:18Z",
-        "updatedAt": "2026-12-07T01:21:38Z",
+        "updatedAt": "2026-12-07T02:46:21Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:library-api",
           "P4",
-          "consumer:tzsp-sniff",
-          "on-radar"
+          "consumer:tzsp-sniff"
         ],
-        "milestone": "0.9.0"
+        "milestone": null
       },
       {
         "number": 292,
@@ -512,7 +508,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/292",
         "createdAt": "2026-11-19T21:34:40Z",
-        "updatedAt": "2026-12-07T01:21:38Z",
+        "updatedAt": "2026-12-07T02:46:22Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -522,7 +518,7 @@
           "consumer:tzsp-sniff",
           "on-radar"
         ],
-        "milestone": "0.9.0"
+        "milestone": null
       },
       {
         "number": 280,
@@ -531,7 +527,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/280",
         "createdAt": "2026-11-17T03:20:08Z",
-        "updatedAt": "2026-12-04T20:45:10Z",
+        "updatedAt": "2026-12-07T02:46:28Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -541,25 +537,6 @@
           "consumer:centrs"
         ],
         "milestone": null
-      },
-      {
-        "number": 279,
-        "title": "ci: house tikoci-ci alignment — linter skip in CI, cancel-on-main",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/279",
-        "createdAt": "2026-11-16T22:46:44Z",
-        "updatedAt": "2026-12-07T01:21:37Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:ci",
-          "P2",
-          "waiting",
-          "on-radar"
-        ],
-        "milestone": "0.9.0"
       },
       {
         "number": 263,
@@ -712,7 +689,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/145",
         "createdAt": "2026-09-16T21:14:34Z",
-        "updatedAt": "2026-11-21T18:28:53Z",
+        "updatedAt": "2026-12-07T02:46:24Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -784,7 +761,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/106",
         "createdAt": "2026-07-28T21:18:07Z",
-        "updatedAt": "2026-12-04T13:25:25Z",
+        "updatedAt": "2026-12-07T02:46:23Z",
         "isPR": false,
         "draft": null,
         "labels": [
