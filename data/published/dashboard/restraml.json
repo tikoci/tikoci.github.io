@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-07T11:41:03.463Z",
+  "generatedAt": "2026-12-08T02:10:26.291Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,6 +10,7 @@
     "locator": "contents-dirs:docs",
     "kind": "published",
     "coverage": [
+      "7.26rc1",
       "7.26beta8",
       "7.26beta7",
       "7.26beta5",
@@ -85,7 +86,7 @@
       "7.9.2",
       "7.9"
     ],
-    "totalKnown": 74,
+    "totalKnown": 75,
     "truncated": true,
     "channels": {
       "stable": {
@@ -94,11 +95,11 @@
       },
       "testing": {
         "version": "7.26rc1",
-        "covered": false
+        "covered": true
       },
       "development": {
         "version": "7.26rc1",
-        "covered": false
+        "covered": true
       },
       "long-term": {
         "version": "7.24.7",

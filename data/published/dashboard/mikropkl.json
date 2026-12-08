@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "mikropkl",
-  "generatedAt": "2026-12-07T11:41:03.463Z",
+  "generatedAt": "2026-12-08T02:10:26.291Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,6 +10,7 @@
     "locator": "github-tags:",
     "kind": "tagged",
     "coverage": [
+      "7.26rc1",
       "7.26beta8",
       "7.26beta7",
       "7.26beta5",
@@ -108,8 +109,7 @@
       "7.19beta6",
       "7.19beta5",
       "7.19beta4",
-      "7.18.2",
-      "7.18.1"
+      "7.18.2"
     ],
     "totalKnown": 100,
     "truncated": true,
@@ -120,11 +120,11 @@
       },
       "testing": {
         "version": "7.26rc1",
-        "covered": false
+        "covered": true
       },
       "development": {
         "version": "7.26rc1",
-        "covered": false
+        "covered": true
       },
       "long-term": {
         "version": "7.24.7",

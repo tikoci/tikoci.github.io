@@ -1,8 +1,21 @@
 [
   {
+    "name": "fat-chr",
+    "description": "Builder for CHR images with UEFI support (testing)",
+    "stars": 66,
+    "language": "Shell",
+    "topics": [
+      "chr",
+      "routeros",
+      "uefi"
+    ],
+    "html_url": "https://github.com/tikoci/fat-chr",
+    "category": "virtualization"
+  },
+  {
     "name": "routeros-skills",
     "description": "Custom instruction SKILL.md for MikroTik RouterOS v7",
-    "stars": 100,
+    "stars": 101,
     "language": "Shell",
     "topics": [
       "claude",
@@ -93,19 +106,6 @@
     ],
     "html_url": "https://github.com/tikoci/netinstall",
     "category": "containers"
-  },
-  {
-    "name": "fat-chr",
-    "description": "Builder for CHR images with UEFI support (testing)",
-    "stars": 65,
-    "language": "Shell",
-    "topics": [
-      "chr",
-      "routeros",
-      "uefi"
-    ],
-    "html_url": "https://github.com/tikoci/fat-chr",
-    "category": "virtualization"
   },
   {
     "name": "mikropkl",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-07T11:41:03.463Z",
+  "generatedAt": "2026-12-08T02:10:26.291Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 23,
-        "owner": 23,
+        "total": 24,
+        "owner": 24,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,31 @@
       }
     },
     "page": {
-      "fetched": 28,
+      "fetched": 29,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 687,
+        "title": "quickchr range ^0.5.4 nests an old quickchr next to 0.9.x; --quickchr REST fails on --secure-login machines",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/687",
+        "createdAt": "2026-12-07T17:58:28Z",
+        "updatedAt": "2026-12-07T17:58:28Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "dependencies",
+          "provider-quickchr",
+          "from-app-t3code"
+        ],
+        "milestone": null
+      },
       {
         "number": 686,
         "title": "build(deps): bump the npm group across 1 directory with 5 updates",
