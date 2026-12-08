@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-08T02:10:26.291Z",
+  "generatedAt": "2026-12-08T13:21:07.701Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -73,29 +73,78 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 43,
-        "owner": 43,
+        "total": 45,
+        "owner": 45,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 43,
+      "fetched": 46,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 439,
+        "title": "secure-login setting overrides 'add --no-secure-login' on the machine's first start",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/439",
+        "createdAt": "2026-12-08T05:20:23Z",
+        "updatedAt": "2026-12-08T05:20:23Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:cli",
+          "area:provisioning",
+          "P3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 437,
+        "title": "Ground DHCP route ordering and SLiRP management (#258)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/437",
+        "createdAt": "2026-12-08T03:11:56Z",
+        "updatedAt": "2026-12-08T04:14:55Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 436,
+        "title": "research(app): how RouterOS picks /app assumed-router-ip, and hostfwd'd /app ports once a LAN is the default route",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/436",
+        "createdAt": "2026-12-08T02:51:05Z",
+        "updatedAt": "2026-12-08T02:51:05Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:networking",
+          "P4",
+          "research",
+          "consumer:app-t3code"
+        ],
+        "milestone": null
+      },
       {
         "number": 432,
         "title": "examples(mlag): spanning tree on (RSTP/MSTP) with an access switch — cross-check narrowin's 7.26 numbers",
@@ -173,7 +222,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/408",
         "createdAt": "2026-12-04T19:14:31Z",
-        "updatedAt": "2026-12-07T02:46:27Z",
+        "updatedAt": "2026-12-08T02:51:18Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -504,7 +553,7 @@
           "consumer:tzsp-sniff",
           "on-radar"
         ],
-        "milestone": "0.9.1"
+        "milestone": "0.10.0"
       },
       {
         "number": 263,
@@ -527,12 +576,12 @@
       },
       {
         "number": 258,
-        "title": "networking: own the user-mode DHCP client's route policy when a real network is attached",
+        "title": "networking: DHCP clients on real NICs with progressive route distances; user NIC at 100",
         "author": "Amm0Bot",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/258",
         "createdAt": "2026-11-07T19:34:57Z",
-        "updatedAt": "2026-12-07T17:59:03Z",
+        "updatedAt": "2026-12-08T03:12:34Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -540,10 +589,9 @@
           "area:networking",
           "area:provisioning",
           "P3",
-          "needs-decision",
           "consumer:app-t3code"
         ],
-        "milestone": "0.9.1"
+        "milestone": "0.10.0"
       },
       {
         "number": 243,
@@ -731,7 +779,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/106",
         "createdAt": "2026-07-28T21:18:07Z",
-        "updatedAt": "2026-12-07T17:59:05Z",
+        "updatedAt": "2026-12-08T12:14:34Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -740,7 +788,7 @@
           "area:ci",
           "P2"
         ],
-        "milestone": "0.9.1"
+        "milestone": "0.10.0"
       },
       {
         "number": 73,
