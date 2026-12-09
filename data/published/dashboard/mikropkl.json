@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "mikropkl",
-  "generatedAt": "2026-12-09T00:48:30.513Z",
+  "generatedAt": "2026-12-09T12:52:41.203Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -115,20 +115,20 @@
     "truncated": true,
     "channels": {
       "stable": {
-        "version": "7.25.2",
-        "covered": true
+        "version": "7.25.3",
+        "covered": false
       },
       "testing": {
-        "version": "7.26rc1",
-        "covered": true
+        "version": "7.26rc2",
+        "covered": false
       },
       "development": {
-        "version": "7.26rc1",
-        "covered": true
+        "version": "7.26rc2",
+        "covered": false
       },
       "long-term": {
-        "version": "7.24.7",
-        "covered": true
+        "version": "7.24.8",
+        "covered": false
       }
     }
   },

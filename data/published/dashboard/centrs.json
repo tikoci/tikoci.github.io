@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-09T00:48:30.513Z",
+  "generatedAt": "2026-12-09T12:52:41.203Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,44 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 26,
-        "owner": 26,
+        "total": 25,
+        "owner": 25,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 5,
-        "owner": 3,
+        "total": 4,
+        "owner": 2,
         "external": 0,
         "bot": 2,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 31,
+      "fetched": 29,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 691,
-        "title": "fix(deps): accept every quickchr 0.x from 0.5.4 (#687)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/691",
-        "createdAt": "2026-12-08T23:28:06Z",
-        "updatedAt": "2026-12-09T00:26:18Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "skip-review"
-        ],
-        "milestone": null
-      },
       {
         "number": 690,
         "title": "devices list creates an unencrypted CDB, even with CENTRS_CDB_PASSWORD_FILE set",
@@ -102,31 +87,13 @@
         "milestone": null
       },
       {
-        "number": 687,
-        "title": "quickchr range ^0.5.4 nests an old quickchr next to 0.9.x; --quickchr REST fails on --secure-login machines",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/687",
-        "createdAt": "2026-12-07T17:58:28Z",
-        "updatedAt": "2026-12-09T00:26:19Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "dependencies",
-          "provider-quickchr",
-          "from-app-t3code"
-        ],
-        "milestone": null
-      },
-      {
         "number": 686,
         "title": "build(deps): bump the npm group across 1 directory with 5 updates",
         "author": "dependabot[bot]",
         "authorClass": "bot",
         "url": "https://github.com/tikoci/centrs/pull/686",
         "createdAt": "2026-12-04T01:49:57Z",
-        "updatedAt": "2026-12-04T01:50:01Z",
+        "updatedAt": "2026-12-09T01:25:24Z",
         "isPR": true,
         "draft": false,
         "labels": [

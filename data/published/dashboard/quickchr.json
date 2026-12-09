@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-09T00:48:30.513Z",
+  "generatedAt": "2026-12-09T12:52:41.203Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -53,28 +53,28 @@
     "truncated": true,
     "channels": {
       "stable": {
-        "version": "7.25.2",
-        "covered": true
+        "version": "7.25.3",
+        "covered": false
       },
       "testing": {
-        "version": "7.26rc1",
-        "covered": true
+        "version": "7.26rc2",
+        "covered": false
       },
       "development": {
-        "version": "7.26rc1",
-        "covered": true
+        "version": "7.26rc2",
+        "covered": false
       },
       "long-term": {
-        "version": "7.24.7",
-        "covered": true
+        "version": "7.24.8",
+        "covered": false
       }
     }
   },
   "work": {
     "counts": {
       "issues": {
-        "total": 47,
-        "owner": 47,
+        "total": 45,
+        "owner": 45,
         "external": 0,
         "bot": 0
       },
@@ -89,7 +89,7 @@
       }
     },
     "page": {
-      "fetched": 47,
+      "fetched": 45,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -97,40 +97,39 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 448,
-        "title": "networking: first-boot static addresses on NICs (address=…, /ip/address only — the static counterpart of #258)",
+        "number": 452,
+        "title": "secure-login setting: the CLI resolves it from a record read before the machine lock (races with clean / add)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/448",
-        "createdAt": "2026-12-08T21:52:14Z",
-        "updatedAt": "2026-12-08T21:52:21Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "area:provisioning",
-          "P3",
-          "needs-decision"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 447,
-        "title": "provisioning: a concurrent clean between start's snapshot and the machine lock skips first-boot provisioning",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/447",
-        "createdAt": "2026-12-08T21:51:53Z",
-        "updatedAt": "2026-12-08T21:51:53Z",
+        "url": "https://github.com/tikoci/quickchr/issues/452",
+        "createdAt": "2026-12-09T03:19:18Z",
+        "updatedAt": "2026-12-09T03:19:18Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
+          "area:cli",
           "area:provisioning",
           "P4"
         ],
         "milestone": null
+      },
+      {
+        "number": 450,
+        "title": "console exec: a timed-out command with no footer (ping without count=, print follow) leaves the serial console stuck",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/450",
+        "createdAt": "2026-12-09T02:26:11Z",
+        "updatedAt": "2026-12-09T02:26:11Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": "0.10.0"
       },
       {
         "number": 445,
@@ -139,7 +138,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/445",
         "createdAt": "2026-12-08T19:29:53Z",
-        "updatedAt": "2026-12-08T19:29:53Z",
+        "updatedAt": "2026-12-09T01:51:38Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -149,25 +148,7 @@
           "platform:windows",
           "ci:slow-platform-flake"
         ],
-        "milestone": "0.10.0"
-      },
-      {
-        "number": 439,
-        "title": "secure-login setting overrides 'add --no-secure-login' on the machine's first start",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/439",
-        "createdAt": "2026-12-08T05:20:23Z",
-        "updatedAt": "2026-12-08T05:20:23Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:cli",
-          "area:provisioning",
-          "P3"
-        ],
-        "milestone": null
+        "milestone": "0.10.1"
       },
       {
         "number": 436,
@@ -264,17 +245,16 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/408",
         "createdAt": "2026-12-04T19:14:31Z",
-        "updatedAt": "2026-12-08T02:51:18Z",
+        "updatedAt": "2026-12-09T01:51:45Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:networking",
           "area:cli",
-          "P3",
-          "on-radar"
+          "P3"
         ],
-        "milestone": null
+        "milestone": "0.10.0"
       },
       {
         "number": 406,
@@ -301,16 +281,17 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/404",
         "createdAt": "2026-12-04T13:28:46Z",
-        "updatedAt": "2026-12-05T17:29:04Z",
+        "updatedAt": "2026-12-09T01:51:42Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "enhancement",
           "area:cli",
           "area:library-api",
-          "P3"
+          "P3",
+          "needs-decision"
         ],
-        "milestone": null
+        "milestone": "0.10.1"
       },
       {
         "number": 401,
@@ -525,24 +506,6 @@
         "milestone": null
       },
       {
-        "number": 321,
-        "title": "console exec: the typed-ahead sentinel quits interactive RouterOS views ([Q quit…]), cutting the command short",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/321",
-        "createdAt": "2026-11-24T18:57:50Z",
-        "updatedAt": "2026-12-07T17:59:18Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:library-api",
-          "P3",
-          "on-radar"
-        ],
-        "milestone": null
-      },
-      {
         "number": 306,
         "title": "agents: review and adopt tikoci house conventions (AGENTS.md entry, CLAUDE.md import, instructions → skills)",
         "author": "mobileskyfi",
@@ -585,7 +548,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/292",
         "createdAt": "2026-11-19T21:34:40Z",
-        "updatedAt": "2026-12-07T17:59:07Z",
+        "updatedAt": "2026-12-09T01:29:49Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -595,7 +558,7 @@
           "consumer:tzsp-sniff",
           "on-radar"
         ],
-        "milestone": "0.10.0"
+        "milestone": "0.10.1"
       },
       {
         "number": 263,
@@ -802,7 +765,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/106",
         "createdAt": "2026-07-28T21:18:07Z",
-        "updatedAt": "2026-12-08T12:14:34Z",
+        "updatedAt": "2026-12-09T01:29:27Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -811,7 +774,7 @@
           "area:ci",
           "P2"
         ],
-        "milestone": "0.10.0"
+        "milestone": "0.10.1"
       },
       {
         "number": 73,

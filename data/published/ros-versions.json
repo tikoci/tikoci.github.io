@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T00:48:30.513Z",
+  "generatedAt": "2026-12-09T12:52:41.203Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -8,23 +8,23 @@
   "channels": {
     "stable": {
       "state": "ok",
-      "version": "7.25.2",
-      "raw": "7.25.2 1795173070"
+      "version": "7.25.3",
+      "raw": "7.25.3 1796645366"
     },
     "testing": {
       "state": "ok",
-      "version": "7.26rc1",
-      "raw": "7.26rc1 1796386861"
+      "version": "7.26rc2",
+      "raw": "7.26rc2 1796733836"
     },
     "development": {
       "state": "ok",
-      "version": "7.26rc1",
-      "raw": "7.26rc1 1796386861"
+      "version": "7.26rc2",
+      "raw": "7.26rc2 1796733836"
     },
     "long-term": {
       "state": "ok",
-      "version": "7.24.7",
-      "raw": "7.24.7 1795077769"
+      "version": "7.24.8",
+      "raw": "7.24.8 1796642033"
     }
   }
 }
