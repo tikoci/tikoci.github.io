@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-08T13:21:07.701Z",
+  "generatedAt": "2026-12-09T00:48:30.513Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 24,
-        "owner": 24,
+        "total": 26,
+        "owner": 26,
         "external": 0,
         "bot": 0
       },
@@ -25,7 +25,7 @@
       }
     },
     "page": {
-      "fetched": 29,
+      "fetched": 31,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,13 +33,82 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 691,
+        "title": "fix(deps): accept every quickchr 0.x from 0.5.4 (#687)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/691",
+        "createdAt": "2026-12-08T23:28:06Z",
+        "updatedAt": "2026-12-09T00:26:18Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "skip-review"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 690,
+        "title": "devices list creates an unencrypted CDB, even with CENTRS_CDB_PASSWORD_FILE set",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/690",
+        "createdAt": "2026-12-08T23:23:13Z",
+        "updatedAt": "2026-12-08T23:23:13Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "needs-decision",
+          "cmd-devices",
+          "from-app-t3code"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 689,
+        "title": "devices: config directories follow the umask (0777 under /container/shell)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/689",
+        "createdAt": "2026-12-08T23:23:11Z",
+        "updatedAt": "2026-12-08T23:23:11Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "hardening",
+          "cmd-devices",
+          "from-app-t3code"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 688,
+        "title": "explain/execute: /console/inspect is classified write-shaped, so execute asks for --yes",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/688",
+        "createdAt": "2026-12-08T23:23:10Z",
+        "updatedAt": "2026-12-08T23:23:10Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "cmd-execute",
+          "cmd-explain",
+          "from-app-t3code"
+        ],
+        "milestone": null
+      },
+      {
         "number": 687,
         "title": "quickchr range ^0.5.4 nests an old quickchr next to 0.9.x; --quickchr REST fails on --secure-login machines",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/687",
         "createdAt": "2026-12-07T17:58:28Z",
-        "updatedAt": "2026-12-07T17:58:28Z",
+        "updatedAt": "2026-12-09T00:26:19Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -146,19 +215,6 @@
         "milestone": null
       },
       {
-        "number": 679,
-        "title": "test: give the integration tier a hermetic HOME (#654)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/679",
-        "createdAt": "2026-11-26T23:54:30Z",
-        "updatedAt": "2026-11-29T14:01:46Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
         "number": 677,
         "title": "execute/mac-telnet: a print that opens the pager (RouterOS 7.17+) times out, and the pager eats the next command",
         "author": "mobileskyfi",
@@ -189,22 +245,6 @@
           "bug",
           "cmd-execute",
           "provider-cmr"
-        ],
-        "milestone": "next"
-      },
-      {
-        "number": 654,
-        "title": "CHR integration tests read the developer's real CDB and centrs.env (fail with an encrypted CDB)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/654",
-        "createdAt": "2026-11-12T00:50:30Z",
-        "updatedAt": "2026-11-29T13:56:13Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "QA"
         ],
         "milestone": "next"
       },

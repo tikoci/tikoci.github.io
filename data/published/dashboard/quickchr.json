@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-08T13:21:07.701Z",
+  "generatedAt": "2026-12-09T00:48:30.513Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -73,29 +73,84 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 45,
-        "owner": 45,
+        "total": 47,
+        "owner": 47,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 46,
+      "fetched": 47,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 448,
+        "title": "networking: first-boot static addresses on NICs (address=…, /ip/address only — the static counterpart of #258)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/448",
+        "createdAt": "2026-12-08T21:52:14Z",
+        "updatedAt": "2026-12-08T21:52:21Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "area:provisioning",
+          "P3",
+          "needs-decision"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 447,
+        "title": "provisioning: a concurrent clean between start's snapshot and the machine lock skips first-boot provisioning",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/447",
+        "createdAt": "2026-12-08T21:51:53Z",
+        "updatedAt": "2026-12-08T21:51:53Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:provisioning",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 445,
+        "title": "test(windows): where.exe oracle still times out on windows-latest (x64) — 10 s per lookup isn't enough; 5 failures since 11-20",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/445",
+        "createdAt": "2026-12-08T19:29:53Z",
+        "updatedAt": "2026-12-08T19:29:53Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:ci",
+          "P3",
+          "platform:windows",
+          "ci:slow-platform-flake"
+        ],
+        "milestone": "0.10.0"
+      },
       {
         "number": 439,
         "title": "secure-login setting overrides 'add --no-secure-login' on the machine's first start",
@@ -112,19 +167,6 @@
           "area:provisioning",
           "P3"
         ],
-        "milestone": null
-      },
-      {
-        "number": 437,
-        "title": "Ground DHCP route ordering and SLiRP management (#258)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/437",
-        "createdAt": "2026-12-08T03:11:56Z",
-        "updatedAt": "2026-12-08T04:14:55Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       },
       {
@@ -152,7 +194,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/432",
         "createdAt": "2026-12-07T13:40:45Z",
-        "updatedAt": "2026-12-07T13:40:45Z",
+        "updatedAt": "2026-12-08T13:35:07Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -347,7 +389,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/388",
         "createdAt": "2026-12-03T18:29:22Z",
-        "updatedAt": "2026-12-07T13:40:54Z",
+        "updatedAt": "2026-12-08T13:35:08Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -573,25 +615,6 @@
           "on-radar"
         ],
         "milestone": null
-      },
-      {
-        "number": 258,
-        "title": "networking: DHCP clients on real NICs with progressive route distances; user NIC at 100",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/258",
-        "createdAt": "2026-11-07T19:34:57Z",
-        "updatedAt": "2026-12-08T03:12:34Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "area:provisioning",
-          "P3",
-          "consumer:app-t3code"
-        ],
-        "milestone": "0.10.0"
       },
       {
         "number": 243,

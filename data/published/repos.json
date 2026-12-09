@@ -1,5 +1,14 @@
 [
   {
+    "name": "m2ir",
+    "description": "Unified YAML schema (CC0) for MikroTik RouterOS binary formats — M2/nv::message, WinBox app protocol & CDB, MNDP, Dude object store, RoMON. A reference knowledge base.",
+    "stars": 5,
+    "language": "TypeScript",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/m2ir",
+    "category": "dev-tools"
+  },
+  {
     "name": "fat-chr",
     "description": "Builder for CHR images with UEFI support (testing)",
     "stars": 66,
@@ -122,15 +131,6 @@
     ],
     "html_url": "https://github.com/tikoci/mikropkl",
     "category": "virtualization"
-  },
-  {
-    "name": "m2ir",
-    "description": "Unified YAML schema (CC0) for MikroTik RouterOS binary formats — M2/nv::message, WinBox app protocol & CDB, MNDP, Dude object store, RoMON. A reference knowledge base.",
-    "stars": 4,
-    "language": "TypeScript",
-    "topics": [],
-    "html_url": "https://github.com/tikoci/m2ir",
-    "category": "dev-tools"
   },
   {
     "name": "mikrotik-gpl",
