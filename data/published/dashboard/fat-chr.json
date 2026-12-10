@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "fat-chr",
-  "generatedAt": "2026-12-09T12:52:41.203Z",
+  "generatedAt": "2026-12-10T04:14:56.853Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,6 +10,7 @@
     "locator": "github-releases:",
     "kind": "published",
     "coverage": [
+      "7.26rc2",
       "7.26rc1",
       "7.26beta8",
       "7.26beta7",
@@ -17,6 +18,7 @@
       "7.26beta4",
       "7.26beta3",
       "7.26beta1",
+      "7.25.3",
       "7.25.2",
       "7.25.1",
       "7.25",
@@ -26,6 +28,7 @@
       "7.25beta5",
       "7.25beta4",
       "7.25beta3",
+      "7.24.8",
       "7.24.7",
       "7.24.6",
       "7.24.5",
@@ -100,9 +103,6 @@
       "7.20rc3",
       "7.20rc2",
       "7.20rc1",
-      "7.20beta9",
-      "7.20beta8",
-      "7.20beta7",
       "7.19.6",
       "7.19.4",
       "7.19.3",
@@ -116,19 +116,19 @@
     "channels": {
       "stable": {
         "version": "7.25.3",
-        "covered": false
+        "covered": true
       },
       "testing": {
         "version": "7.26rc2",
-        "covered": false
+        "covered": true
       },
       "development": {
         "version": "7.26rc2",
-        "covered": false
+        "covered": true
       },
       "long-term": {
         "version": "7.24.8",
-        "covered": false
+        "covered": true
       }
     }
   },

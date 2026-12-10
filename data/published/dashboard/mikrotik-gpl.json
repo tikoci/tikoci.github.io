@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "mikrotik-gpl",
-  "generatedAt": "2026-12-09T12:52:41.203Z",
+  "generatedAt": "2026-12-10T04:14:56.853Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,6 +10,7 @@
     "locator": "github-tags:",
     "kind": "published",
     "coverage": [
+      "7.25.3",
       "7.25.2",
       "7.25.1",
       "7.25",
@@ -75,12 +76,12 @@
       "7.19beta5",
       "7.18.2"
     ],
-    "totalKnown": 64,
+    "totalKnown": 65,
     "truncated": true,
     "channels": {
       "stable": {
         "version": "7.25.3",
-        "covered": false
+        "covered": true
       },
       "long-term": {
         "version": "7.24.8",

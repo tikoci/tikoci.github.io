@@ -1,5 +1,13 @@
 [
   {
+    "name": "mcp-discourse",
+    "description": "MCP server — Discourse forum archive as SQLite FTS5 retrieval for LLM agents; home of the @Amm0Bot posting skills",
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/mcp-discourse"
+  },
+  {
     "name": "m2ir",
     "description": "Unified YAML schema (CC0) for MikroTik RouterOS binary formats — M2/nv::message, WinBox app protocol & CDB, MNDP, Dude object store, RoMON. A reference knowledge base.",
     "stars": 5,
