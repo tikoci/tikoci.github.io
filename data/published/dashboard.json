@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T04:14:56.853Z",
+  "generatedAt": "2026-12-10T19:53:00.563Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -133,12 +133,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
+            "headSha": "a8fc2c5623e0aa44884bb1a29d92e07d7e56c7cc",
             "event": "schedule",
-            "runStartedAt": "2026-12-09T17:35:41Z",
-            "lastUpdatedAt": "2026-12-09T17:37:36Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/48363533003",
-            "isHead": false
+            "runStartedAt": "2026-12-10T19:11:27Z",
+            "lastUpdatedAt": "2026-12-10T19:12:51Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/48625153680",
+            "isHead": true
           },
           {
             "configured": "Build: Base Schema",
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-09T17:42:03Z",
-            "lastUpdatedAt": "2026-12-09T17:46:02Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/48364830129",
+            "runStartedAt": "2026-12-10T19:18:58Z",
+            "lastUpdatedAt": "2026-12-10T19:19:11Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/48626641431",
             "isHead": true
           },
           {
@@ -616,10 +616,10 @@
             "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
-            "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-09T17:43:02Z",
-            "lastUpdatedAt": "2026-12-09T17:45:18Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/48365027439",
+            "event": "schedule",
+            "runStartedAt": "2026-12-10T13:27:03Z",
+            "lastUpdatedAt": "2026-12-10T13:27:28Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/48556393471",
             "isHead": true
           }
         ]
@@ -754,8 +754,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "0641186ed6827bc2eb7383aef8957a19f70cd7ae",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/0641186ed6827bc2eb7383aef8957a19f70cd7ae",
+        "headSha": "993c34bcb0d76017ff11fbddf12703c84975caee",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/993c34bcb0d76017ff11fbddf12703c84975caee",
         "workflows": [
           {
             "configured": "CI",
@@ -767,11 +767,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0641186ed6827bc2eb7383aef8957a19f70cd7ae",
+            "headSha": "993c34bcb0d76017ff11fbddf12703c84975caee",
             "event": "push",
-            "runStartedAt": "2026-12-09T07:34:08Z",
-            "lastUpdatedAt": "2026-12-09T07:39:03Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/48253096055",
+            "runStartedAt": "2026-12-10T18:48:34Z",
+            "lastUpdatedAt": "2026-12-10T18:53:34Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/48620591921",
             "isHead": true
           },
           {
@@ -801,11 +801,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0641186ed6827bc2eb7383aef8957a19f70cd7ae",
+            "headSha": "993c34bcb0d76017ff11fbddf12703c84975caee",
             "event": "schedule",
-            "runStartedAt": "2026-12-09T17:56:14Z",
-            "lastUpdatedAt": "2026-12-09T17:56:35Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/48367706747",
+            "runStartedAt": "2026-12-10T19:43:32Z",
+            "lastUpdatedAt": "2026-12-10T19:43:44Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/48631519206",
             "isHead": true
           }
         ]
@@ -838,13 +838,45 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 456,
+            "title": "fix(network): refuse 104-byte dgram socket paths; fill the allocator range cheaply in its test (#454)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/pull/456",
+            "createdAt": "2026-12-10T19:07:12Z",
+            "updatedAt": "2026-12-10T19:49:46Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 455,
+            "title": "research: keep Unix socket paths under sun_path regardless of data dir location",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/455",
+            "createdAt": "2026-12-10T19:00:05Z",
+            "updatedAt": "2026-12-10T19:00:05Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:qemu",
+              "area:networking",
+              "P3",
+              "research",
+              "platform:mac"
+            ],
+            "milestone": null
+          },
+          {
             "number": 454,
             "title": "test: socket-registry \"range full only of removed links\" test times out on an Intel Mac",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/issues/454",
             "createdAt": "2026-12-09T19:09:31Z",
-            "updatedAt": "2026-12-09T19:09:38Z",
+            "updatedAt": "2026-12-10T19:07:14Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -853,19 +885,6 @@
               "P3",
               "platform:mac"
             ],
-            "milestone": null
-          },
-          {
-            "number": 453,
-            "title": "feat(network): set --add-network / --remove-network on a stopped machine (#408)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/453",
-            "createdAt": "2026-12-09T14:21:54Z",
-            "updatedAt": "2026-12-09T22:49:10Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
             "milestone": null
           },
           {
@@ -990,23 +1009,6 @@
               "area:ci",
               "P3",
               "on-radar"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 415,
-            "title": "ports: detect Windows excluded port ranges in the block probe",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/415",
-            "createdAt": "2026-12-04T22:01:37Z",
-            "updatedAt": "2026-12-04T23:30:00Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:networking",
-              "P4"
             ],
             "milestone": null
           }
@@ -3717,28 +3719,10 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=0e306a360c8e19bb8d46f53f820215e03e7cf345",
-        "repos.quickchr.ci.headSha=0641186ed6827bc2eb7383aef8957a19f70cd7ae"
+        "repos.quickchr.ci.headSha=993c34bcb0d76017ff11fbddf12703c84975caee"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/47878754232"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:restraml:Auto-Build-New-RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: Auto-Build New RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.restraml.ci.workflows[Auto-Build New RouterOS Versions].headSha=c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
-        "repos.restraml.ci.headSha=a8fc2c5623e0aa44884bb1a29d92e07d7e56c7cc"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/actions/runs/48363533003"
       ]
     },
     {

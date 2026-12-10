@@ -1,5 +1,24 @@
 [
   {
+    "name": "rosetta",
+    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
+    "stars": 60,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "bun",
+      "claude-code",
+      "copilot",
+      "mcp",
+      "mcp-server",
+      "mikrotik",
+      "routeros",
+      "typescript"
+    ],
+    "html_url": "https://github.com/tikoci/rosetta",
+    "category": "ai"
+  },
+  {
     "name": "mcp-discourse",
     "description": "MCP server — Discourse forum archive as SQLite FTS5 retrieval for LLM agents; home of the @Amm0Bot posting skills",
     "stars": 1,
@@ -48,25 +67,6 @@
       "tikoci"
     ],
     "html_url": "https://github.com/tikoci/routeros-skills",
-    "category": "ai"
-  },
-  {
-    "name": "rosetta",
-    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
-    "stars": 59,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "bun",
-      "claude-code",
-      "copilot",
-      "mcp",
-      "mcp-server",
-      "mikrotik",
-      "routeros",
-      "typescript"
-    ],
-    "html_url": "https://github.com/tikoci/rosetta",
     "category": "ai"
   },
   {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-10T04:14:56.853Z",
+  "generatedAt": "2026-12-10T19:53:00.563Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -100,13 +100,45 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 456,
+        "title": "fix(network): refuse 104-byte dgram socket paths; fill the allocator range cheaply in its test (#454)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/456",
+        "createdAt": "2026-12-10T19:07:12Z",
+        "updatedAt": "2026-12-10T19:49:46Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 455,
+        "title": "research: keep Unix socket paths under sun_path regardless of data dir location",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/455",
+        "createdAt": "2026-12-10T19:00:05Z",
+        "updatedAt": "2026-12-10T19:00:05Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:qemu",
+          "area:networking",
+          "P3",
+          "research",
+          "platform:mac"
+        ],
+        "milestone": null
+      },
+      {
         "number": 454,
         "title": "test: socket-registry \"range full only of removed links\" test times out on an Intel Mac",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/quickchr/issues/454",
         "createdAt": "2026-12-09T19:09:31Z",
-        "updatedAt": "2026-12-09T19:09:38Z",
+        "updatedAt": "2026-12-10T19:07:14Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -115,19 +147,6 @@
           "P3",
           "platform:mac"
         ],
-        "milestone": null
-      },
-      {
-        "number": 453,
-        "title": "feat(network): set --add-network / --remove-network on a stopped machine (#408)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/453",
-        "createdAt": "2026-12-09T14:21:54Z",
-        "updatedAt": "2026-12-09T22:49:10Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       },
       {
@@ -271,24 +290,6 @@
           "P4"
         ],
         "milestone": null
-      },
-      {
-        "number": 408,
-        "title": "CLI: set --add-network / --remove-network on an existing (stopped) machine",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/408",
-        "createdAt": "2026-12-04T19:14:31Z",
-        "updatedAt": "2026-12-09T17:58:57Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "area:networking",
-          "area:cli",
-          "P3"
-        ],
-        "milestone": "0.10.0"
       },
       {
         "number": 406,
