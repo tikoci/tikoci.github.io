@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-10T19:53:00.563Z",
+  "generatedAt": "2026-12-11T10:20:37.434Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -93,7 +93,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/centrs/pull/686",
         "createdAt": "2026-12-04T01:49:57Z",
-        "updatedAt": "2026-12-09T01:25:24Z",
+        "updatedAt": "2026-12-11T01:34:03Z",
         "isPR": true,
         "draft": false,
         "labels": [
@@ -154,12 +154,12 @@
       },
       {
         "number": 681,
-        "title": "build(deps): bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2 in the github-actions group",
+        "title": "build(deps): bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2 in the github-actions group across 1 directory",
         "author": "dependabot[bot]",
         "authorClass": "bot",
         "url": "https://github.com/tikoci/centrs/pull/681",
         "createdAt": "2026-11-27T01:34:08Z",
-        "updatedAt": "2026-12-04T01:48:56Z",
+        "updatedAt": "2026-12-11T01:33:26Z",
         "isPR": true,
         "draft": false,
         "labels": [

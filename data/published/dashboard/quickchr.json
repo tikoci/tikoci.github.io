@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-10T19:53:00.563Z",
+  "generatedAt": "2026-12-11T10:20:37.434Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -76,8 +76,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 46,
-        "owner": 46,
+        "total": 44,
+        "owner": 44,
         "external": 0,
         "bot": 0
       },
@@ -92,7 +92,7 @@
       }
     },
     "page": {
-      "fetched": 47,
+      "fetched": 45,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -100,16 +100,18 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 456,
-        "title": "fix(network): refuse 104-byte dgram socket paths; fill the allocator range cheaply in its test (#454)",
+        "number": 458,
+        "title": "release: 0.10.0 (to npm next first)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/456",
-        "createdAt": "2026-12-10T19:07:12Z",
-        "updatedAt": "2026-12-10T19:49:46Z",
+        "url": "https://github.com/tikoci/quickchr/pull/458",
+        "createdAt": "2026-12-11T09:49:06Z",
+        "updatedAt": "2026-12-11T09:50:18Z",
         "isPR": true,
         "draft": false,
-        "labels": [],
+        "labels": [
+          "skip-review"
+        ],
         "milestone": null
       },
       {
@@ -132,24 +134,6 @@
         "milestone": null
       },
       {
-        "number": 454,
-        "title": "test: socket-registry \"range full only of removed links\" test times out on an Intel Mac",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/454",
-        "createdAt": "2026-12-09T19:09:31Z",
-        "updatedAt": "2026-12-10T19:07:14Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:networking",
-          "P3",
-          "platform:mac"
-        ],
-        "milestone": null
-      },
-      {
         "number": 452,
         "title": "secure-login setting: the CLI resolves it from a record read before the machine lock (races with clean / add)",
         "author": "mobileskyfi",
@@ -166,23 +150,6 @@
           "P4"
         ],
         "milestone": null
-      },
-      {
-        "number": 450,
-        "title": "console exec: a timed-out command with no footer (ping without count=, print follow) leaves the serial console stuck",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/450",
-        "createdAt": "2026-12-09T02:26:11Z",
-        "updatedAt": "2026-12-09T02:26:11Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:library-api",
-          "P3"
-        ],
-        "milestone": "0.10.0"
       },
       {
         "number": 445,
