@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-11T10:20:37.434Z",
+  "generatedAt": "2026-12-12T04:17:09.511Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -76,17 +76,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 44,
-        "owner": 44,
+        "total": 45,
+        "owner": 45,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -100,17 +100,19 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 458,
-        "title": "release: 0.10.0 (to npm next first)",
+        "number": 459,
+        "title": "exec --help omits --via console; an unknown --via reads as \"not yet implemented\"",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/458",
-        "createdAt": "2026-12-11T09:49:06Z",
-        "updatedAt": "2026-12-11T09:50:18Z",
-        "isPR": true,
-        "draft": false,
+        "url": "https://github.com/tikoci/quickchr/issues/459",
+        "createdAt": "2026-12-11T20:01:12Z",
+        "updatedAt": "2026-12-11T20:01:12Z",
+        "isPR": false,
+        "draft": null,
         "labels": [
-          "skip-review"
+          "bug",
+          "area:cli",
+          "P4"
         ],
         "milestone": null
       },

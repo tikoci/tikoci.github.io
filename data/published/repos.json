@@ -2,7 +2,7 @@
   {
     "name": "rosetta",
     "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
-    "stars": 60,
+    "stars": 61,
     "language": "TypeScript",
     "topics": [
       "ai",
