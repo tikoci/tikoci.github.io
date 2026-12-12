@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-12T04:17:09.511Z",
+  "generatedAt": "2026-12-12T19:52:09.604Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 27,
-        "owner": 27,
+        "total": 28,
+        "owner": 28,
         "external": 0,
         "bot": 0
       },
@@ -19,13 +19,13 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
-        "ownerDraft": 0,
+        "ownerReady": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 28,
+      "fetched": 29,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,16 +33,78 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 697,
-        "title": "fix(devices,execute): app-t3code follow-ups — reads don't create a CDB, 0700 dirs, /console/inspect is a read",
+        "number": 702,
+        "title": "explain: whole-bracket dedupe re-masks nested scope bodies (cost grows with depth)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/697",
-        "createdAt": "2026-12-12T01:03:07Z",
-        "updatedAt": "2026-12-12T03:07:13Z",
+        "url": "https://github.com/tikoci/centrs/issues/702",
+        "createdAt": "2026-12-12T16:47:11Z",
+        "updatedAt": "2026-12-12T16:47:11Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 701,
+        "title": "explain: a `]` in a leading comment closes `$[…]` early and hides a write",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/701",
+        "createdAt": "2026-12-12T16:47:06Z",
+        "updatedAt": "2026-12-12T16:47:06Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 700,
+        "title": "explain: `[/ip/address/print;]` warns \"no leading path token\" (regression from #680)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/700",
+        "createdAt": "2026-12-12T16:46:59Z",
+        "updatedAt": "2026-12-12T16:46:59Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 699,
+        "title": "fix(devices): write a CDB on filesystems without hard links (#698)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/699",
+        "createdAt": "2026-12-12T05:58:54Z",
+        "updatedAt": "2026-12-12T06:01:52Z",
         "isPR": true,
-        "draft": false,
+        "draft": true,
         "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 698,
+        "title": "devices: CDB writes fail on filesystems without hard links (FAT/exFAT USB, some SMB)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/698",
+        "createdAt": "2026-12-12T05:49:02Z",
+        "updatedAt": "2026-12-12T05:58:57Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "hardening",
+          "cmd-devices"
+        ],
         "milestone": null
       },
       {
@@ -84,60 +146,6 @@
         "labels": [
           "bug",
           "cmd-explain"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 690,
-        "title": "devices list creates an unencrypted CDB, even with CENTRS_CDB_PASSWORD_FILE set",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/690",
-        "createdAt": "2026-12-08T23:23:13Z",
-        "updatedAt": "2026-12-12T01:07:10Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "needs-decision",
-          "cmd-devices",
-          "from-app-t3code"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 689,
-        "title": "devices: config directories follow the umask (0777 under /container/shell)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/689",
-        "createdAt": "2026-12-08T23:23:11Z",
-        "updatedAt": "2026-12-12T01:07:09Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "hardening",
-          "cmd-devices",
-          "from-app-t3code"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 688,
-        "title": "explain/execute: /console/inspect is classified write-shaped, so execute asks for --yes",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/688",
-        "createdAt": "2026-12-08T23:23:10Z",
-        "updatedAt": "2026-12-12T01:07:09Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-execute",
-          "cmd-explain",
-          "from-app-t3code"
         ],
         "milestone": null
       },

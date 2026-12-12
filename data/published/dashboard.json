@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T04:17:09.511Z",
+  "generatedAt": "2026-12-12T19:52:09.604Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "a8fc2c5623e0aa44884bb1a29d92e07d7e56c7cc",
             "event": "schedule",
-            "runStartedAt": "2026-12-11T20:25:03Z",
-            "lastUpdatedAt": "2026-12-11T20:26:24Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/48868559236",
+            "runStartedAt": "2026-12-12T19:14:41Z",
+            "lastUpdatedAt": "2026-12-12T19:15:56Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49014896558",
             "isHead": true
           },
           {
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-11T20:32:15Z",
-            "lastUpdatedAt": "2026-12-11T20:32:31Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/48869835397",
+            "runStartedAt": "2026-12-12T19:20:45Z",
+            "lastUpdatedAt": "2026-12-12T19:21:02Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49015526819",
             "isHead": true
           },
           {
@@ -617,9 +617,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-11T13:59:25Z",
-            "lastUpdatedAt": "2026-12-11T13:59:40Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/48797541367",
+            "runStartedAt": "2026-12-12T13:57:12Z",
+            "lastUpdatedAt": "2026-12-12T13:57:24Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/48982553624",
             "isHead": true
           }
         ]
@@ -803,9 +803,9 @@
             "headBranch": "main",
             "headSha": "092d1eef6c690087902abb4b39dd3a48db3b6732",
             "event": "schedule",
-            "runStartedAt": "2026-12-11T20:56:06Z",
-            "lastUpdatedAt": "2026-12-11T20:56:19Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/48873954881",
+            "runStartedAt": "2026-12-12T19:41:18Z",
+            "lastUpdatedAt": "2026-12-12T19:41:29Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49017641890",
             "isHead": true
           }
         ]
@@ -1127,9 +1127,9 @@
             "headBranch": "main",
             "headSha": "3f8863249e7d944c935b3a58bcbebb1e9b307b58",
             "event": "schedule",
-            "runStartedAt": "2026-12-09T16:00:01Z",
-            "lastUpdatedAt": "2026-12-09T16:01:01Z",
-            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/48343383790",
+            "runStartedAt": "2026-12-12T17:56:01Z",
+            "lastUpdatedAt": "2026-12-12T17:56:27Z",
+            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/49006780467",
             "isHead": true
           }
         ]
@@ -1520,8 +1520,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "9cd847ed6f66749866a72a0288d5dc7b70a47c09",
-        "headUrl": "https://github.com/tikoci/centrs/commit/9cd847ed6f66749866a72a0288d5dc7b70a47c09",
+        "headSha": "4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
+        "headUrl": "https://github.com/tikoci/centrs/commit/4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
         "workflows": [
           {
             "configured": "CI",
@@ -1533,11 +1533,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9cd847ed6f66749866a72a0288d5dc7b70a47c09",
+            "headSha": "4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
             "event": "push",
-            "runStartedAt": "2026-12-12T00:35:59Z",
-            "lastUpdatedAt": "2026-12-12T00:38:43Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/48906933926",
+            "runStartedAt": "2026-12-12T05:48:38Z",
+            "lastUpdatedAt": "2026-12-12T05:51:48Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/48938193929",
             "isHead": true
           },
           {
@@ -1555,7 +1555,7 @@
             "runStartedAt": "2026-12-12T00:41:11Z",
             "lastUpdatedAt": "2026-12-12T01:23:59Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/48907571830",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "QA",
@@ -1580,8 +1580,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 27,
-            "owner": 27,
+            "total": 28,
+            "owner": 28,
             "external": 0,
             "bot": 0
           },
@@ -1590,13 +1590,13 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
-            "ownerDraft": 0,
+            "ownerReady": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 28,
+          "fetched": 29,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1604,16 +1604,78 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 697,
-            "title": "fix(devices,execute): app-t3code follow-ups — reads don't create a CDB, 0700 dirs, /console/inspect is a read",
+            "number": 702,
+            "title": "explain: whole-bracket dedupe re-masks nested scope bodies (cost grows with depth)",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/697",
-            "createdAt": "2026-12-12T01:03:07Z",
-            "updatedAt": "2026-12-12T03:07:13Z",
+            "url": "https://github.com/tikoci/centrs/issues/702",
+            "createdAt": "2026-12-12T16:47:11Z",
+            "updatedAt": "2026-12-12T16:47:11Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 701,
+            "title": "explain: a `]` in a leading comment closes `$[…]` early and hides a write",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/701",
+            "createdAt": "2026-12-12T16:47:06Z",
+            "updatedAt": "2026-12-12T16:47:06Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 700,
+            "title": "explain: `[/ip/address/print;]` warns \"no leading path token\" (regression from #680)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/700",
+            "createdAt": "2026-12-12T16:46:59Z",
+            "updatedAt": "2026-12-12T16:46:59Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 699,
+            "title": "fix(devices): write a CDB on filesystems without hard links (#698)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/699",
+            "createdAt": "2026-12-12T05:58:54Z",
+            "updatedAt": "2026-12-12T06:01:52Z",
             "isPR": true,
-            "draft": false,
+            "draft": true,
             "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 698,
+            "title": "devices: CDB writes fail on filesystems without hard links (FAT/exFAT USB, some SMB)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/698",
+            "createdAt": "2026-12-12T05:49:02Z",
+            "updatedAt": "2026-12-12T05:58:57Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "hardening",
+              "cmd-devices"
+            ],
             "milestone": null
           },
           {
@@ -1659,60 +1721,6 @@
             "milestone": null
           },
           {
-            "number": 690,
-            "title": "devices list creates an unencrypted CDB, even with CENTRS_CDB_PASSWORD_FILE set",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/690",
-            "createdAt": "2026-12-08T23:23:13Z",
-            "updatedAt": "2026-12-12T01:07:10Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "needs-decision",
-              "cmd-devices",
-              "from-app-t3code"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 689,
-            "title": "devices: config directories follow the umask (0777 under /container/shell)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/689",
-            "createdAt": "2026-12-08T23:23:11Z",
-            "updatedAt": "2026-12-12T01:07:09Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "hardening",
-              "cmd-devices",
-              "from-app-t3code"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 688,
-            "title": "explain/execute: /console/inspect is classified write-shaped, so execute asks for --yes",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/688",
-            "createdAt": "2026-12-08T23:23:10Z",
-            "updatedAt": "2026-12-12T01:07:09Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-execute",
-              "cmd-explain",
-              "from-app-t3code"
-            ],
-            "milestone": null
-          },
-          {
             "number": 685,
             "title": "explain: surface sensitive RouterOS arguments from the manual and inspect signals (parked: Auth and secrets)",
             "author": "mobileskyfi",
@@ -1744,23 +1752,6 @@
               "proto-native-api"
             ],
             "milestone": null
-          },
-          {
-            "number": 683,
-            "title": "CI: record exact CHR boot counts by uploading quickchr's boot log",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/683",
-            "createdAt": "2026-11-29T21:22:22Z",
-            "updatedAt": "2026-11-29T21:22:22Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "QA",
-              "CI",
-              "provider-quickchr"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1768,7 +1759,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 27,
+        "totalIssues": 28,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -3707,23 +3698,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:centrs",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.centrs.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/pulls"
-      ]
-    },
-    {
       "id": "work-maintainer-prs:m2ir",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -3769,10 +3743,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[QA].headSha=326c2462ba9b76c7b97098a830f4f944a2aa40a4",
-        "repos.centrs.ci.headSha=9cd847ed6f66749866a72a0288d5dc7b70a47c09"
+        "repos.centrs.ci.headSha=4c9f25efa44fbca9cf1a8c98865ee76d966d1f77"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/48886476133"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:centrs:Release",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: Release latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[Release].headSha=9cd847ed6f66749866a72a0288d5dc7b70a47c09",
+        "repos.centrs.ci.headSha=4c9f25efa44fbca9cf1a8c98865ee76d966d1f77"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/48907571830"
       ]
     },
     {
