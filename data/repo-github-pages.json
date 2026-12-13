@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:39:23.982Z",
+  "generatedAt": "2026-12-13T18:30:10.617Z",
   "generatedBy": "scripts/repo-github-pages.ts (weekly/manual — bun run survey:pages)",
   "collection": {
     "mode": "manual",
@@ -8,11 +8,11 @@
     "note": "Durable public-repository survey under data/. Refreshed weekly and manually. Pages settings remain token-scoped; inaccessible settings can return 404."
   },
   "budgets": {
-    "githubApiCalls": 57,
+    "githubApiCalls": 58,
     "otherHttpCalls": 34,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4749
+    "rateLimitRemaining": 4821
   },
   "sources": {
     "pagesApi": "GET repos/{owner}/{repo}/pages (404 = off; 401/403 = unknown)",
@@ -38,6 +38,7 @@
       "lsp-routeros-ts",
       "m2ir",
       "make.d",
+      "mcp-discourse",
       "midimonster",
       "mikropkl",
       "mikrotik-gpl",
@@ -60,7 +61,7 @@
       "winbox-deb"
     ],
     "withPages": 11,
-    "note": "36 org repos surveyed; 11 with Pages. The plausible block exists only where a sweep ran (live sites); truncated flags cap-cut sweeps."
+    "note": "37 org repos surveyed; 11 with Pages. The plausible block exists only where a sweep ran (live sites); truncated flags cap-cut sweeps."
   },
   "repos": {
     ".github": {
@@ -128,9 +129,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-26T23:29:20Z",
+        "at": "2026-12-12T23:53:08Z",
         "ref": "main",
-        "sha": "0cc371c",
+        "sha": "632e7fc",
         "state": "success"
       },
       "plausible": {
@@ -256,6 +257,11 @@
       "hasPages": false,
       "state": "ok"
     },
+    "mcp-discourse": {
+      "name": "mcp-discourse",
+      "hasPages": false,
+      "state": "ok"
+    },
     "midimonster": {
       "name": "midimonster",
       "hasPages": false,
@@ -368,7 +374,7 @@
         "path": "/docs"
       },
       "htmlUrl": "https://tikoci.dev/restraml/",
-      "status": "built",
+      "status": "errored",
       "cname": null,
       "custom404": false,
       "httpsEnforced": true,
@@ -380,10 +386,10 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-11-28T03:30:45Z",
+        "at": "2026-12-09T17:56:46Z",
         "ref": "(legacy build)",
-        "sha": "c56fae3",
-        "state": "built"
+        "sha": "a8fc2c5",
+        "state": "errored"
       },
       "plausible": {
         "present": true,
@@ -457,9 +463,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-12-06T12:38:32Z",
+        "at": "2026-12-13T18:29:09Z",
         "ref": "main",
-        "sha": "99ee276",
+        "sha": "6541ddc",
         "state": "in_progress"
       },
       "plausible": {

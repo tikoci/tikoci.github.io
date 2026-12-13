@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-13T08:40:48.028Z",
+  "generatedAt": "2026-12-13T18:29:42.618Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerReady": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
@@ -39,9 +39,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/705",
         "createdAt": "2026-12-13T02:34:43Z",
-        "updatedAt": "2026-12-13T05:04:00Z",
+        "updatedAt": "2026-12-13T18:21:31Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T08:40:48.028Z",
+  "generatedAt": "2026-12-13T18:29:42.618Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -617,9 +617,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-12T13:57:12Z",
-            "lastUpdatedAt": "2026-12-12T13:57:24Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/48982553624",
+            "runStartedAt": "2026-12-13T12:03:23Z",
+            "lastUpdatedAt": "2026-12-13T12:03:38Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49107173280",
             "isHead": true
           }
         ]
@@ -1590,8 +1590,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerReady": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
@@ -1610,9 +1610,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/705",
             "createdAt": "2026-12-13T02:34:43Z",
-            "updatedAt": "2026-12-13T05:04:00Z",
+            "updatedAt": "2026-12-13T18:21:31Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [],
             "milestone": null
           },
@@ -3692,6 +3692,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/bench-routeros-tools/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:centrs",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
       ]
     },
     {
