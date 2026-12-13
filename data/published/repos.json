@@ -1,5 +1,14 @@
 [
   {
+    "name": "mikrotik-gpl",
+    "description": "Collection of GPL Source Code in RouterOS",
+    "stars": 54,
+    "language": "C",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/mikrotik-gpl",
+    "category": "scripts"
+  },
+  {
     "name": "rosetta",
     "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
     "stars": 61,
@@ -139,15 +148,6 @@
     ],
     "html_url": "https://github.com/tikoci/mikropkl",
     "category": "virtualization"
-  },
-  {
-    "name": "mikrotik-gpl",
-    "description": "Collection of GPL Source Code in RouterOS",
-    "stars": 53,
-    "language": "C",
-    "topics": [],
-    "html_url": "https://github.com/tikoci/mikrotik-gpl",
-    "category": "scripts"
   },
   {
     "name": "tzsp-sniff",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-12T19:52:09.604Z",
+  "generatedAt": "2026-12-13T08:40:48.028Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 14,
-        "owner": 14,
+        "total": 15,
+        "owner": 15,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,26 @@
       }
     },
     "page": {
-      "fetched": 17,
+      "fetched": 18,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 90,
+        "title": "routeros-container: local-import tar layer must be named <sha256>.tar on RouterOS 7.26",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/issues/90",
+        "createdAt": "2026-12-13T04:39:13Z",
+        "updatedAt": "2026-12-13T04:39:13Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 89,
         "title": "chore: bump cspell from 10.5.2 to 10.7.0 in the bun group",

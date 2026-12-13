@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T19:52:09.604Z",
+  "generatedAt": "2026-12-13T08:40:48.028Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -1520,8 +1520,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
-        "headUrl": "https://github.com/tikoci/centrs/commit/4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
+        "headSha": "632e7fc00e5d0f78e19000adf9d228a2d7466f04",
+        "headUrl": "https://github.com/tikoci/centrs/commit/632e7fc00e5d0f78e19000adf9d228a2d7466f04",
         "workflows": [
           {
             "configured": "CI",
@@ -1533,11 +1533,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
+            "headSha": "632e7fc00e5d0f78e19000adf9d228a2d7466f04",
             "event": "push",
-            "runStartedAt": "2026-12-12T05:48:38Z",
-            "lastUpdatedAt": "2026-12-12T05:51:48Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/48938193929",
+            "runStartedAt": "2026-12-12T23:52:35Z",
+            "lastUpdatedAt": "2026-12-12T23:56:00Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49042545080",
             "isHead": true
           },
           {
@@ -1567,11 +1567,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "326c2462ba9b76c7b97098a830f4f944a2aa40a4",
+            "headSha": "4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
             "event": "schedule",
-            "runStartedAt": "2026-12-11T22:10:48Z",
-            "lastUpdatedAt": "2026-12-11T22:52:30Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/48886476133",
+            "runStartedAt": "2026-12-12T20:54:48Z",
+            "lastUpdatedAt": "2026-12-12T21:39:35Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49025102870",
             "isHead": false
           }
         ]
@@ -1603,6 +1603,36 @@
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 705,
+            "title": "fix(test): container fixture and explain catalog for RouterOS 7.26rc2",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/705",
+            "createdAt": "2026-12-13T02:34:43Z",
+            "updatedAt": "2026-12-13T05:04:00Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 704,
+            "title": "settings: a short write can replace the settings file with a truncated copy",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/704",
+            "createdAt": "2026-12-13T01:20:02Z",
+            "updatedAt": "2026-12-13T01:20:02Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "hardening",
+              "cmd-settings"
+            ],
+            "milestone": null
+          },
           {
             "number": 702,
             "title": "explain: whole-bracket dedupe re-masks nested scope bodies (cost grows with depth)",
@@ -1645,36 +1675,6 @@
             "draft": null,
             "labels": [
               "bug"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 699,
-            "title": "fix(devices): write a CDB on filesystems without hard links (#698)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/699",
-            "createdAt": "2026-12-12T05:58:54Z",
-            "updatedAt": "2026-12-12T06:01:52Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 698,
-            "title": "devices: CDB writes fail on filesystems without hard links (FAT/exFAT USB, some SMB)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/698",
-            "createdAt": "2026-12-12T05:49:02Z",
-            "updatedAt": "2026-12-12T05:58:57Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "hardening",
-              "cmd-devices"
             ],
             "milestone": null
           },
@@ -2592,8 +2592,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 14,
-            "owner": 14,
+            "total": 15,
+            "owner": 15,
             "external": 0,
             "bot": 0
           },
@@ -2608,13 +2608,26 @@
           }
         },
         "page": {
-          "fetched": 17,
+          "fetched": 18,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 90,
+            "title": "routeros-container: local-import tar layer must be named <sha256>.tar on RouterOS 7.26",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/90",
+            "createdAt": "2026-12-13T04:39:13Z",
+            "updatedAt": "2026-12-13T04:39:13Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 89,
             "title": "chore: bump cspell from 10.5.2 to 10.7.0 in the bun group",
@@ -2754,22 +2767,6 @@
               "tool:rosetta"
             ],
             "milestone": null
-          },
-          {
-            "number": 52,
-            "title": "New skill: routeros-certificates",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/52",
-            "createdAt": "2026-11-02T02:26:23Z",
-            "updatedAt": "2026-11-20T17:56:27Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -2777,7 +2774,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 14,
+        "totalIssues": 15,
         "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
@@ -3742,11 +3739,11 @@
       "summary": "centrs: QA latest run is not on the current head commit",
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=326c2462ba9b76c7b97098a830f4f944a2aa40a4",
-        "repos.centrs.ci.headSha=4c9f25efa44fbca9cf1a8c98865ee76d966d1f77"
+        "repos.centrs.ci.workflows[QA].headSha=4c9f25efa44fbca9cf1a8c98865ee76d966d1f77",
+        "repos.centrs.ci.headSha=632e7fc00e5d0f78e19000adf9d228a2d7466f04"
       ],
       "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/48886476133"
+        "https://github.com/tikoci/centrs/actions/runs/49025102870"
       ]
     },
     {
@@ -3761,7 +3758,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[Release].headSha=9cd847ed6f66749866a72a0288d5dc7b70a47c09",
-        "repos.centrs.ci.headSha=4c9f25efa44fbca9cf1a8c98865ee76d966d1f77"
+        "repos.centrs.ci.headSha=632e7fc00e5d0f78e19000adf9d228a2d7466f04"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/48907571830"

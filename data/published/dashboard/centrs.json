@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-12T19:52:09.604Z",
+  "generatedAt": "2026-12-13T08:40:48.028Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -32,6 +32,36 @@
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 705,
+        "title": "fix(test): container fixture and explain catalog for RouterOS 7.26rc2",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/705",
+        "createdAt": "2026-12-13T02:34:43Z",
+        "updatedAt": "2026-12-13T05:04:00Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 704,
+        "title": "settings: a short write can replace the settings file with a truncated copy",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/704",
+        "createdAt": "2026-12-13T01:20:02Z",
+        "updatedAt": "2026-12-13T01:20:02Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "hardening",
+          "cmd-settings"
+        ],
+        "milestone": null
+      },
       {
         "number": 702,
         "title": "explain: whole-bracket dedupe re-masks nested scope bodies (cost grows with depth)",
@@ -74,36 +104,6 @@
         "draft": null,
         "labels": [
           "bug"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 699,
-        "title": "fix(devices): write a CDB on filesystems without hard links (#698)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/699",
-        "createdAt": "2026-12-12T05:58:54Z",
-        "updatedAt": "2026-12-12T06:01:52Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 698,
-        "title": "devices: CDB writes fail on filesystems without hard links (FAT/exFAT USB, some SMB)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/698",
-        "createdAt": "2026-12-12T05:49:02Z",
-        "updatedAt": "2026-12-12T05:58:57Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "hardening",
-          "cmd-devices"
         ],
         "milestone": null
       },
