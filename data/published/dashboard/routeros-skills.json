@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-13T18:29:42.618Z",
+  "generatedAt": "2026-12-14T01:02:36.445Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,55 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
-        "owner": 15,
+        "total": 14,
+        "owner": 14,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 3,
+        "total": 1,
         "owner": 1,
         "external": 0,
-        "bot": 2,
-        "ownerReady": 0,
-        "ownerDraft": 1,
+        "bot": 0,
+        "ownerReady": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 18,
+      "fetched": 15,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 93,
+        "title": "docs(qemu-chr): add the QEMU facts quickchr grounded in 0.7–0.10",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/pull/93",
+        "createdAt": "2026-12-13T23:14:56Z",
+        "updatedAt": "2026-12-13T23:52:06Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 92,
+        "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/issues/92",
+        "createdAt": "2026-12-13T23:03:53Z",
+        "updatedAt": "2026-12-13T23:03:53Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 90,
         "title": "routeros-container: local-import tar layer must be named <sha256>.tar on RouterOS 7.26",
@@ -46,92 +72,13 @@
         "milestone": null
       },
       {
-        "number": 89,
-        "title": "chore: bump cspell from 10.5.2 to 10.7.0 in the bun group",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/routeros-skills/pull/89",
-        "createdAt": "2026-12-11T23:24:11Z",
-        "updatedAt": "2026-12-11T23:24:12Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 88,
-        "title": "ci: bump raven-actions/actionlint from 2.2.0 to 2.3.0 in the github-actions group",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/routeros-skills/pull/88",
-        "createdAt": "2026-12-11T23:23:03Z",
-        "updatedAt": "2026-12-11T23:23:05Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "github_actions"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 87,
-        "title": "docs: correct quickchr facts in centrs, sniffer and fundamentals for 0.10.0",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/87",
-        "createdAt": "2026-12-11T20:31:52Z",
-        "updatedAt": "2026-12-11T20:32:01Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 86,
-        "title": "routeros-tikoci-quickchr / -cli: refresh for quickchr 0.10.0",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/86",
-        "createdAt": "2026-12-11T20:01:23Z",
-        "updatedAt": "2026-12-11T20:32:04Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "documentation",
-          "skill:refresh",
-          "tool:quickchr"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 85,
-        "title": "centrs, sniffer, fundamentals: stale quickchr facts after quickchr 0.10.0",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/85",
-        "createdAt": "2026-12-11T20:01:21Z",
-        "updatedAt": "2026-12-11T20:32:01Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "documentation",
-          "skill:refresh",
-          "tool:quickchr"
-        ],
-        "milestone": null
-      },
-      {
         "number": 84,
         "title": "routeros-qemu-chr: add the QEMU facts quickchr grounded in 0.7–0.10 (mcast localaddr, stream reconnect, set_link, filter-dump, speed/duplex, romfile)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/issues/84",
         "createdAt": "2026-12-11T20:01:20Z",
-        "updatedAt": "2026-12-11T20:01:36Z",
+        "updatedAt": "2026-12-13T23:21:57Z",
         "isPR": false,
         "draft": null,
         "labels": [
