@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-14T01:02:36.445Z",
+  "generatedAt": "2026-12-14T15:45:39.967Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,42 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 14,
-        "owner": 14,
+        "total": 13,
+        "owner": 13,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 13,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 93,
-        "title": "docs(qemu-chr): add the QEMU facts quickchr grounded in 0.7–0.10",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/93",
-        "createdAt": "2026-12-13T23:14:56Z",
-        "updatedAt": "2026-12-13T23:52:06Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 92,
         "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
@@ -69,23 +56,6 @@
         "isPR": false,
         "draft": null,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 84,
-        "title": "routeros-qemu-chr: add the QEMU facts quickchr grounded in 0.7–0.10 (mcast localaddr, stream reconnect, set_link, filter-dump, speed/duplex, romfile)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/84",
-        "createdAt": "2026-12-11T20:01:20Z",
-        "updatedAt": "2026-12-13T23:21:57Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "documentation",
-          "skill:refresh",
-          "tool:quickchr"
-        ],
         "milestone": null
       },
       {

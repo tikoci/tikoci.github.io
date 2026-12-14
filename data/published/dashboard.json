@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T01:02:36.445Z",
+  "generatedAt": "2026-12-14T15:45:39.967Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4869
+    "rateLimitRemaining": 4804
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -617,9 +617,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-13T12:03:23Z",
-            "lastUpdatedAt": "2026-12-13T12:03:38Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49107173280",
+            "runStartedAt": "2026-12-14T12:54:06Z",
+            "lastUpdatedAt": "2026-12-14T12:54:22Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49290852421",
             "isHead": true
           }
         ]
@@ -814,8 +814,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 45,
-            "owner": 45,
+            "total": 46,
+            "owner": 46,
             "external": 0,
             "bot": 0
           },
@@ -830,13 +830,31 @@
           }
         },
         "page": {
-          "fetched": 45,
+          "fetched": 46,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 460,
+            "title": "snapshot.load(): don't cont after a loadvm that failed past QEMU's reset",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/460",
+            "createdAt": "2026-12-14T02:43:12Z",
+            "updatedAt": "2026-12-14T02:43:12Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "area:qemu",
+              "area:library-api",
+              "P3"
+            ],
+            "milestone": null
+          },
           {
             "number": 459,
             "title": "exec --help omits --via console; an unknown --via reads as \"not yet implemented\"",
@@ -997,24 +1015,6 @@
               "P4"
             ],
             "milestone": null
-          },
-          {
-            "number": 406,
-            "title": "research: can a quickchr VM have an emulated Wi-Fi interface (mock wifi-qcom) under QEMU?",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/406",
-            "createdAt": "2026-12-04T18:40:45Z",
-            "updatedAt": "2026-12-04T18:40:45Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:qemu",
-              "area:networking",
-              "P4",
-              "research"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1022,7 +1022,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 45,
+        "totalIssues": 46,
         "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
@@ -1520,8 +1520,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "a6956d9ff9df9fdcfe941cff36206251f0488121",
-        "headUrl": "https://github.com/tikoci/centrs/commit/a6956d9ff9df9fdcfe941cff36206251f0488121",
+        "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
+        "headUrl": "https://github.com/tikoci/centrs/commit/d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
         "workflows": [
           {
             "configured": "CI",
@@ -1533,11 +1533,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "a6956d9ff9df9fdcfe941cff36206251f0488121",
+            "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
             "event": "push",
-            "runStartedAt": "2026-12-13T20:44:15Z",
-            "lastUpdatedAt": "2026-12-13T20:46:59Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49161488201",
+            "runStartedAt": "2026-12-14T03:00:34Z",
+            "lastUpdatedAt": "2026-12-14T03:04:26Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49202290535",
             "isHead": true
           },
           {
@@ -1555,7 +1555,7 @@
             "runStartedAt": "2026-12-13T22:56:35Z",
             "lastUpdatedAt": "2026-12-13T23:36:54Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49175562781",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "QA",
@@ -1572,7 +1572,7 @@
             "runStartedAt": "2026-12-13T22:17:18Z",
             "lastUpdatedAt": "2026-12-13T22:54:55Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49171436262",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -2570,8 +2570,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "e2ce6ecdad9d894ec24296770ca6179cc441eafa",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/e2ce6ecdad9d894ec24296770ca6179cc441eafa",
+        "headSha": "6730ab742efc55f701591c102d476b4b319357c4",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/6730ab742efc55f701591c102d476b4b319357c4",
         "workflows": [
           {
             "configured": "CI",
@@ -2583,11 +2583,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "e2ce6ecdad9d894ec24296770ca6179cc441eafa",
+            "headSha": "6730ab742efc55f701591c102d476b4b319357c4",
             "event": "push",
-            "runStartedAt": "2026-12-13T23:06:42Z",
-            "lastUpdatedAt": "2026-12-13T23:06:59Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/49176646570",
+            "runStartedAt": "2026-12-14T02:44:42Z",
+            "lastUpdatedAt": "2026-12-14T02:44:55Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/49200494333",
             "isHead": true
           }
         ]
@@ -2596,42 +2596,29 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 14,
-            "owner": 14,
+            "total": 13,
+            "owner": 13,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 15,
+          "fetched": 13,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 93,
-            "title": "docs(qemu-chr): add the QEMU facts quickchr grounded in 0.7–0.10",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/93",
-            "createdAt": "2026-12-13T23:14:56Z",
-            "updatedAt": "2026-12-13T23:52:06Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 92,
             "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
@@ -2656,23 +2643,6 @@
             "isPR": false,
             "draft": null,
             "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 84,
-            "title": "routeros-qemu-chr: add the QEMU facts quickchr grounded in 0.7–0.10 (mcast localaddr, stream reconnect, set_link, filter-dump, speed/duplex, romfile)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/84",
-            "createdAt": "2026-12-11T20:01:20Z",
-            "updatedAt": "2026-12-13T23:21:57Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "documentation",
-              "skill:refresh",
-              "tool:quickchr"
-            ],
             "milestone": null
           },
           {
@@ -2766,6 +2736,38 @@
               "skill:new"
             ],
             "milestone": null
+          },
+          {
+            "number": 49,
+            "title": "New skill: routeros-bridge-vlan",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/49",
+            "createdAt": "2026-11-02T02:26:19Z",
+            "updatedAt": "2026-11-20T17:56:22Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "triage:accepted",
+              "skill:new"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 48,
+            "title": "New skill: routeros-wifi (incl. CAPsMAN v2)",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/48",
+            "createdAt": "2026-11-02T02:26:17Z",
+            "updatedAt": "2026-11-20T18:16:42Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "triage:accepted",
+              "skill:new"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -2773,8 +2775,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 14,
-        "totalPRs": 1,
+        "totalIssues": 13,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3710,20 +3712,39 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:routeros-skills",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
+      "id": "ci-run-not-head:centrs:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
       "repos": [
-        "routeros-skills"
+        "centrs"
       ],
-      "summary": "routeros-skills: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "summary": "centrs: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.routeros-skills.work.counts.prs.ownerReady=1"
+        "repos.centrs.ci.workflows[QA].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
+        "repos.centrs.ci.headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a"
       ],
       "urls": [
-        "https://github.com/tikoci/routeros-skills/pulls"
+        "https://github.com/tikoci/centrs/actions/runs/49171436262"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:centrs:Release",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: Release latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[Release].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
+        "repos.centrs.ci.headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/49175562781"
       ]
     },
     {

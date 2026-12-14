@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-14T01:02:36.445Z",
+  "generatedAt": "2026-12-14T15:45:39.967Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -76,8 +76,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 45,
-        "owner": 45,
+        "total": 46,
+        "owner": 46,
         "external": 0,
         "bot": 0
       },
@@ -92,13 +92,31 @@
       }
     },
     "page": {
-      "fetched": 45,
+      "fetched": 46,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 460,
+        "title": "snapshot.load(): don't cont after a loadvm that failed past QEMU's reset",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/460",
+        "createdAt": "2026-12-14T02:43:12Z",
+        "updatedAt": "2026-12-14T02:43:12Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:qemu",
+          "area:library-api",
+          "P3"
+        ],
+        "milestone": null
+      },
       {
         "number": 459,
         "title": "exec --help omits --via console; an unknown --via reads as \"not yet implemented\"",
