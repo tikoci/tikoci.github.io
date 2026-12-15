@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T15:45:39.967Z",
+  "generatedAt": "2026-12-15T12:45:35.050Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4804
+    "rateLimitRemaining": 4894
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "a8fc2c5623e0aa44884bb1a29d92e07d7e56c7cc",
             "event": "schedule",
-            "runStartedAt": "2026-12-13T18:47:46Z",
-            "lastUpdatedAt": "2026-12-13T18:49:25Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49149070597",
+            "runStartedAt": "2026-12-14T20:22:07Z",
+            "lastUpdatedAt": "2026-12-14T20:23:29Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49383897199",
             "isHead": true
           },
           {
@@ -180,10 +180,10 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 17,
-            "owner": 14,
+            "total": 15,
+            "owner": 15,
             "external": 0,
-            "bot": 3
+            "bot": 0
           },
           "prs": {
             "total": 0,
@@ -196,13 +196,29 @@
           }
         },
         "page": {
-          "fetched": 17,
+          "fetched": 15,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 129,
+            "title": "app-yaml schema: healthcheck rejects start_interval and disable (7.25.3)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/restraml/issues/129",
+            "createdAt": "2026-12-14T21:58:32Z",
+            "updatedAt": "2026-12-15T03:51:56Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "app-yaml-schema"
+            ],
+            "milestone": null
+          },
           {
             "number": 128,
             "title": "Derive the per-version list of sensitive menus (print show-sensitive) into deep-inspect",
@@ -305,38 +321,6 @@
             "milestone": null
           },
           {
-            "number": 116,
-            "title": "RouterOS 7.26beta3: /app YAML schema validation failures",
-            "author": "github-actions[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/restraml/issues/116",
-            "createdAt": "2026-10-27T14:50:30Z",
-            "updatedAt": "2026-10-27T14:50:30Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "app-yaml-schema"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 115,
-            "title": "RouterOS 7.26beta1: /app YAML schema validation failures",
-            "author": "github-actions[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/restraml/issues/115",
-            "createdAt": "2026-10-27T14:42:47Z",
-            "updatedAt": "2026-10-27T14:42:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "app-yaml-schema"
-            ],
-            "milestone": null
-          },
-          {
             "number": 114,
             "title": "Document and automate the beta/RC retention policy for docs/{version}/",
             "author": "mobileskyfi",
@@ -348,6 +332,19 @@
             "draft": null,
             "labels": [],
             "milestone": null
+          },
+          {
+            "number": 112,
+            "title": "Remove nightly (ab) build support — MikroTik no longer publishes nightly builds",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/restraml/issues/112",
+            "createdAt": "2026-10-27T14:02:45Z",
+            "updatedAt": "2026-10-27T14:02:45Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
           }
         ]
       },
@@ -355,7 +352,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 17,
+        "totalIssues": 15,
         "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
@@ -432,9 +429,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-13T18:53:02Z",
-            "lastUpdatedAt": "2026-12-13T18:53:15Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49149613237",
+            "runStartedAt": "2026-12-14T20:30:26Z",
+            "lastUpdatedAt": "2026-12-14T20:30:39Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49385588981",
             "isHead": true
           },
           {
@@ -803,9 +800,9 @@
             "headBranch": "main",
             "headSha": "092d1eef6c690087902abb4b39dd3a48db3b6732",
             "event": "schedule",
-            "runStartedAt": "2026-12-13T19:07:14Z",
-            "lastUpdatedAt": "2026-12-13T19:07:26Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49151134261",
+            "runStartedAt": "2026-12-14T20:55:58Z",
+            "lastUpdatedAt": "2026-12-14T20:56:10Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49390711324",
             "isHead": true
           }
         ]
@@ -1280,9 +1277,9 @@
             "headBranch": "main",
             "headSha": "8a0238263ce34befb685a1c521db1ceb8d70a937",
             "event": "schedule",
-            "runStartedAt": "2026-12-07T22:52:01Z",
-            "lastUpdatedAt": "2026-12-07T22:58:39Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/47938559900",
+            "runStartedAt": "2026-12-15T06:38:15Z",
+            "lastUpdatedAt": "2026-12-15T06:44:13Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/49480934692",
             "isHead": true
           }
         ]
@@ -1420,7 +1417,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/rosetta/issues/264",
             "createdAt": "2026-11-30T22:49:55Z",
-            "updatedAt": "2026-12-07T22:58:34Z",
+            "updatedAt": "2026-12-15T06:44:10Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1567,12 +1564,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "a6956d9ff9df9fdcfe941cff36206251f0488121",
-            "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-13T22:17:18Z",
-            "lastUpdatedAt": "2026-12-13T22:54:55Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49171436262",
-            "isHead": false
+            "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
+            "event": "schedule",
+            "runStartedAt": "2026-12-14T23:00:25Z",
+            "lastUpdatedAt": "2026-12-14T23:41:27Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49414746763",
+            "isHead": true
           }
         ]
       },
@@ -2602,23 +2599,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 13,
+          "fetched": 14,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 94,
+            "title": "docs: container layer naming, app-yaml UDP ports, mac-telnet console framing",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/pull/94",
+            "createdAt": "2026-12-14T21:57:47Z",
+            "updatedAt": "2026-12-14T22:09:06Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 92,
             "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
@@ -2639,7 +2649,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/issues/90",
             "createdAt": "2026-12-13T04:39:13Z",
-            "updatedAt": "2026-12-13T04:39:13Z",
+            "updatedAt": "2026-12-14T21:57:51Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -2652,7 +2662,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/issues/81",
             "createdAt": "2026-11-27T22:12:07Z",
-            "updatedAt": "2026-11-27T22:12:07Z",
+            "updatedAt": "2026-12-14T21:57:50Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -2752,22 +2762,6 @@
               "skill:new"
             ],
             "milestone": null
-          },
-          {
-            "number": 48,
-            "title": "New skill: routeros-wifi (incl. CAPsMAN v2)",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/48",
-            "createdAt": "2026-11-02T02:26:17Z",
-            "updatedAt": "2026-11-20T18:16:42Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -2776,7 +2770,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 13,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3569,7 +3563,7 @@
         "repos.rosetta.ci.workflows[Device Map Refresh].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937"
       ],
       "urls": [
-        "https://github.com/tikoci/rosetta/actions/runs/47938559900"
+        "https://github.com/tikoci/rosetta/actions/runs/49480934692"
       ]
     },
     {
@@ -3709,24 +3703,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
-        "repos.centrs.ci.headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/49171436262"
       ]
     },
     {

@@ -1,17 +1,8 @@
 [
   {
-    "name": "mikrotik-gpl",
-    "description": "Collection of GPL Source Code in RouterOS",
-    "stars": 54,
-    "language": "C",
-    "topics": [],
-    "html_url": "https://github.com/tikoci/mikrotik-gpl",
-    "category": "scripts"
-  },
-  {
     "name": "rosetta",
     "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
-    "stars": 61,
+    "stars": 62,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -26,6 +17,30 @@
     ],
     "html_url": "https://github.com/tikoci/rosetta",
     "category": "ai"
+  },
+  {
+    "name": "netinstall",
+    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
+    "stars": 21,
+    "language": "Shell",
+    "topics": [
+      "containers",
+      "makefile",
+      "mikrotik",
+      "netinstall",
+      "routeros"
+    ],
+    "html_url": "https://github.com/tikoci/netinstall",
+    "category": "containers"
+  },
+  {
+    "name": "mikrotik-gpl",
+    "description": "Collection of GPL Source Code in RouterOS",
+    "stars": 54,
+    "language": "C",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/mikrotik-gpl",
+    "category": "scripts"
   },
   {
     "name": "mcp-discourse",
@@ -117,21 +132,6 @@
     ],
     "html_url": "https://github.com/tikoci/lsp-routeros-ts",
     "category": "dev-tools"
-  },
-  {
-    "name": "netinstall",
-    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
-    "stars": 20,
-    "language": "Shell",
-    "topics": [
-      "containers",
-      "makefile",
-      "mikrotik",
-      "netinstall",
-      "routeros"
-    ],
-    "html_url": "https://github.com/tikoci/netinstall",
-    "category": "containers"
   },
   {
     "name": "mikropkl",

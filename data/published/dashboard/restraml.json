@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-14T15:45:39.967Z",
+  "generatedAt": "2026-12-15T12:45:35.050Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -113,10 +113,10 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 17,
-        "owner": 14,
+        "total": 15,
+        "owner": 15,
         "external": 0,
-        "bot": 3
+        "bot": 0
       },
       "prs": {
         "total": 0,
@@ -129,13 +129,29 @@
       }
     },
     "page": {
-      "fetched": 17,
+      "fetched": 15,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 129,
+        "title": "app-yaml schema: healthcheck rejects start_interval and disable (7.25.3)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/restraml/issues/129",
+        "createdAt": "2026-12-14T21:58:32Z",
+        "updatedAt": "2026-12-15T03:51:56Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "app-yaml-schema"
+        ],
+        "milestone": null
+      },
       {
         "number": 128,
         "title": "Derive the per-version list of sensitive menus (print show-sensitive) into deep-inspect",
@@ -238,38 +254,6 @@
         "milestone": null
       },
       {
-        "number": 116,
-        "title": "RouterOS 7.26beta3: /app YAML schema validation failures",
-        "author": "github-actions[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/restraml/issues/116",
-        "createdAt": "2026-10-27T14:50:30Z",
-        "updatedAt": "2026-10-27T14:50:30Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "app-yaml-schema"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 115,
-        "title": "RouterOS 7.26beta1: /app YAML schema validation failures",
-        "author": "github-actions[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/restraml/issues/115",
-        "createdAt": "2026-10-27T14:42:47Z",
-        "updatedAt": "2026-10-27T14:42:47Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "app-yaml-schema"
-        ],
-        "milestone": null
-      },
-      {
         "number": 114,
         "title": "Document and automate the beta/RC retention policy for docs/{version}/",
         "author": "mobileskyfi",
@@ -280,22 +264,6 @@
         "isPR": false,
         "draft": null,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 113,
-        "title": "RouterOS 7.25: /app YAML schema validation failures",
-        "author": "github-actions[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/restraml/issues/113",
-        "createdAt": "2026-10-27T14:38:41Z",
-        "updatedAt": "2026-10-27T14:38:41Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "app-yaml-schema"
-        ],
         "milestone": null
       },
       {
@@ -318,7 +286,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/restraml/issues/108",
         "createdAt": "2026-10-25T16:19:43Z",
-        "updatedAt": "2026-10-25T16:19:43Z",
+        "updatedAt": "2026-12-15T03:51:46Z",
         "isPR": false,
         "draft": null,
         "labels": [
