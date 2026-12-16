@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T06:37:31.685Z",
+  "generatedAt": "2026-12-16T18:00:58.625Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4892
+    "rateLimitRemaining": 4894
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -135,9 +135,9 @@
             "headBranch": "main",
             "headSha": "07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
             "event": "schedule",
-            "runStartedAt": "2026-12-15T23:59:27Z",
-            "lastUpdatedAt": "2026-12-16T00:00:48Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49679078706",
+            "runStartedAt": "2026-12-16T15:01:18Z",
+            "lastUpdatedAt": "2026-12-16T15:02:45Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49827005810",
             "isHead": true
           },
           {
@@ -426,9 +426,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T00:03:50Z",
-            "lastUpdatedAt": "2026-12-16T00:04:05Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49679797178",
+            "runStartedAt": "2026-12-16T15:08:30Z",
+            "lastUpdatedAt": "2026-12-16T15:09:07Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49828619948",
             "isHead": true
           },
           {
@@ -611,9 +611,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-15T18:44:05Z",
-            "lastUpdatedAt": "2026-12-15T18:44:23Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49618502579",
+            "runStartedAt": "2026-12-16T11:14:53Z",
+            "lastUpdatedAt": "2026-12-16T11:15:06Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49783586464",
             "isHead": true
           }
         ]
@@ -797,9 +797,9 @@
             "headBranch": "main",
             "headSha": "092d1eef6c690087902abb4b39dd3a48db3b6732",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T00:24:09Z",
-            "lastUpdatedAt": "2026-12-16T00:24:18Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49683014587",
+            "runStartedAt": "2026-12-16T15:24:58Z",
+            "lastUpdatedAt": "2026-12-16T15:25:11Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49832309650",
             "isHead": true
           }
         ]
@@ -1121,9 +1121,9 @@
             "headBranch": "main",
             "headSha": "3f8863249e7d944c935b3a58bcbebb1e9b307b58",
             "event": "schedule",
-            "runStartedAt": "2026-12-12T17:56:01Z",
-            "lastUpdatedAt": "2026-12-12T17:56:27Z",
-            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/49006780467",
+            "runStartedAt": "2026-12-16T13:59:17Z",
+            "lastUpdatedAt": "2026-12-16T13:59:42Z",
+            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/49813870579",
             "isHead": true
           }
         ]
@@ -1563,9 +1563,9 @@
             "headBranch": "main",
             "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T01:24:43Z",
-            "lastUpdatedAt": "2026-12-16T01:24:58Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49692490994",
+            "runStartedAt": "2026-12-16T16:09:43Z",
+            "lastUpdatedAt": "2026-12-16T16:10:05Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49842242942",
             "isHead": true
           }
         ]
@@ -1888,7 +1888,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/routeros-muse/pull/10",
             "createdAt": "2026-11-18T17:06:39Z",
-            "updatedAt": "2026-12-09T17:05:56Z",
+            "updatedAt": "2026-12-16T17:05:50Z",
             "isPR": true,
             "draft": false,
             "labels": [
