@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-15T12:45:35.050Z",
+  "generatedAt": "2026-12-16T06:37:31.685Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -113,17 +113,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
-        "owner": 15,
+        "total": 14,
+        "owner": 14,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -137,19 +137,16 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 129,
-        "title": "app-yaml schema: healthcheck rejects start_interval and disable (7.25.3)",
+        "number": 131,
+        "title": "/app YAML schema: describe every property, fix restart and container_name",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/restraml/issues/129",
-        "createdAt": "2026-12-14T21:58:32Z",
-        "updatedAt": "2026-12-15T03:51:56Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "app-yaml-schema"
-        ],
+        "url": "https://github.com/tikoci/restraml/pull/131",
+        "createdAt": "2026-12-15T18:32:31Z",
+        "updatedAt": "2026-12-15T20:55:05Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
         "milestone": null
       },
       {
@@ -286,7 +283,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/restraml/issues/108",
         "createdAt": "2026-10-25T16:19:43Z",
-        "updatedAt": "2026-12-15T03:51:46Z",
+        "updatedAt": "2026-12-15T15:03:15Z",
         "isPR": false,
         "draft": null,
         "labels": [

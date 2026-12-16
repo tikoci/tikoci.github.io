@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-15T12:45:35.050Z",
+  "generatedAt": "2026-12-16T06:37:31.685Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -39,7 +39,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/pull/94",
         "createdAt": "2026-12-14T21:57:47Z",
-        "updatedAt": "2026-12-14T22:09:06Z",
+        "updatedAt": "2026-12-15T18:07:23Z",
         "isPR": true,
         "draft": true,
         "labels": [],
