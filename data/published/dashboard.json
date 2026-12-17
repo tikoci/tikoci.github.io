@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T06:00:33.889Z",
+  "generatedAt": "2026-12-17T13:16:30.894Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4889
+    "rateLimitRemaining": 4891
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -133,12 +133,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
+            "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T15:01:18Z",
-            "lastUpdatedAt": "2026-12-16T15:02:45Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49827005810",
-            "isHead": false
+            "runStartedAt": "2026-12-17T10:44:41Z",
+            "lastUpdatedAt": "2026-12-17T10:46:03Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/50034560651",
+            "isHead": true
           },
           {
             "configured": "Build: Base Schema",
@@ -429,9 +429,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T15:08:30Z",
-            "lastUpdatedAt": "2026-12-16T15:09:07Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/49828619948",
+            "runStartedAt": "2026-12-17T10:49:24Z",
+            "lastUpdatedAt": "2026-12-17T10:49:38Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/50035384960",
             "isHead": true
           },
           {
@@ -800,9 +800,9 @@
             "headBranch": "main",
             "headSha": "092d1eef6c690087902abb4b39dd3a48db3b6732",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T15:24:58Z",
-            "lastUpdatedAt": "2026-12-16T15:25:11Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/49832309650",
+            "runStartedAt": "2026-12-17T10:58:38Z",
+            "lastUpdatedAt": "2026-12-17T10:59:00Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/50036986983",
             "isHead": true
           }
         ]
@@ -1566,9 +1566,9 @@
             "headBranch": "main",
             "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T16:09:43Z",
-            "lastUpdatedAt": "2026-12-16T16:10:05Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/49842242942",
+            "runStartedAt": "2026-12-17T11:48:20Z",
+            "lastUpdatedAt": "2026-12-17T11:48:31Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/50045740250",
             "isHead": true
           }
         ]
@@ -3740,24 +3740,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:restraml:Auto-Build-New-RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: Auto-Build New RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.restraml.ci.workflows[Auto-Build New RouterOS Versions].headSha=07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
-        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/actions/runs/49827005810"
       ]
     },
     {
