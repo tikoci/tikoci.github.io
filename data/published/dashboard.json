@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T18:00:58.625Z",
+  "generatedAt": "2026-12-17T00:13:13.335Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4894
+    "rateLimitRemaining": 4887
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -120,8 +120,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
-        "headUrl": "https://github.com/tikoci/restraml/commit/07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
+        "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
+        "headUrl": "https://github.com/tikoci/restraml/commit/4eb085f14851ee41236af122a0d7458fafaf5bcb",
         "workflows": [
           {
             "configured": "Auto-Build New RouterOS Versions",
@@ -138,7 +138,7 @@
             "runStartedAt": "2026-12-16T15:01:18Z",
             "lastUpdatedAt": "2026-12-16T15:02:45Z",
             "lastUrl": "https://github.com/tikoci/restraml/actions/runs/49827005810",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "Build: Base Schema",
@@ -186,36 +186,23 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 15,
+          "fetched": 14,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 131,
-            "title": "/app YAML schema: describe every property, fix restart and container_name",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/restraml/pull/131",
-            "createdAt": "2026-12-15T18:32:31Z",
-            "updatedAt": "2026-12-15T20:55:05Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 128,
             "title": "Derive the per-version list of sensitive menus (print show-sensitive) into deep-inspect",
@@ -342,6 +329,22 @@
             "draft": null,
             "labels": [],
             "milestone": null
+          },
+          {
+            "number": 108,
+            "title": "app-yaml schema: sync descriptions with new manual.mikrotik.com Apps doc — supported-archs / compatible-boards are documented but rejected",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/restraml/issues/108",
+            "createdAt": "2026-10-25T16:19:43Z",
+            "updatedAt": "2026-12-15T15:03:15Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "app-yaml-schema"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -350,7 +353,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 14,
-        "totalPRs": 1,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -2564,8 +2567,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "6730ab742efc55f701591c102d476b4b319357c4",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/6730ab742efc55f701591c102d476b4b319357c4",
+        "headSha": "1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
         "workflows": [
           {
             "configured": "CI",
@@ -2577,11 +2580,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "6730ab742efc55f701591c102d476b4b319357c4",
+            "headSha": "1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
             "event": "push",
-            "runStartedAt": "2026-12-14T02:44:42Z",
-            "lastUpdatedAt": "2026-12-14T02:44:55Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/49200494333",
+            "runStartedAt": "2026-12-16T23:18:23Z",
+            "lastUpdatedAt": "2026-12-16T23:18:42Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/49930088419",
             "isHead": true
           }
         ]
@@ -2590,42 +2593,29 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 13,
-            "owner": 13,
+            "total": 11,
+            "owner": 11,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 14,
+          "fetched": 11,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 94,
-            "title": "docs: container layer naming, app-yaml UDP ports, mac-telnet console framing",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/94",
-            "createdAt": "2026-12-14T21:57:47Z",
-            "updatedAt": "2026-12-15T18:07:23Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 92,
             "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
@@ -2637,34 +2627,6 @@
             "isPR": false,
             "draft": null,
             "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 90,
-            "title": "routeros-container: local-import tar layer must be named <sha256>.tar on RouterOS 7.26",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/90",
-            "createdAt": "2026-12-13T04:39:13Z",
-            "updatedAt": "2026-12-14T21:57:51Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 81,
-            "title": "routeros-app-yaml: trailing :udp in ports maps TCP; add 7.26beta8 port ranges",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/81",
-            "createdAt": "2026-11-27T22:12:07Z",
-            "updatedAt": "2026-12-14T21:57:50Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "documentation"
-            ],
             "milestone": null
           },
           {
@@ -2759,6 +2721,50 @@
               "skill:new"
             ],
             "milestone": null
+          },
+          {
+            "number": 48,
+            "title": "New skill: routeros-wifi (incl. CAPsMAN v2)",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/48",
+            "createdAt": "2026-11-02T02:26:17Z",
+            "updatedAt": "2026-11-20T18:16:42Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "triage:accepted",
+              "skill:new"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 33,
+            "title": "Scripting field findings (7.24.5): snmp-get aborts scripts past on-error, :execute + global function silent under limited policy, ~60 KB file write cap, gmt-offset in seconds",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/33",
+            "createdAt": "2026-10-07T18:17:46Z",
+            "updatedAt": "2026-11-20T20:46:30Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 27,
+            "title": "routeros-container: 7.24/7.25 refresh + example command lines (companion to #18)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/27",
+            "createdAt": "2026-09-21T15:36:03Z",
+            "updatedAt": "2026-11-20T22:15:35Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "documentation"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -2766,8 +2772,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 13,
-        "totalPRs": 1,
+        "totalIssues": 11,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3686,23 +3692,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:restraml",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.restraml.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/pulls"
-      ]
-    },
-    {
       "id": "work-maintainer-prs:rosetta",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -3756,6 +3745,24 @@
       ]
     },
     {
+      "id": "ci-run-not-head:restraml:Auto-Build-New-RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: Auto-Build New RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.restraml.ci.workflows[Auto-Build New RouterOS Versions].headSha=07dcea30b5e35e08a46b5fa6080aa55e7b833e49",
+        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/actions/runs/49827005810"
+      ]
+    },
+    {
       "id": "ci-run-not-head:restraml:Build-Base-Schema",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -3767,7 +3774,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.restraml.ci.workflows[Build: Base Schema].headSha=c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
-        "repos.restraml.ci.headSha=07dcea30b5e35e08a46b5fa6080aa55e7b833e49"
+        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
       ],
       "urls": [
         "https://github.com/tikoci/restraml/actions/runs/48363895720"
@@ -3785,7 +3792,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.restraml.ci.workflows[Build: Deep-Inspect Multi-Arch].headSha=c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
-        "repos.restraml.ci.headSha=07dcea30b5e35e08a46b5fa6080aa55e7b833e49"
+        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
       ],
       "urls": [
         "https://github.com/tikoci/restraml/actions/runs/48363921259"

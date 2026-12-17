@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-16T18:00:58.625Z",
+  "generatedAt": "2026-12-17T00:13:13.335Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -119,36 +119,23 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 14,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 131,
-        "title": "/app YAML schema: describe every property, fix restart and container_name",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/restraml/pull/131",
-        "createdAt": "2026-12-15T18:32:31Z",
-        "updatedAt": "2026-12-15T20:55:05Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 128,
         "title": "Derive the per-version list of sensitive menus (print show-sensitive) into deep-inspect",

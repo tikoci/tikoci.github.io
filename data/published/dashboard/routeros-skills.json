@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-16T18:00:58.625Z",
+  "generatedAt": "2026-12-17T00:13:13.335Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,42 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 13,
-        "owner": 13,
+        "total": 11,
+        "owner": 11,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 14,
+      "fetched": 11,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 94,
-        "title": "docs: container layer naming, app-yaml UDP ports, mac-telnet console framing",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/94",
-        "createdAt": "2026-12-14T21:57:47Z",
-        "updatedAt": "2026-12-15T18:07:23Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 92,
         "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
@@ -56,34 +43,6 @@
         "isPR": false,
         "draft": null,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 90,
-        "title": "routeros-container: local-import tar layer must be named <sha256>.tar on RouterOS 7.26",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/90",
-        "createdAt": "2026-12-13T04:39:13Z",
-        "updatedAt": "2026-12-14T21:57:51Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 81,
-        "title": "routeros-app-yaml: trailing :udp in ports maps TCP; add 7.26beta8 port ranges",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/81",
-        "createdAt": "2026-11-27T22:12:07Z",
-        "updatedAt": "2026-12-14T21:57:50Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "documentation"
-        ],
         "milestone": null
       },
       {
