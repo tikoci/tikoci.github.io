@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T18:30:59.838Z",
+  "generatedAt": "2026-12-17T22:51:23.675Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4890
+    "rateLimitRemaining": 4886
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -2567,8 +2567,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
+        "headSha": "8bfc48199dc5febfc9658c3960629d11bc334d37",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/8bfc48199dc5febfc9658c3960629d11bc334d37",
         "workflows": [
           {
             "configured": "CI",
@@ -2580,11 +2580,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "1a498e2a3700650a17f12d5022fe1c0ef6194d5d",
+            "headSha": "8bfc48199dc5febfc9658c3960629d11bc334d37",
             "event": "push",
-            "runStartedAt": "2026-12-16T23:18:23Z",
-            "lastUpdatedAt": "2026-12-16T23:18:42Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/49930088419",
+            "runStartedAt": "2026-12-17T21:40:30Z",
+            "lastUpdatedAt": "2026-12-17T21:40:52Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50164195358",
             "isHead": true
           }
         ]
@@ -2593,55 +2593,29 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 11,
-            "owner": 11,
+            "total": 10,
+            "owner": 10,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 12,
+          "fetched": 10,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 95,
-            "title": "docs(fundamentals): REST examples use $REST and $AUTH, not 127.0.0.1:9100",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/95",
-            "createdAt": "2026-12-17T01:20:27Z",
-            "updatedAt": "2026-12-17T01:20:36Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 92,
-            "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/92",
-            "createdAt": "2026-12-13T23:03:53Z",
-            "updatedAt": "2026-12-17T01:20:30Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 80,
             "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
@@ -2763,6 +2737,36 @@
             "draft": null,
             "labels": [],
             "milestone": null
+          },
+          {
+            "number": 27,
+            "title": "routeros-container: 7.24/7.25 refresh + example command lines (companion to #18)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/27",
+            "createdAt": "2026-09-21T15:36:03Z",
+            "updatedAt": "2026-11-20T22:15:35Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "documentation"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 25,
+            "title": "routeros-netinstall: add 7.24 Netinstall package, split generic process from host tooling, add \"when is netinstall needed\"",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/25",
+            "createdAt": "2026-09-21T15:35:59Z",
+            "updatedAt": "2026-09-21T15:35:59Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "documentation"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -2770,8 +2774,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 11,
-        "totalPRs": 1,
+        "totalIssues": 10,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},

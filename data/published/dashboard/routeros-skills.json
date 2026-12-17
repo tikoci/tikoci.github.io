@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-17T18:30:59.838Z",
+  "generatedAt": "2026-12-17T22:51:23.675Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,55 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 11,
-        "owner": 11,
+        "total": 10,
+        "owner": 10,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 12,
+      "fetched": 10,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 95,
-        "title": "docs(fundamentals): REST examples use $REST and $AUTH, not 127.0.0.1:9100",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/95",
-        "createdAt": "2026-12-17T01:20:27Z",
-        "updatedAt": "2026-12-17T01:20:36Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 92,
-        "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/92",
-        "createdAt": "2026-12-13T23:03:53Z",
-        "updatedAt": "2026-12-17T01:20:30Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 80,
         "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
