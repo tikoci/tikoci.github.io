@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T00:13:13.335Z",
+  "generatedAt": "2026-12-17T06:00:33.889Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4887
+    "rateLimitRemaining": 4889
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -614,9 +614,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-16T11:14:53Z",
-            "lastUpdatedAt": "2026-12-16T11:15:06Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49783586464",
+            "runStartedAt": "2026-12-17T04:57:04Z",
+            "lastUpdatedAt": "2026-12-17T04:57:22Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/49979684261",
             "isHead": true
           }
         ]
@@ -2599,17 +2599,17 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 11,
+          "fetched": 12,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -2617,13 +2617,26 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 95,
+            "title": "docs(fundamentals): REST examples use $REST and $AUTH, not 127.0.0.1:9100",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/pull/95",
+            "createdAt": "2026-12-17T01:20:27Z",
+            "updatedAt": "2026-12-17T01:20:36Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 92,
             "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/issues/92",
             "createdAt": "2026-12-13T23:03:53Z",
-            "updatedAt": "2026-12-13T23:03:53Z",
+            "updatedAt": "2026-12-17T01:20:30Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -2750,21 +2763,6 @@
             "draft": null,
             "labels": [],
             "milestone": null
-          },
-          {
-            "number": 27,
-            "title": "routeros-container: 7.24/7.25 refresh + example command lines (companion to #18)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/27",
-            "createdAt": "2026-09-21T15:36:03Z",
-            "updatedAt": "2026-11-20T22:15:35Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "documentation"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -2773,7 +2771,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 11,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},

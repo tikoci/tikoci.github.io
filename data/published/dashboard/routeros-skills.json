@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-17T00:13:13.335Z",
+  "generatedAt": "2026-12-17T06:00:33.889Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,17 +15,17 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 11,
+      "fetched": 12,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,13 +33,26 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 95,
+        "title": "docs(fundamentals): REST examples use $REST and $AUTH, not 127.0.0.1:9100",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/pull/95",
+        "createdAt": "2026-12-17T01:20:27Z",
+        "updatedAt": "2026-12-17T01:20:36Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 92,
         "title": "routeros-fundamentals: REST curl examples hard-code quickchr's old 127.0.0.1:9100",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/issues/92",
         "createdAt": "2026-12-13T23:03:53Z",
-        "updatedAt": "2026-12-13T23:03:53Z",
+        "updatedAt": "2026-12-17T01:20:30Z",
         "isPR": false,
         "draft": null,
         "labels": [],
