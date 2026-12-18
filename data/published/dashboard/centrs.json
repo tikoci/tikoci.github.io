@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-17T22:51:23.675Z",
+  "generatedAt": "2026-12-18T02:25:53.074Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,39 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
+        "total": 1,
         "owner": 0,
         "external": 0,
-        "bot": 0,
+        "bot": 1,
         "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 28,
+      "fetched": 29,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 707,
+        "title": "build(deps-dev): bump @biomejs/biome from 2.6.10 to 2.6.11 in the npm group",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/centrs/pull/707",
+        "createdAt": "2026-12-18T01:33:42Z",
+        "updatedAt": "2026-12-18T01:33:43Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
       {
         "number": 704,
         "title": "settings: a short write can replace the settings file with a truncated copy",
