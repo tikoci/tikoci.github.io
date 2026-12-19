@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T00:35:56.940Z",
+  "generatedAt": "2026-12-19T06:21:23.949Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4888
+    "rateLimitRemaining": 4889
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -614,9 +614,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-18T04:20:20Z",
-            "lastUpdatedAt": "2026-12-18T04:20:41Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50223899386",
+            "runStartedAt": "2026-12-19T04:15:41Z",
+            "lastUpdatedAt": "2026-12-19T04:16:22Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50442237986",
             "isHead": true
           }
         ]
