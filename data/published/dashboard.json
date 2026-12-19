@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T13:18:28.197Z",
+  "generatedAt": "2026-12-19T18:29:41.535Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4887
+    "rateLimitRemaining": 4890
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -3126,9 +3126,9 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 3,
+            "total": 4,
             "owner": 3,
-            "external": 0,
+            "external": 1,
             "bot": 0
           },
           "prs": {
@@ -3142,13 +3142,26 @@
           }
         },
         "page": {
-          "fetched": 4,
+          "fetched": 5,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 18,
+            "title": "MNDP: SwOS 2.7–2.20 announcements and RouterOS 7.25.3 receiver handling of TLVs 13, 17 and a missing TLV 19",
+            "author": "Roman3349",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/m2ir/issues/18",
+            "createdAt": "2026-12-19T14:55:55Z",
+            "updatedAt": "2026-12-19T14:55:55Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 17,
             "title": "RoMON R0: harvest + static recon + plan",
@@ -3205,14 +3218,25 @@
       },
       "community": {
         "state": "ok",
-        "openIssues": 0,
+        "openIssues": 1,
         "openPRs": 0,
-        "totalIssues": 3,
+        "totalIssues": 4,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
-        "newest": []
+        "newest": [
+          {
+            "number": 18,
+            "title": "MNDP: SwOS 2.7–2.20 announcements and RouterOS 7.25.3 receiver handling of TLVs 13, 17 and a missing TLV 19",
+            "author": "Roman3349",
+            "url": "https://github.com/tikoci/m2ir/issues/18",
+            "createdAt": "2026-12-19T14:55:55Z",
+            "isPR": false,
+            "labels": [],
+            "milestone": null
+          }
+        ]
       },
       "release": {
         "state": "ok",
@@ -4023,6 +4047,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/lsp-routeros-ts/issues"
+      ]
+    },
+    {
+      "id": "work-external-issues:m2ir",
+      "rule": "work-external-issues",
+      "severity": "info",
+      "category": "work",
+      "repos": [
+        "m2ir"
+      ],
+      "summary": "m2ir: 1 open external issue",
+      "detail": "Open issues from non-maintainers. Ordinary backlog volume, not an urgency signal — triage at will.",
+      "evidence": [
+        "repos.m2ir.work.counts.issues.external=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/m2ir/issues"
       ]
     },
     {
