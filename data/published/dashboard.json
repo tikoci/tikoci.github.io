@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T18:30:23.105Z",
+  "generatedAt": "2026-12-20T22:29:29.932Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4892
+    "rateLimitRemaining": 4890
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -2602,8 +2602,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerReady": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
@@ -2622,9 +2622,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/pull/98",
             "createdAt": "2026-12-20T18:18:22Z",
-            "updatedAt": "2026-12-20T18:29:24Z",
+            "updatedAt": "2026-12-20T18:45:31Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [],
             "milestone": null
           },
@@ -2635,7 +2635,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/issues/97",
             "createdAt": "2026-12-20T12:37:10Z",
-            "updatedAt": "2026-12-20T18:18:24Z",
+            "updatedAt": "2026-12-20T18:36:26Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -3729,6 +3729,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:routeros-skills",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "routeros-skills"
+      ],
+      "summary": "routeros-skills: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.routeros-skills.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/routeros-skills/pulls"
       ]
     },
     {

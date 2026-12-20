@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-20T18:30:23.105Z",
+  "generatedAt": "2026-12-20T22:29:29.932Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerReady": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
@@ -39,9 +39,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/pull/98",
         "createdAt": "2026-12-20T18:18:22Z",
-        "updatedAt": "2026-12-20T18:29:24Z",
+        "updatedAt": "2026-12-20T18:45:31Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -52,7 +52,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/issues/97",
         "createdAt": "2026-12-20T12:37:10Z",
-        "updatedAt": "2026-12-20T18:18:24Z",
+        "updatedAt": "2026-12-20T18:36:26Z",
         "isPR": false,
         "draft": null,
         "labels": [
