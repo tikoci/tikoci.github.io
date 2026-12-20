@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-20T13:27:29.626Z",
+  "generatedAt": "2026-12-20T18:30:23.105Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
-        "ownerDraft": 0,
+        "ownerReady": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
@@ -33,31 +33,31 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 98,
+        "title": "Add routeros-linux-tools: Linux tool ↔ RouterOS feature lookup",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/pull/98",
+        "createdAt": "2026-12-20T18:18:22Z",
+        "updatedAt": "2026-12-20T18:29:24Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 97,
         "title": "New skill: routeros-linux-tools (Linux tool ↔ RouterOS feature lookup)",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/issues/97",
         "createdAt": "2026-12-20T12:37:10Z",
-        "updatedAt": "2026-12-20T12:37:10Z",
+        "updatedAt": "2026-12-20T18:18:24Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "skill:new"
         ],
-        "milestone": null
-      },
-      {
-        "number": 96,
-        "title": "docs(container): privileges, kernel features and health checks measured on 7.25.3",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/96",
-        "createdAt": "2026-12-20T03:53:24Z",
-        "updatedAt": "2026-12-20T12:39:39Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       },
       {

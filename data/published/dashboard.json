@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:27:29.626Z",
+  "generatedAt": "2026-12-20T18:30:23.105Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4891
+    "rateLimitRemaining": 4892
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -2566,8 +2566,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "8bfc48199dc5febfc9658c3960629d11bc334d37",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/8bfc48199dc5febfc9658c3960629d11bc334d37",
+        "headSha": "4da011b9588c8d0f7123670263dcec24f02aa0d1",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/4da011b9588c8d0f7123670263dcec24f02aa0d1",
         "workflows": [
           {
             "configured": "CI",
@@ -2579,11 +2579,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "8bfc48199dc5febfc9658c3960629d11bc334d37",
+            "headSha": "4da011b9588c8d0f7123670263dcec24f02aa0d1",
             "event": "push",
-            "runStartedAt": "2026-12-17T21:40:30Z",
-            "lastUpdatedAt": "2026-12-17T21:40:52Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50164195358",
+            "runStartedAt": "2026-12-20T17:59:16Z",
+            "lastUpdatedAt": "2026-12-20T17:59:32Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50660067844",
             "isHead": true
           }
         ]
@@ -2602,8 +2602,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
-            "ownerDraft": 0,
+            "ownerReady": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
@@ -2616,31 +2616,31 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 98,
+            "title": "Add routeros-linux-tools: Linux tool ↔ RouterOS feature lookup",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/pull/98",
+            "createdAt": "2026-12-20T18:18:22Z",
+            "updatedAt": "2026-12-20T18:29:24Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 97,
             "title": "New skill: routeros-linux-tools (Linux tool ↔ RouterOS feature lookup)",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/routeros-skills/issues/97",
             "createdAt": "2026-12-20T12:37:10Z",
-            "updatedAt": "2026-12-20T12:37:10Z",
+            "updatedAt": "2026-12-20T18:18:24Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "skill:new"
             ],
-            "milestone": null
-          },
-          {
-            "number": 96,
-            "title": "docs(container): privileges, kernel features and health checks measured on 7.25.3",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/96",
-            "createdAt": "2026-12-20T03:53:24Z",
-            "updatedAt": "2026-12-20T12:39:39Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
             "milestone": null
           },
           {
@@ -3729,23 +3729,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "work-maintainer-prs:routeros-skills",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "routeros-skills"
-      ],
-      "summary": "routeros-skills: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.routeros-skills.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/routeros-skills/pulls"
       ]
     },
     {
