@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:30:10.617Z",
+  "generatedAt": "2026-12-20T09:45:40.527Z",
   "generatedBy": "scripts/repo-github-pages.ts (weekly/manual — bun run survey:pages)",
   "collection": {
     "mode": "manual",
@@ -9,10 +9,10 @@
   },
   "budgets": {
     "githubApiCalls": 58,
-    "otherHttpCalls": 34,
+    "otherHttpCalls": 36,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4821
+    "rateLimitRemaining": 4869
   },
   "sources": {
     "pagesApi": "GET repos/{owner}/{repo}/pages (404 = off; 401/403 = unknown)",
@@ -96,9 +96,9 @@
         "probeFile": "/README.md"
       },
       "latestDeploy": {
-        "at": "2026-11-27T22:20:43Z",
+        "at": "2026-12-20T02:57:15Z",
         "ref": "main",
-        "sha": "ecaa6a8",
+        "sha": "8e6bafd",
         "state": "success"
       }
     },
@@ -129,9 +129,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-12-12T23:53:08Z",
+        "at": "2026-12-13T20:44:53Z",
         "ref": "main",
-        "sha": "632e7fc",
+        "sha": "a6956d9",
         "state": "success"
       },
       "plausible": {
@@ -374,7 +374,7 @@
         "path": "/docs"
       },
       "htmlUrl": "https://tikoci.dev/restraml/",
-      "status": "errored",
+      "status": "built",
       "cname": null,
       "custom404": false,
       "httpsEnforced": true,
@@ -386,10 +386,10 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-12-09T17:56:46Z",
+        "at": "2026-12-16T21:47:54Z",
         "ref": "(legacy build)",
-        "sha": "a8fc2c5",
-        "state": "errored"
+        "sha": "4eb085f",
+        "state": "built"
       },
       "plausible": {
         "present": true,
@@ -463,9 +463,9 @@
         "probeFile": null
       },
       "latestDeploy": {
-        "at": "2026-12-13T18:29:09Z",
+        "at": "2026-12-20T09:44:53Z",
         "ref": "main",
-        "sha": "6541ddc",
+        "sha": "c147ebd",
         "state": "in_progress"
       },
       "plausible": {
@@ -549,10 +549,10 @@
       "httpsEnforced": true,
       "public": true,
       "serve": {
-        "kind": "repo-as-web",
+        "kind": "empty",
         "root": 404,
         "title": "Page not found · GitHub Pages",
-        "probeFile": "/README.md"
+        "probeFile": null
       },
       "latestDeploy": {
         "at": "2026-03-28T10:44:43Z",
@@ -645,10 +645,9 @@
         "app-t3code",
         "netinstall",
         "traefik-wabt",
-        "traefik-wasm-grain",
         "vscode-tikbook"
       ],
-      "summary": "5 repos use the repo-as-web pattern (root 404, files serve)",
+      "summary": "4 repos use the repo-as-web pattern (root 404, files serve)",
       "detail": "These repos publish their whole tree as the Pages artifact (upload-pages-artifact path '.'). No index.html at root, so / 404s while individual files serve with 200. Deliberate pattern, recorded so the root-404 is not misread as breakage."
     }
   ]
