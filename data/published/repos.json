@@ -1,5 +1,22 @@
 [
   {
+    "name": "app-t3code",
+    "description": "RouterOS /app container for T3 Code (x86_64 + ARM64, GHCR, CHR-tested)",
+    "stars": 2,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "claude-code",
+      "codex",
+      "mikrotik",
+      "routeros",
+      "t3code",
+      "tikoci"
+    ],
+    "html_url": "https://github.com/tikoci/app-t3code",
+    "category": "containers"
+  },
+  {
     "name": "rosetta",
     "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
     "stars": 62,
@@ -186,23 +203,6 @@
     ],
     "html_url": "https://github.com/tikoci/centrs",
     "category": "dev-tools"
-  },
-  {
-    "name": "app-t3code",
-    "description": "RouterOS /app container for T3 Code (x86_64 + ARM64, GHCR, CHR-tested)",
-    "stars": 1,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "claude-code",
-      "codex",
-      "mikrotik",
-      "routeros",
-      "t3code",
-      "tikoci"
-    ],
-    "html_url": "https://github.com/tikoci/app-t3code",
-    "category": "containers"
   },
   {
     "name": "enbeep",

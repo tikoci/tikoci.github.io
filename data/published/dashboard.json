@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T02:14:18.256Z",
+  "generatedAt": "2026-12-21T09:06:42.266Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4888
+    "rateLimitRemaining": 4881
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -614,9 +614,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-20T03:57:37Z",
-            "lastUpdatedAt": "2026-12-20T03:57:59Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50578238520",
+            "runStartedAt": "2026-12-21T04:27:45Z",
+            "lastUpdatedAt": "2026-12-21T04:28:22Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50728230714",
             "isHead": true
           }
         ]
@@ -1211,8 +1211,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "8a0238263ce34befb685a1c521db1ceb8d70a937",
-        "headUrl": "https://github.com/tikoci/rosetta/commit/8a0238263ce34befb685a1c521db1ceb8d70a937",
+        "headSha": "8cdc84e066352eaa3276e8b018895abc3f7093a8",
+        "headUrl": "https://github.com/tikoci/rosetta/commit/8cdc84e066352eaa3276e8b018895abc3f7093a8",
         "workflows": [
           {
             "configured": "Test",
@@ -1224,11 +1224,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "8a0238263ce34befb685a1c521db1ceb8d70a937",
+            "headSha": "8cdc84e066352eaa3276e8b018895abc3f7093a8",
             "event": "push",
-            "runStartedAt": "2026-11-29T00:25:49Z",
-            "lastUpdatedAt": "2026-11-29T00:26:49Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/46206339873",
+            "runStartedAt": "2026-12-21T02:26:53Z",
+            "lastUpdatedAt": "2026-12-21T02:27:56Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/50714329422",
             "isHead": true
           },
           {
@@ -1246,7 +1246,7 @@
             "runStartedAt": "2026-11-29T00:25:56Z",
             "lastUpdatedAt": "2026-11-29T00:53:18Z",
             "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/46206347582",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "QA",
@@ -1263,7 +1263,7 @@
             "runStartedAt": "2026-12-01T15:49:51Z",
             "lastUpdatedAt": "2026-12-01T16:05:54Z",
             "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/46683801736",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "Device Map Refresh",
@@ -1280,7 +1280,7 @@
             "runStartedAt": "2026-12-15T06:38:15Z",
             "lastUpdatedAt": "2026-12-15T06:44:13Z",
             "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/49480934692",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1288,23 +1288,23 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 41,
-            "owner": 40,
+            "total": 40,
+            "owner": 39,
             "external": 0,
             "bot": 1
           },
           "prs": {
-            "total": 3,
-            "owner": 3,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0,
-            "ownerReady": 3,
+            "ownerReady": 2,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 44,
+          "fetched": 42,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1318,7 +1318,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/pull/272",
             "createdAt": "2026-12-20T22:50:28Z",
-            "updatedAt": "2026-12-20T23:59:26Z",
+            "updatedAt": "2026-12-21T02:40:42Z",
             "isPR": true,
             "draft": false,
             "labels": [],
@@ -1335,21 +1335,6 @@
             "isPR": false,
             "draft": null,
             "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 270,
-            "title": "QA floors follow the CLI Reference migration; remove stale and future-tense claims",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/270",
-            "createdAt": "2026-12-01T23:07:25Z",
-            "updatedAt": "2026-12-20T23:56:43Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [
-              "skip-review"
-            ],
             "milestone": null
           },
           {
@@ -1450,6 +1435,21 @@
               "enhancement"
             ],
             "milestone": null
+          },
+          {
+            "number": 262,
+            "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/262",
+            "createdAt": "2026-11-29T02:09:49Z",
+            "updatedAt": "2026-11-29T02:09:49Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1457,8 +1457,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 41,
-        "totalPRs": 3,
+        "totalIssues": 40,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -2871,7 +2871,7 @@
       ],
       "detail": "data/dashboard/make.d.json",
       "ci": {
-        "state": "ok",
+        "state": "partial",
         "defaultBranch": "main",
         "headSha": "d312428c12079a629de9c1f2b65548e8df8b7223",
         "headUrl": "https://github.com/tikoci/make.d/commit/d312428c12079a629de9c1f2b65548e8df8b7223",
@@ -2881,19 +2881,68 @@
             "name": ".github/workflows/build.yaml",
             "path": ".github/workflows/build.yaml",
             "present": true,
-            "state": "ok",
-            "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
-            "headBranch": "main",
-            "headSha": "d312428c12079a629de9c1f2b65548e8df8b7223",
-            "event": "push",
-            "runStartedAt": "2026-03-30T21:19:49Z",
-            "lastUpdatedAt": "2026-11-28T05:53:30Z",
-            "lastUrl": "https://github.com/tikoci/make.d/actions/runs/23768303863",
-            "isHead": true
+            "state": "unknown",
+            "status": null,
+            "conclusion": null,
+            "lastConclusion": null,
+            "headBranch": null,
+            "headSha": null,
+            "event": null,
+            "runStartedAt": null,
+            "lastUpdatedAt": null,
+            "lastUrl": null,
+            "isHead": null,
+            "error": "no runs on the default branch",
+            "lastKnownGood": {
+              "observedAt": "2026-12-21T02:14:18.256Z",
+              "value": {
+                "configured": "build.yaml",
+                "name": ".github/workflows/build.yaml",
+                "path": ".github/workflows/build.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "failure",
+                "lastConclusion": "failure",
+                "headBranch": "main",
+                "headSha": "d312428c12079a629de9c1f2b65548e8df8b7223",
+                "event": "push",
+                "runStartedAt": "2026-03-30T21:19:49Z",
+                "lastUpdatedAt": "2026-11-28T05:53:30Z",
+                "lastUrl": "https://github.com/tikoci/make.d/actions/runs/23768303863",
+                "isHead": true
+              }
+            }
           }
-        ]
+        ],
+        "lastKnownGood": {
+          "observedAt": "2026-12-21T02:14:18.256Z",
+          "value": {
+            "state": "ok",
+            "defaultBranch": "main",
+            "headSha": "d312428c12079a629de9c1f2b65548e8df8b7223",
+            "headUrl": "https://github.com/tikoci/make.d/commit/d312428c12079a629de9c1f2b65548e8df8b7223",
+            "workflows": [
+              {
+                "configured": "build.yaml",
+                "name": ".github/workflows/build.yaml",
+                "path": ".github/workflows/build.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "failure",
+                "lastConclusion": "failure",
+                "headBranch": "main",
+                "headSha": "d312428c12079a629de9c1f2b65548e8df8b7223",
+                "event": "push",
+                "runStartedAt": "2026-03-30T21:19:49Z",
+                "lastUpdatedAt": "2026-11-28T05:53:30Z",
+                "lastUrl": "https://github.com/tikoci/make.d/actions/runs/23768303863",
+                "isHead": true
+              }
+            ]
+          }
+        }
       },
       "work": {
         "state": "ok",
@@ -3477,24 +3526,6 @@
   ],
   "findings": [
     {
-      "id": "ci-default-branch-failing:make.d:build-yaml",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "make.d"
-      ],
-      "summary": "make.d: build.yaml failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.make.d.ci.workflows[build.yaml].conclusion=failure",
-        "repos.make.d.ci.workflows[build.yaml].headSha=d312428c12079a629de9c1f2b65548e8df8b7223"
-      ],
-      "urls": [
-        "https://github.com/tikoci/make.d/actions/runs/23768303863"
-      ]
-    },
-    {
       "id": "ci-default-branch-failing:rosetta:Device-Map-Refresh",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -3528,6 +3559,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/46683801736"
+      ]
+    },
+    {
+      "id": "ci-no-default-runs:make.d:build-yaml",
+      "rule": "ci-no-default-runs",
+      "severity": "gap",
+      "category": "ci",
+      "repos": [
+        "make.d"
+      ],
+      "summary": "make.d: build.yaml never ran on main",
+      "detail": "The workflow exists but has no runs on the default branch. There is no passing evidence either way — this answers 'is CI passing?' with unknown, not yes.",
+      "evidence": [
+        "repos.make.d.ci.workflows[build.yaml].state=unknown"
+      ],
+      "urls": [
+        "https://github.com/tikoci/make.d/actions"
       ]
     },
     {
@@ -3642,10 +3690,10 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 3 open maintainer PRs",
+      "summary": "rosetta: 2 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=3"
+        "repos.rosetta.work.counts.prs.ownerReady=2"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
@@ -3721,6 +3769,60 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/actions/runs/48363921259"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:rosetta:Device-Map-Refresh",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: Device Map Refresh latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[Device Map Refresh].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
+        "repos.rosetta.ci.headSha=8cdc84e066352eaa3276e8b018895abc3f7093a8"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/49480934692"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:rosetta:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
+        "repos.rosetta.ci.headSha=8cdc84e066352eaa3276e8b018895abc3f7093a8"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/46683801736"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:rosetta:Release",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: Release latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[Release].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
+        "repos.rosetta.ci.headSha=8cdc84e066352eaa3276e8b018895abc3f7093a8"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/46206347582"
       ]
     },
     {

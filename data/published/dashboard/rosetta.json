@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-21T02:14:18.256Z",
+  "generatedAt": "2026-12-21T09:06:42.266Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,23 +9,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 41,
-        "owner": 40,
+        "total": 40,
+        "owner": 39,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 3,
-        "owner": 3,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 3,
+        "ownerReady": 2,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 44,
+      "fetched": 42,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -39,7 +39,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/rosetta/pull/272",
         "createdAt": "2026-12-20T22:50:28Z",
-        "updatedAt": "2026-12-20T23:59:26Z",
+        "updatedAt": "2026-12-21T02:40:42Z",
         "isPR": true,
         "draft": false,
         "labels": [],
@@ -56,21 +56,6 @@
         "isPR": false,
         "draft": null,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 270,
-        "title": "QA floors follow the CLI Reference migration; remove stale and future-tense claims",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/270",
-        "createdAt": "2026-12-01T23:07:25Z",
-        "updatedAt": "2026-12-20T23:56:43Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "skip-review"
-        ],
         "milestone": null
       },
       {
@@ -215,19 +200,6 @@
         "labels": [
           "enhancement"
         ],
-        "milestone": null
-      },
-      {
-        "number": 259,
-        "title": "Docs alignment review: remove future-tense and stale claims across README, MANUAL, DESIGN and tool descriptions",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/259",
-        "createdAt": "2026-11-29T01:00:54Z",
-        "updatedAt": "2026-12-02T19:58:37Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
         "milestone": null
       },
       {
