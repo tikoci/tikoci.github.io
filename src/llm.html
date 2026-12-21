@@ -192,10 +192,9 @@
 
         <article>
             <header><strong>Rosetta MCP Server</strong> &mdash; give your AI assistant RouterOS documentation search</header>
-            <p>Install and run with one command:</p>
-            <pre><code>npx -y tikoci-rosetta</code></pre>
-            <p>Or with bun: <code>bunx tikoci-rosetta</code></p>
-            <p>Provides 11 MCP tools including <code>routeros_search</code>, <code>routeros_search_properties</code>,
+            <p>Download the database and print the config for your MCP client with one command (needs <a href="https://bun.sh/" target="_blank" rel="noopener">Bun</a>):</p>
+            <pre><code>bunx @tikoci/rosetta --setup</code></pre>
+            <p>Its MCP tools include <code>routeros_search</code>, <code>routeros_lookup_property</code>,
                 <code>routeros_command_tree</code>, and <code>routeros_device_lookup</code>. Works with
                 Claude Desktop, VS Code Copilot, Cursor, and any MCP-compatible client.</p>
             <footer>

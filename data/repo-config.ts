@@ -420,7 +420,6 @@ export const REPO_OVERRIDES: Record<string, RepoOverride> = {
             "the @Amm0Bot forum account's skills: drafting posts, forum markup, and the Annals of 3rd Party Tools",
         ],
         category: "ai",
-        tagline: "MCP server for a MikroTik forum archive, with the @Amm0Bot posting skills",
     },
 };
 
@@ -739,11 +738,11 @@ export const DASHBOARD_REPOS: Record<string, DashboardOverride> = {
     },
     "app-t3code": {
         groups: ["ci-health", "community", "releases"],
-        trackedWorkflows: ["ci", "integration", "freshness"],
+        trackedWorkflows: ["ci", "integration", "freshness", "pages"],
     },
     enbeep: {
         groups: ["ci-health", "community"],
-        trackedWorkflows: ["CI", "CHR beep"],
+        trackedWorkflows: ["CI", "CHR beep", "Pages (live decoder + WAV harness)"],
     },
     "mcp-discourse": {
         // No workflows at all
