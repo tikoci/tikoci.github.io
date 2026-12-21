@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-20T22:29:29.932Z",
+  "generatedAt": "2026-12-21T02:14:18.256Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,57 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 11,
-        "owner": 11,
+        "total": 5,
+        "owner": 5,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 12,
+      "fetched": 5,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 98,
-        "title": "Add routeros-linux-tools: Linux tool ↔ RouterOS feature lookup",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/pull/98",
-        "createdAt": "2026-12-20T18:18:22Z",
-        "updatedAt": "2026-12-20T18:45:31Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 97,
-        "title": "New skill: routeros-linux-tools (Linux tool ↔ RouterOS feature lookup)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/97",
-        "createdAt": "2026-12-20T12:37:10Z",
-        "updatedAt": "2026-12-20T18:36:26Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "skill:new"
-        ],
-        "milestone": null
-      },
       {
         "number": 80,
         "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
@@ -86,86 +58,6 @@
         "labels": [
           "skill:new",
           "tool:rosetta"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 52,
-        "title": "New skill: routeros-certificates",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/52",
-        "createdAt": "2026-11-02T02:26:23Z",
-        "updatedAt": "2026-11-20T17:56:27Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "triage:accepted",
-          "skill:new"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 51,
-        "title": "New skill: routeros-users-aaa",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/51",
-        "createdAt": "2026-11-02T02:26:21Z",
-        "updatedAt": "2026-11-20T17:56:26Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "triage:accepted",
-          "skill:new"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 50,
-        "title": "New skill: routeros-routing-v7",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/50",
-        "createdAt": "2026-11-02T02:26:20Z",
-        "updatedAt": "2026-11-20T17:56:24Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "triage:accepted",
-          "skill:new"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 49,
-        "title": "New skill: routeros-bridge-vlan",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/49",
-        "createdAt": "2026-11-02T02:26:19Z",
-        "updatedAt": "2026-11-20T17:56:22Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "triage:accepted",
-          "skill:new"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 48,
-        "title": "New skill: routeros-wifi (incl. CAPsMAN v2)",
-        "author": "Amm0Bot",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/routeros-skills/issues/48",
-        "createdAt": "2026-11-02T02:26:17Z",
-        "updatedAt": "2026-11-20T18:16:42Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "triage:accepted",
-          "skill:new"
         ],
         "milestone": null
       },

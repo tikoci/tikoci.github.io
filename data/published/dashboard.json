@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T22:29:29.932Z",
+  "generatedAt": "2026-12-21T02:14:18.256Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 11,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4890
+    "rateLimitRemaining": 4888
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1294,23 +1294,36 @@
             "bot": 1
           },
           "prs": {
-            "total": 2,
-            "owner": 2,
+            "total": 3,
+            "owner": 3,
             "external": 0,
             "bot": 0,
-            "ownerReady": 2,
+            "ownerReady": 3,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 43,
+          "fetched": 44,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 272,
+            "title": "Refresh product matrix (December price increase), assessments, transcripts and crosswalk to 2026-12-20",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/272",
+            "createdAt": "2026-12-20T22:50:28Z",
+            "updatedAt": "2026-12-20T23:59:26Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 271,
             "title": "Search ranking for the CLI Reference era: index CLI Reference, grow the golden set, catch drift early",
@@ -1331,7 +1344,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/pull/270",
             "createdAt": "2026-12-01T23:07:25Z",
-            "updatedAt": "2026-12-02T19:58:36Z",
+            "updatedAt": "2026-12-20T23:56:43Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -1417,7 +1430,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/rosetta/issues/264",
             "createdAt": "2026-11-30T22:49:55Z",
-            "updatedAt": "2026-12-15T06:44:10Z",
+            "updatedAt": "2026-12-20T22:50:29Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1437,21 +1450,6 @@
               "enhancement"
             ],
             "milestone": null
-          },
-          {
-            "number": 262,
-            "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/262",
-            "createdAt": "2026-11-29T02:09:49Z",
-            "updatedAt": "2026-11-29T02:09:49Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1460,7 +1458,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 41,
-        "totalPRs": 2,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -2566,8 +2564,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "4da011b9588c8d0f7123670263dcec24f02aa0d1",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/4da011b9588c8d0f7123670263dcec24f02aa0d1",
+        "headSha": "2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
         "workflows": [
           {
             "configured": "CI",
@@ -2579,11 +2577,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "4da011b9588c8d0f7123670263dcec24f02aa0d1",
+            "headSha": "2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
             "event": "push",
-            "runStartedAt": "2026-12-20T17:59:16Z",
-            "lastUpdatedAt": "2026-12-20T17:59:32Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50660067844",
+            "runStartedAt": "2026-12-20T23:24:53Z",
+            "lastUpdatedAt": "2026-12-20T23:25:25Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50694452245",
             "isHead": true
           }
         ]
@@ -2592,57 +2590,29 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 11,
-            "owner": 11,
+            "total": 5,
+            "owner": 5,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 12,
+          "fetched": 5,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 98,
-            "title": "Add routeros-linux-tools: Linux tool ↔ RouterOS feature lookup",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/98",
-            "createdAt": "2026-12-20T18:18:22Z",
-            "updatedAt": "2026-12-20T18:45:31Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 97,
-            "title": "New skill: routeros-linux-tools (Linux tool ↔ RouterOS feature lookup)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/97",
-            "createdAt": "2026-12-20T12:37:10Z",
-            "updatedAt": "2026-12-20T18:36:26Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "skill:new"
-            ],
-            "milestone": null
-          },
           {
             "number": 80,
             "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
@@ -2673,86 +2643,6 @@
             "milestone": null
           },
           {
-            "number": 52,
-            "title": "New skill: routeros-certificates",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/52",
-            "createdAt": "2026-11-02T02:26:23Z",
-            "updatedAt": "2026-11-20T17:56:27Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 51,
-            "title": "New skill: routeros-users-aaa",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/51",
-            "createdAt": "2026-11-02T02:26:21Z",
-            "updatedAt": "2026-11-20T17:56:26Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 50,
-            "title": "New skill: routeros-routing-v7",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/50",
-            "createdAt": "2026-11-02T02:26:20Z",
-            "updatedAt": "2026-11-20T17:56:24Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 49,
-            "title": "New skill: routeros-bridge-vlan",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/49",
-            "createdAt": "2026-11-02T02:26:19Z",
-            "updatedAt": "2026-11-20T17:56:22Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 48,
-            "title": "New skill: routeros-wifi (incl. CAPsMAN v2)",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/issues/48",
-            "createdAt": "2026-11-02T02:26:17Z",
-            "updatedAt": "2026-11-20T18:16:42Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "triage:accepted",
-              "skill:new"
-            ],
-            "milestone": null
-          },
-          {
             "number": 33,
             "title": "Scripting field findings (7.24.5): snmp-get aborts scripts past on-error, :execute + global function silent under limited policy, ~60 KB file write cap, gmt-offset in seconds",
             "author": "mobileskyfi",
@@ -2764,6 +2654,36 @@
             "draft": null,
             "labels": [],
             "milestone": null
+          },
+          {
+            "number": 27,
+            "title": "routeros-container: 7.24/7.25 refresh + example command lines (companion to #18)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/27",
+            "createdAt": "2026-09-21T15:36:03Z",
+            "updatedAt": "2026-11-20T22:15:35Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "documentation"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 25,
+            "title": "routeros-netinstall: add 7.24 Netinstall package, split generic process from host tooling, add \"when is netinstall needed\"",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/25",
+            "createdAt": "2026-09-21T15:35:59Z",
+            "updatedAt": "2026-09-21T15:35:59Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "documentation"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -2771,8 +2691,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 11,
-        "totalPRs": 1,
+        "totalIssues": 5,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3722,30 +3642,13 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 2 open maintainer PRs",
+      "summary": "rosetta: 3 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=2"
+        "repos.rosetta.work.counts.prs.ownerReady=3"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "work-maintainer-prs:routeros-skills",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "routeros-skills"
-      ],
-      "summary": "routeros-skills: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.routeros-skills.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/routeros-skills/pulls"
       ]
     },
     {
