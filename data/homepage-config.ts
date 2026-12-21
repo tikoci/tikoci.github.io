@@ -132,7 +132,7 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 repo: "mcp-discourse",
                 title: "mcp-discourse",
                 isNew: true,
-                description: "MCP server for a MikroTik forum archive in SQLite FTS5, plus the skills agents use to post as @Amm0Bot.",
+                description: "MCP server for a MikroTik forum archive in SQLite FTS5, plus the skills agents use to draft posts as @Amm0Bot.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/mcp-discourse" },
                 ],
