@@ -600,6 +600,10 @@ export interface DashboardOverride {
     /** Whether the package is expected on npm (default: true). When false,
      *  confirmed absence is recorded in the signal but raises no finding. */
     npmExpected?: boolean;
+    /** Not on npm yet, but publishing is intended. The not-published finding
+     *  stays on /status as a reminder; tikoci-crossref lists the package as
+     *  planned instead of published. Remove once it is published. */
+    npmPlanned?: boolean;
     /** Path to the package.json that produces npmPackage (default: "package.json").
      *  Needed when the published artifact lives in a subdirectory. */
     npmPackagePath?: string;
@@ -731,10 +735,14 @@ export const DASHBOARD_REPOS: Record<string, DashboardOverride> = {
         // No workflows at all
         groups: ["community", "releases"],
     },
-    // Surveyed 2026-12-21. None publishes to npm yet; app-t3code ships to GHCR.
+    // Surveyed 2026-12-21. app-t3code ships to GHCR, not npm.
     "tzsp-sniff": {
-        groups: ["ci-health", "community", "releases"],
+        // Publishing is planned but not urgent (quickchr gained sniffer
+        // support); the npm-not-published finding is the reminder.
+        groups: ["ci-health", "community", "npm", "releases"],
         trackedWorkflows: ["CI", "Nightly"],
+        npmPackage: "@tikoci/tzsp-sniff",
+        npmPlanned: true,
     },
     "app-t3code": {
         groups: ["ci-health", "community", "releases"],

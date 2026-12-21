@@ -129,6 +129,15 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 ],
             },
             {
+                repo: "mcp-discourse",
+                title: "mcp-discourse",
+                isNew: true,
+                description: "MCP server for a MikroTik forum archive in SQLite FTS5, plus the skills agents use to post as @Amm0Bot.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/mcp-discourse" },
+                ],
+            },
+            {
                 title: "WebMCP in the Browser",
                 href: "https://tikoci.github.io/restraml/",
                 description:
@@ -167,6 +176,24 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                     "Multi-protocol RouterOS library for TypeScript. One validated interface across REST, the native API, SSH, and MAC-Telnet, with a ready-to-run CLI and an MCP server.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/centrs" },
+                ],
+            },
+            {
+                repo: "tzsp-sniff",
+                title: "tzsp-sniff",
+                isNew: true,
+                description: "Receive RouterOS TZSP packet streams without root and decode them into output an agent can read. Early; not on npm yet.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/tzsp-sniff" },
+                ],
+            },
+            {
+                repo: "m2ir",
+                title: "m2ir",
+                isNew: true,
+                description: "Evidence-backed YAML schemas for MikroTik binary protocols &mdash; M2 <code>nv::message</code>, WinBox IPC, and the Dude store.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/m2ir" },
                 ],
             },
             {
@@ -273,6 +300,15 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 ],
                 detailHref: "containers.html",
                 detailLabel: "All containers &rarr;",
+            },
+            {
+                repo: "app-t3code",
+                title: "app-t3code",
+                isNew: true,
+                description: "T3 Code, the agentic coding server, as a RouterOS <code>/app</code> for x86_64 and ARM64 &mdash; tested on real CHRs.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/app-t3code" },
+                ],
             },
             {
                 repo: "make.d",
