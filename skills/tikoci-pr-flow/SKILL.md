@@ -61,7 +61,7 @@ method, labels) are in `tikoci-github`; how CI runs on a PR is in
   post under the same few accounts: harness, model and effort, the head it
   read, the context it reviewed from when that is not this repo, and what it
   looked for, plus a session id when the harness exposes one:
-  `Reviewer: codex/gpt-6.1-sol (high) · head e2038ee · goal: accuracy of the
+  `Reviewer: codex/gpt-6.2-sol (high) · head e2038ee · goal: accuracy of the
   GitHub settings and commands`.
 - **When the cross-review cannot run** (rate limited, not installed, not
   logged in), the PR description and the report say that no cross-review ran

@@ -43,6 +43,7 @@ Public repos with an entry in `data/repo-config.ts`, grouped mostly as on
 | Repo | Place to look for | Packages |
 | --- | --- | --- |
 | [`bench-routeros-tools`](https://github.com/tikoci/bench-routeros-tools) | benchmarks of agent RouterOS tooling: MCPs, skills, retrieval | - |
+| [`mcp-discourse`](https://github.com/tikoci/mcp-discourse) | MikroTik forum (forum.mikrotik.com) archive search as an MCP server: Discourse CSV exports in SQLite FTS5; the @Amm0Bot forum account's skills: drafting posts, forum markup, and the Annals of 3rd Party Tools | - |
 | [`rosetta`](https://github.com/tikoci/rosetta) | RouterOS documentation search as an MCP server (SQLite FTS); the `ros-help.db` docs database: pages, commands, devices, changelogs | npm `@tikoci/rosetta` |
 | [`routeros-muse`](https://github.com/tikoci/routeros-muse) | an agent workspace and web UI for RouterOS networks (preview) | npm `@tikoci/routeros-muse` |
 | [`routeros-skills`](https://github.com/tikoci/routeros-skills) | public `routeros-*` agent skills: using RouterOS and tikoci tools | - |

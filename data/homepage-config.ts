@@ -102,7 +102,7 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 title: "rosetta",
                 isNew: true,
                 description:
-                    "MCP server for MikroTik docs. Gives AI assistants searchable access to 317 pages, 4,800+ properties, and 40,000 commands &mdash; via SQLite FTS5.",
+                    "MCP server for MikroTik docs. Gives AI assistants searchable access to ~400 manual pages, command trees for 70+ RouterOS 7 releases, changelogs, and hardware specs &mdash; via SQLite FTS5.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/rosetta" },
                     { label: "Releases", href: "https://github.com/tikoci/rosetta/releases", style: "outline" },
@@ -164,7 +164,7 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 title: "centrs",
                 isNew: true,
                 description:
-                    "Multi-protocol RouterOS API library for TypeScript. Unified interface across REST, WebSocket, and the binary API, with a ready-to-run CLI.",
+                    "Multi-protocol RouterOS library for TypeScript. One validated interface across REST, the native API, SSH, and MAC-Telnet, with a ready-to-run CLI and an MCP server.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/centrs" },
                 ],

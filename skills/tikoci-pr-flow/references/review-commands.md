@@ -71,7 +71,7 @@ cat > .scratch/review.json <<'JSON'
 {
   "commit_id": "FULL_HEAD_SHA",
   "event": "COMMENT",
-  "body": "Reviewer: codex/gpt-6.1-sol (high) · head abc1234 · goal: <what it looked for>\n\nSummary.",
+  "body": "Reviewer: codex/gpt-6.2-sol (high) · head abc1234 · goal: <what it looked for>\n\nSummary.",
   "comments": [
     { "path": "src/example.ts", "line": 42, "side": "RIGHT", "body": "[P2] The finding, its evidence and the fix." }
   ]
