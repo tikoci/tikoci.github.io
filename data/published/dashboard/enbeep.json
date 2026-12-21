@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "repo": "enbeep",
+  "generatedAt": "2026-12-21T19:05:33.837Z",
+  "collection": {
+    "mode": "fresh",
+    "cacheWrittenAt": null
+  },
+  "work": {
+    "counts": {
+      "issues": {
+        "total": 1,
+        "owner": 1,
+        "external": 0,
+        "bot": 0
+      },
+      "prs": {
+        "total": 0,
+        "owner": 0,
+        "external": 0,
+        "bot": 0,
+        "ownerReady": 0,
+        "ownerDraft": 0,
+        "draftUnknown": false
+      }
+    },
+    "page": {
+      "fetched": 1,
+      "perPage": 100,
+      "truncated": false,
+      "countsAreLowerBounds": false
+    },
+    "pullsEnriched": true,
+    "items": [
+      {
+        "number": 5,
+        "title": "live.html: make Cancel actually cancel (synth-phase tones, open mic permission prompt)",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/enbeep/issues/5",
+        "createdAt": "2026-10-29T21:05:16Z",
+        "updatedAt": "2026-10-29T21:05:26Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      }
+    ]
+  }
+}

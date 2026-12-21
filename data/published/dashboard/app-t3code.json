@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "repo": "app-t3code",
+  "generatedAt": "2026-12-21T19:05:33.837Z",
+  "collection": {
+    "mode": "fresh",
+    "cacheWrittenAt": null
+  },
+  "work": {
+    "counts": {
+      "issues": {
+        "total": 15,
+        "owner": 14,
+        "external": 0,
+        "bot": 1
+      },
+      "prs": {
+        "total": 0,
+        "owner": 0,
+        "external": 0,
+        "bot": 0,
+        "ownerReady": 0,
+        "ownerDraft": 0,
+        "draftUnknown": false
+      }
+    },
+    "page": {
+      "fetched": 15,
+      "perPage": 100,
+      "truncated": false,
+      "countsAreLowerBounds": false
+    },
+    "pullsEnriched": true,
+    "items": [
+      {
+        "number": 85,
+        "title": "RouterOS container lab: rows #7 left untested",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/85",
+        "createdAt": "2026-12-20T12:39:58Z",
+        "updatedAt": "2026-12-20T12:39:58Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 80,
+        "title": "Freshness: upstream drift",
+        "author": "github-actions[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/app-t3code/issues/80",
+        "createdAt": "2026-12-16T17:21:42Z",
+        "updatedAt": "2026-12-21T15:39:40Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "freshness"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 79,
+        "title": "Image HEALTHCHECK: show app health on RouterOS (t3app health)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/79",
+        "createdAt": "2026-12-14T21:59:29Z",
+        "updatedAt": "2026-12-14T21:59:29Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 72,
+        "title": "Running outside RouterOS: Docker/Podman/Proxmox docs, and a durable LAN test host",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/72",
+        "createdAt": "2026-11-25T20:34:23Z",
+        "updatedAt": "2026-11-25T20:34:23Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "ux"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 71,
+        "title": "Agent context: tell agents where they run (environment note, user AGENTS.md, live inventory)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/71",
+        "createdAt": "2026-11-25T20:34:11Z",
+        "updatedAt": "2026-11-25T20:34:11Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 63,
+        "title": "Claude installer: verify release-manifest authenticity",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/63",
+        "createdAt": "2026-11-24T00:19:31Z",
+        "updatedAt": "2026-11-24T00:19:31Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 62,
+        "title": "Provider acceptance: native arm64, concurrent installs and network recovery",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/62",
+        "createdAt": "2026-11-24T00:19:19Z",
+        "updatedAt": "2026-11-24T00:19:19Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 55,
+        "title": "Providers: check our own install runs before calling it ready",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/55",
+        "createdAt": "2026-11-11T00:41:15Z",
+        "updatedAt": "2026-11-11T00:41:15Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 47,
+        "title": "centrs inside T3: credentials, config, host router",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/47",
+        "createdAt": "2026-11-10T12:53:06Z",
+        "updatedAt": "2026-11-26T21:43:02Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "research",
+          "upstream"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 46,
+        "title": "Skills track",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/46",
+        "createdAt": "2026-11-10T12:53:05Z",
+        "updatedAt": "2026-11-25T03:34:04Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "track",
+          "research"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 30,
+        "title": "Roadmap",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/30",
+        "createdAt": "2026-11-08T21:25:12Z",
+        "updatedAt": "2026-12-21T15:38:48Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "roadmap"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 29,
+        "title": "Tooling & skills feedback (centrs, quickchr, routeros-skills, T3)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/29",
+        "createdAt": "2026-11-08T21:25:10Z",
+        "updatedAt": "2026-12-21T15:36:06Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "track"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 15,
+        "title": "Source-control providers beyond GitHub, and login UX from RouterOS",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/15",
+        "createdAt": "2026-11-08T00:54:42Z",
+        "updatedAt": "2026-11-25T20:34:38Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "ux"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 6,
+        "title": "Updating track: automated releases, security and payload refreshes, scheduled checks",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/6",
+        "createdAt": "2026-11-06T01:50:51Z",
+        "updatedAt": "2026-11-24T00:23:17Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "track"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 2,
+        "title": "Create a grounded `SKILL.md` for app-t3code install/use in tikoci/routeros-skills",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/2",
+        "createdAt": "2026-11-03T05:36:03Z",
+        "updatedAt": "2026-11-25T02:18:17Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 2,
+  "repo": "tzsp-sniff",
+  "generatedAt": "2026-12-21T19:05:33.837Z",
+  "collection": {
+    "mode": "fresh",
+    "cacheWrittenAt": null
+  },
+  "work": {
+    "counts": {
+      "issues": {
+        "total": 10,
+        "owner": 8,
+        "external": 0,
+        "bot": 2
+      },
+      "prs": {
+        "total": 3,
+        "owner": 1,
+        "external": 0,
+        "bot": 2,
+        "ownerReady": 0,
+        "ownerDraft": 1,
+        "draftUnknown": false
+      }
+    },
+    "page": {
+      "fetched": 13,
+      "perPage": 100,
+      "truncated": false,
+      "countsAreLowerBounds": false
+    },
+    "pullsEnriched": true,
+    "items": [
+      {
+        "number": 45,
+        "title": "chore(deps-dev): Bump the bun group across 1 directory with 5 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/tzsp-sniff/pull/45",
+        "createdAt": "2026-12-17T19:34:56Z",
+        "updatedAt": "2026-12-17T19:34:58Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 44,
+        "title": "Weekly CI is red",
+        "author": "github-actions[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/44",
+        "createdAt": "2026-12-15T02:41:23Z",
+        "updatedAt": "2026-12-21T16:25:03Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 42,
+        "title": "chore(deps): Bump the github-actions group across 1 directory with 2 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/tzsp-sniff/pull/42",
+        "createdAt": "2026-12-10T19:34:40Z",
+        "updatedAt": "2026-12-17T19:34:36Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "github_actions"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 41,
+        "title": "Nightly integration sweep is red",
+        "author": "github-actions[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
+        "createdAt": "2026-12-08T15:45:45Z",
+        "updatedAt": "2026-12-21T12:06:35Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 38,
+        "title": "Name failed creates on a second signal",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/pull/38",
+        "createdAt": "2026-11-25T20:17:27Z",
+        "updatedAt": "2026-11-26T22:37:58Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 37,
+        "title": "TShark and Wireshark on a pipe, grounded (slice 6f)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/37",
+        "createdAt": "2026-11-24T21:25:26Z",
+        "updatedAt": "2026-11-24T21:25:26Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 36,
+        "title": "Stream dissectors: the exported dissector types fit a TCP flow layer (slice 6e)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/36",
+        "createdAt": "2026-11-24T21:25:25Z",
+        "updatedAt": "2026-11-24T21:26:03Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 30,
+        "title": "A service-discovery dissector: mDNS, SSDP or NAT-PMP (slice 6e)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/30",
+        "createdAt": "2026-11-20T22:46:40Z",
+        "updatedAt": "2026-11-24T21:26:01Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 18,
+        "title": "0.1.0: the DESIGN.md core, in slices",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/18",
+        "createdAt": "2026-11-19T11:54:52Z",
+        "updatedAt": "2026-11-24T21:26:00Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 17,
+        "title": "environment variables, packaging and the 0.1.0 release (slice 8)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/17",
+        "createdAt": "2026-11-19T11:54:37Z",
+        "updatedAt": "2026-11-19T17:24:54Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 16,
+        "title": "setup: print the router commands (slice 7)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/16",
+        "createdAt": "2026-11-19T11:54:35Z",
+        "updatedAt": "2026-11-21T04:32:43Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 9,
+        "title": "Mangle postrouting counts TZSP to its own target, but no copy arrives",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/9",
+        "createdAt": "2026-11-19T03:20:57Z",
+        "updatedAt": "2026-11-19T03:20:57Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 8,
+        "title": "setup: ground each filter flag's router translation on a CHR",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/tzsp-sniff/issues/8",
+        "createdAt": "2026-11-19T03:20:56Z",
+        "updatedAt": "2026-11-19T03:20:56Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      }
+    ]
+  }
+}

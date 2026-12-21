@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "lsp-routeros-ts",
-  "generatedAt": "2026-12-21T09:06:42.266Z",
+  "generatedAt": "2026-12-21T19:05:33.837Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,17 +15,17 @@
         "bot": 0
       },
       "prs": {
-        "total": 4,
+        "total": 0,
         "owner": 0,
         "external": 0,
-        "bot": 4,
+        "bot": 0,
         "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 10,
+      "fetched": 6,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -84,70 +84,6 @@
         "isPR": false,
         "draft": null,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 31,
-        "title": "build(deps): bump the github-actions group across 1 directory with 2 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/31",
-        "createdAt": "2026-07-16T08:23:57Z",
-        "updatedAt": "2026-08-13T08:24:43Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "github_actions"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 30,
-        "title": "build(deps-dev): bump the bun-root group across 1 directory with 7 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/30",
-        "createdAt": "2026-07-09T08:24:48Z",
-        "updatedAt": "2026-08-13T08:25:15Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 29,
-        "title": "build(deps): bump the bun-client group across 1 directory with 3 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/29",
-        "createdAt": "2026-07-02T08:23:42Z",
-        "updatedAt": "2026-08-13T08:24:35Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 28,
-        "title": "build(deps): bump the bun-server group across 1 directory with 3 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/28",
-        "createdAt": "2026-06-25T08:24:24Z",
-        "updatedAt": "2026-08-13T08:25:09Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
         "milestone": null
       },
       {

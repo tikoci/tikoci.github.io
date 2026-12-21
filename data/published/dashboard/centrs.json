@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-21T09:06:42.266Z",
+  "generatedAt": "2026-12-21T19:05:33.837Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,13 +33,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 707,
-        "title": "build(deps-dev): bump @biomejs/biome from 2.6.10 to 2.6.11 in the npm group",
+        "number": 709,
+        "title": "build(deps): bump the npm group across 1 directory with 3 updates",
         "author": "dependabot[bot]",
         "authorClass": "bot",
-        "url": "https://github.com/tikoci/centrs/pull/707",
-        "createdAt": "2026-12-18T01:33:42Z",
-        "updatedAt": "2026-12-18T01:33:43Z",
+        "url": "https://github.com/tikoci/centrs/pull/709",
+        "createdAt": "2026-12-21T16:27:19Z",
+        "updatedAt": "2026-12-21T16:27:20Z",
         "isPR": true,
         "draft": false,
         "labels": [
