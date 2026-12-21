@@ -102,7 +102,7 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 title: "rosetta",
                 isNew: true,
                 description:
-                    "MCP server for MikroTik docs. Gives AI assistants searchable access to 317 pages, 4,800+ properties, and 40,000 commands &mdash; via SQLite FTS5.",
+                    "MCP server for MikroTik docs. Gives AI assistants searchable access to ~400 manual pages, command trees for 70+ RouterOS 7 releases, changelogs, and hardware specs &mdash; via SQLite FTS5.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/rosetta" },
                     { label: "Releases", href: "https://github.com/tikoci/rosetta/releases", style: "outline" },
@@ -126,6 +126,15 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                     "Benchmarks RouterOS AI agent-support strategies across MCPs, skills, and retrieval &mdash; comparing how different AI tooling configurations handle RouterOS tasks.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/bench-routeros-tools" },
+                ],
+            },
+            {
+                repo: "mcp-discourse",
+                title: "mcp-discourse",
+                isNew: true,
+                description: "MCP server for a MikroTik forum archive in SQLite FTS5, plus the skills agents use to draft posts as @Amm0Bot.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/mcp-discourse" },
                 ],
             },
             {
@@ -164,9 +173,27 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 title: "centrs",
                 isNew: true,
                 description:
-                    "Multi-protocol RouterOS API library for TypeScript. Unified interface across REST, WebSocket, and the binary API, with a ready-to-run CLI.",
+                    "Multi-protocol RouterOS library for TypeScript. One validated interface across REST, the native API, SSH, and MAC-Telnet, with a ready-to-run CLI and an MCP server.",
                 actions: [
                     { label: "GitHub", href: "https://github.com/tikoci/centrs" },
+                ],
+            },
+            {
+                repo: "tzsp-sniff",
+                title: "tzsp-sniff",
+                isNew: true,
+                description: "Receive RouterOS TZSP packet streams without root and decode them into output an agent can read. Early; not on npm yet.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/tzsp-sniff" },
+                ],
+            },
+            {
+                repo: "m2ir",
+                title: "m2ir",
+                isNew: true,
+                description: "Evidence-backed YAML schemas for MikroTik binary protocols &mdash; M2 <code>nv::message</code>, WinBox IPC, and the Dude store.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/m2ir" },
                 ],
             },
             {
@@ -273,6 +300,15 @@ export const HOMEPAGE_SECTIONS: Section[] = [
                 ],
                 detailHref: "containers.html",
                 detailLabel: "All containers &rarr;",
+            },
+            {
+                repo: "app-t3code",
+                title: "app-t3code",
+                isNew: true,
+                description: "T3 Code, the agentic coding server, as a RouterOS <code>/app</code> for x86_64 and ARM64 &mdash; tested on real CHRs.",
+                actions: [
+                    { label: "GitHub", href: "https://github.com/tikoci/app-t3code" },
+                ],
             },
             {
                 repo: "make.d",

@@ -58,6 +58,9 @@ Add detail as indented lines only when needed. Move finished items to *Done* (or
       went from 21 to 25). (PR #17 review)
 - [ ] [settings] Turn on "Enforce HTTPS" in the repo's Pages settings: `tikoci.github.io`
       currently redirects to `http://tikoci.dev`. (PR #17 review)
+- [ ] [data] `RepoOverride.tagline` in `data/repo-config.ts` is read by nothing:
+      `scripts/fetch-github-data.ts` copies the GitHub description. Wire it in or drop
+      the field and the taglines set on centrs, routeros-muse and others. (PR #58 review)
 
 - [ ] [house] From the tzsp-sniff road test (#21), not in the first fix PR. Item numbers
       are the road test's; the new-repo path is #46 and the design-to-done workflow #45.

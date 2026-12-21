@@ -43,6 +43,7 @@ Public repos with an entry in `data/repo-config.ts`, grouped mostly as on
 | Repo | Place to look for | Packages |
 | --- | --- | --- |
 | [`bench-routeros-tools`](https://github.com/tikoci/bench-routeros-tools) | benchmarks of agent RouterOS tooling: MCPs, skills, retrieval | - |
+| [`mcp-discourse`](https://github.com/tikoci/mcp-discourse) | MikroTik forum (forum.mikrotik.com) archive search as an MCP server: Discourse CSV exports in SQLite FTS5; the @Amm0Bot forum account's skills: drafting posts, forum markup, and the Annals of 3rd Party Tools | - |
 | [`rosetta`](https://github.com/tikoci/rosetta) | RouterOS documentation search as an MCP server (SQLite FTS); the `ros-help.db` docs database: pages, commands, devices, changelogs | npm `@tikoci/rosetta` |
 | [`routeros-muse`](https://github.com/tikoci/routeros-muse) | an agent workspace and web UI for RouterOS networks (preview) | npm `@tikoci/routeros-muse` |
 | [`routeros-skills`](https://github.com/tikoci/routeros-skills) | public `routeros-*` agent skills: using RouterOS and tikoci tools | - |
@@ -54,7 +55,7 @@ Public repos with an entry in `data/repo-config.ts`, grouped mostly as on
 | [`centrs`](https://github.com/tikoci/centrs) | RouterOS device access as a CLI and library: REST, native API, SSH, MAC-Telnet, MNDP; checking a RouterOS command before it runs (`centrs explain`); the WinBox address book (CDB) and router credentials | npm `@tikoci/centrs` |
 | [`donny`](https://github.com/tikoci/donny) | The Dude database (`dude.db`) | - |
 | [`lsp-routeros-ts`](https://github.com/tikoci/lsp-routeros-ts) | the RouterOS script language server (LSP); a RouterOS script corpus (`test-data/corpus.sqlite`) | npm `@tikoci/routeroslsp`, VS Code `TIKOCI.lsp-routeros-ts` |
-| [`tzsp-sniff`](https://github.com/tikoci/tzsp-sniff) | receiving RouterOS packet streams (TZSP from `/tool/sniffer` and mangle `sniff-tzsp`) without root, as a CLI and a Node/Bun library; packet decoding for agents: Ethernet to TCP/UDP, LLDP, DHCPv4 and MNDP (tables from m2ir); pcapng read and write | - |
+| [`tzsp-sniff`](https://github.com/tikoci/tzsp-sniff) | receiving RouterOS packet streams (TZSP from `/tool/sniffer` and mangle `sniff-tzsp`) without root, as a CLI and a Node/Bun library; packet decoding for agents: Ethernet to TCP/UDP, LLDP, DHCPv4 and MNDP (tables from m2ir); pcapng read and write | npm `@tikoci/tzsp-sniff` (planned) |
 | [`vscode-tikbook`](https://github.com/tikoci/vscode-tikbook) | VS Code notebooks for RouterOS scripts; `/app` YAML editing in VS Code | VS Code `TIKOCI.tikbook` |
 | [`winbox-deb`](https://github.com/tikoci/winbox-deb) | the WinBox 4 Debian package | - |
 

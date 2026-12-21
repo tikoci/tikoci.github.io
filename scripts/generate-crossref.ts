@@ -81,7 +81,9 @@ function packages(repo: string): string[] {
     const override = REPO_OVERRIDES[repo] ?? {};
     const dashboard = DASHBOARD_REPOS[repo];
     const out: string[] = [];
-    if (dashboard?.npmPackage && dashboard.npmExpected !== false) out.push(`npm \`${dashboard.npmPackage}\``);
+    if (dashboard?.npmPackage && dashboard.npmExpected !== false) {
+        out.push(`npm \`${dashboard.npmPackage}\`${dashboard.npmPlanned ? " (planned)" : ""}`);
+    }
     if (override.vscodeExtensionId) out.push(`VS Code \`${override.vscodeExtensionId}\``);
     for (const image of override.dockerImages ?? []) out.push(`Docker Hub \`${image}\``);
     return out;

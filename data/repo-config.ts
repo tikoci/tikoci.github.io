@@ -89,11 +89,14 @@ export const REPO_SYMBOLS: Record<string, string> = {
     "rosetta":            "\u2373",  // ⍳ iota/index of — MCP lookup/translation
     "routeros-skills":    "\u2261",  // ≡ depth/match — structured knowledge layers
     "routeros-muse":      "\u2365",  // ⍥ over — an agent working across network tools
+    "mcp-discourse":      "\u2378",  // ⍸ where — finding the post in a forum archive
 
     // === Development Tools ===
     "lsp-routeros-ts":    "\u2395",  // ⎕ quad — system function, language server
     "vscode-tikbook":     "\u235E",  // ⍞ quote-quad — interactive I/O, notebook
     "winbox-deb":         "\u2308",  // ⌈ ceiling — packaging/wrapping up
+    "m2ir":               "\u22A4",  // ⊤ encode — schemas for binary formats
+    "tzsp-sniff":         "\u22A5",  // ⊥ decode — turning captured bytes into packets
 
     // === Virtualization ===
     "mikropkl":           "\u235F",  // ⍟ circle star — PKL config, disk images
@@ -110,10 +113,12 @@ export const REPO_SYMBOLS: Record<string, string> = {
     "nginx":              "\u2282",  // ⊂ enclose — containing/proxying
     "traefik-wasm-grain": "\u233F",  // ⌿ reduce first — filtering middleware
     "traefik-wabt":       "\u234E",  // ⍎ execute — WebAssembly binary toolkit
+    "app-t3code":         "\u2286",  // ⊆ nest — an agent workspace nested in a router
 
     // === Scripts & Source ===
     "mikrotik-gpl":       "\u235D",  // ⍝ comment/lamp — illuminating source
     "netserver":          "\u2336",  // ⌶ I-beam — system operations
+    "enbeep":             "\u2364",  // ⍤ jot diaeresis — a beep and the ear that hears it
 
     // === Adventures (the "plants" 🌱) ===
     "adventure":          "\u2207",  // ∇ del/nabla — explore, descend into the unknown
@@ -409,6 +414,13 @@ export const REPO_OVERRIDES: Record<string, RepoOverride> = {
         owns: ["a web page that decodes a router's MAC and IP from its beeper (experiment)"],
         category: "web-tools",
     },
+    "mcp-discourse": {
+        owns: [
+            "MikroTik forum (forum.mikrotik.com) archive search as an MCP server: Discourse CSV exports in SQLite FTS5",
+            "the @Amm0Bot forum account's skills: drafting posts, forum markup, and the Annals of 3rd Party Tools",
+        ],
+        category: "ai",
+    },
 };
 
 /**
@@ -521,6 +533,9 @@ export const RELATIONSHIPS: Relationship[] = [
     { source: "lsp-routeros-ts", target: "centrs", type: "sibling", readiness: "artifact-consumption",
       verifiedNote: "centrs pins lsp-routeros-ts's test-data/corpus.sqlite by commit and SHA-256 for its explain census (surveyed 2026-11-18)" },
 
+    // SQLite FTS5 MCP servers (both archive and search text for agents)
+    { source: "mcp-discourse", target: "rosetta", type: "topic" },
+
     // AI benchmarking
     { source: "bench-routeros-tools", target: "rosetta", type: "topic" },
     { source: "bench-routeros-tools", target: "routeros-skills", type: "topic" },
@@ -585,6 +600,10 @@ export interface DashboardOverride {
     /** Whether the package is expected on npm (default: true). When false,
      *  confirmed absence is recorded in the signal but raises no finding. */
     npmExpected?: boolean;
+    /** Not on npm yet, but publishing is intended. The not-published finding
+     *  stays on /status as a reminder; tikoci-crossref lists the package as
+     *  planned instead of published. Remove once it is published. */
+    npmPlanned?: boolean;
     /** Path to the package.json that produces npmPackage (default: "package.json").
      *  Needed when the published artifact lives in a subdirectory. */
     npmPackagePath?: string;
@@ -713,6 +732,27 @@ export const DASHBOARD_REPOS: Record<string, DashboardOverride> = {
         groups: ["community", "releases"],
     },
     m2ir: {
+        // No workflows at all
+        groups: ["community", "releases"],
+    },
+    // Surveyed 2026-12-21. app-t3code ships to GHCR, not npm.
+    "tzsp-sniff": {
+        // Publishing is planned but not urgent (quickchr gained sniffer
+        // support); the npm-not-published finding is the reminder.
+        groups: ["ci-health", "community", "npm", "releases"],
+        trackedWorkflows: ["CI", "Nightly"],
+        npmPackage: "@tikoci/tzsp-sniff",
+        npmPlanned: true,
+    },
+    "app-t3code": {
+        groups: ["ci-health", "community", "releases"],
+        trackedWorkflows: ["ci", "integration", "freshness", "pages"],
+    },
+    enbeep: {
+        groups: ["ci-health", "community"],
+        trackedWorkflows: ["CI", "CHR beep", "Pages (live decoder + WAV harness)"],
+    },
+    "mcp-discourse": {
         // No workflows at all
         groups: ["community", "releases"],
     },

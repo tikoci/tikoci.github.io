@@ -2,6 +2,7 @@
 # (checked by `bun run lint:words`); a word that is not obvious says what it
 # is after " # ". See the tikoci-linting house skill.
 affordances
+Amm # @Amm0Bot, the MikroTik forum account in mcp-discourse
 appyamlschemas
 artipacked # zizmor audit for credentials left in a checkout
 autovlan
@@ -44,7 +45,7 @@ Flent # network speed test tool
 frontmatter
 FTS # SQLite full-text search
 gitdir
-gpt # OpenAI model names in Reviewer: lines (gpt-6.1-sol)
+gpt # OpenAI model names in Reviewer: lines (gpt-6.2-sol)
 gtimeout
 hvf
 inodes # file system index nodes
