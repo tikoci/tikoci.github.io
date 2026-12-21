@@ -47,6 +47,9 @@ method, labels) are in `tikoci-github`; how CI runs on a PR is in
 - **Another local agent reviews the draft**, whichever one did the work:
   Codex reviews Claude's work, Claude reviews Codex's. This is the
   adversarial review; the hosted bots come after it.
+- **Default reviewer models, unless the task names others**: Codex runs
+  the newest GPT Sol 6.x at high effort, and Claude the newest Opus 5.x at
+  high. Today those are `gpt-6.2-sol` and Claude Opus 5.5.
 - **The review looks for what CI cannot see**: behavior bugs, leaked
   resources and missing cleanup, a test turned green by a skip, gate or longer
   timeout, claims without evidence, and docs, CHANGELOG, skills or issues the
