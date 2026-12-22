@@ -1,5 +1,29 @@
 [
   {
+    "name": "restraml",
+    "description": "RouterOS Web Tools (`diff`, /app YAML Editor, command lookup by version, REST API Explorer)   + Schemas (RAML 1.0, OpenAPI 3.0, RouterOS /app YAML) & more",
+    "stars": 75,
+    "language": "TypeScript",
+    "topics": [
+      "diff2html",
+      "mikrotik",
+      "monoco-editor",
+      "oas3",
+      "oas30",
+      "openapi-specification",
+      "openapi3",
+      "picocss",
+      "postman",
+      "raml",
+      "rest",
+      "routeros",
+      "routeros-v7",
+      "schema"
+    ],
+    "html_url": "https://github.com/tikoci/restraml",
+    "category": "web-tools"
+  },
+  {
     "name": "routeros-skills",
     "description": "Custom instruction SKILL.md for MikroTik RouterOS v7",
     "stars": 102,
@@ -222,30 +246,6 @@
     "topics": [],
     "html_url": "https://github.com/tikoci/routeros-muse",
     "category": "ai"
-  },
-  {
-    "name": "restraml",
-    "description": "RouterOS Web Tools (`diff`, /app YAML Editor, command lookup by version, REST API Explorer)   + Schemas (RAML 1.0, OpenAPI 3.0, RouterOS /app YAML) & more",
-    "stars": 74,
-    "language": "TypeScript",
-    "topics": [
-      "diff2html",
-      "mikrotik",
-      "monoco-editor",
-      "oas3",
-      "oas30",
-      "openapi-specification",
-      "openapi3",
-      "picocss",
-      "postman",
-      "raml",
-      "rest",
-      "routeros",
-      "routeros-v7",
-      "schema"
-    ],
-    "html_url": "https://github.com/tikoci/restraml",
-    "category": "web-tools"
   },
   {
     "name": "serial2http",

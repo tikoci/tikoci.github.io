@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T09:01:12.669Z",
+  "generatedAt": "2026-12-22T16:53:05.673Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4871
+    "rateLimitRemaining": 4872
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -139,9 +139,9 @@
             "headBranch": "main",
             "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T11:29:06Z",
-            "lastUpdatedAt": "2026-12-21T11:31:03Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/50790734858",
+            "runStartedAt": "2026-12-22T10:58:01Z",
+            "lastUpdatedAt": "2026-12-22T10:59:32Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51039961125",
             "isHead": true
           },
           {
@@ -433,9 +433,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T11:35:07Z",
-            "lastUpdatedAt": "2026-12-21T11:35:25Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/50791750168",
+            "runStartedAt": "2026-12-22T11:05:33Z",
+            "lastUpdatedAt": "2026-12-22T11:05:55Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51041436680",
             "isHead": true
           },
           {
@@ -802,12 +802,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "092d1eef6c690087902abb4b39dd3a48db3b6732",
+            "headSha": "c994e218414786a7d19e52fb88263feb8cd92f02",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T11:51:31Z",
-            "lastUpdatedAt": "2026-12-21T11:51:57Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/50794428167",
-            "isHead": false
+            "runStartedAt": "2026-12-22T11:39:12Z",
+            "lastUpdatedAt": "2026-12-22T11:39:28Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51047979260",
+            "isHead": true
           }
         ]
       },
@@ -1568,12 +1568,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
+            "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T13:19:52Z",
-            "lastUpdatedAt": "2026-12-21T13:20:12Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/50809667919",
-            "isHead": false
+            "runStartedAt": "2026-12-22T12:51:11Z",
+            "lastUpdatedAt": "2026-12-22T13:32:05Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51061994459",
+            "isHead": true
           }
         ]
       },
@@ -1587,9 +1587,9 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
+            "total": 2,
             "owner": 0,
-            "external": 0,
+            "external": 1,
             "bot": 1,
             "ownerReady": 0,
             "ownerDraft": 0,
@@ -1597,13 +1597,26 @@
           }
         },
         "page": {
-          "fetched": 29,
+          "fetched": 30,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 710,
+            "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/710",
+            "createdAt": "2026-12-22T13:18:18Z",
+            "updatedAt": "2026-12-22T13:21:14Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 709,
             "title": "build(deps): bump the npm group across 1 directory with 3 updates",
@@ -1740,35 +1753,30 @@
               "cmd-explain"
             ],
             "milestone": null
-          },
-          {
-            "number": 684,
-            "title": "native-api: use RouterOS .json replies (7.26beta7+) as a parsing test oracle",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/684",
-            "createdAt": "2026-11-30T03:32:15Z",
-            "updatedAt": "2026-11-30T04:13:13Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "proto-native-api"
-            ],
-            "milestone": null
           }
         ]
       },
       "community": {
         "state": "ok",
         "openIssues": 0,
-        "openPRs": 0,
+        "openPRs": 1,
         "totalIssues": 28,
-        "totalPRs": 1,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
-        "newest": []
+        "newest": [
+          {
+            "number": 710,
+            "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/710",
+            "createdAt": "2026-12-22T13:18:18Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          }
+        ]
       },
       "npm": {
         "package": "@tikoci/centrs",
@@ -3247,14 +3255,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
+            "conclusion": "failure",
+            "lastConclusion": "failure",
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T12:03:24Z",
-            "lastUpdatedAt": "2026-12-21T12:06:38Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/50796359493",
+            "runStartedAt": "2026-12-22T11:50:45Z",
+            "lastUpdatedAt": "2026-12-22T11:52:58Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51050165932",
             "isHead": true
           }
         ]
@@ -3338,7 +3346,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-21T12:06:35Z",
+            "updatedAt": "2026-12-22T11:52:56Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3478,8 +3486,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
-        "headUrl": "https://github.com/tikoci/app-t3code/commit/34696b4c21872dd2dbc596ec626a95b806288737",
+        "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+        "headUrl": "https://github.com/tikoci/app-t3code/commit/0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
         "workflows": [
           {
             "configured": "ci",
@@ -3491,11 +3499,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
+            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
             "event": "push",
-            "runStartedAt": "2026-12-22T04:28:10Z",
-            "lastUpdatedAt": "2026-12-22T04:29:02Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972246643",
+            "runStartedAt": "2026-12-22T13:52:38Z",
+            "lastUpdatedAt": "2026-12-22T13:53:26Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074617293",
             "isHead": true
           },
           {
@@ -3508,11 +3516,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
+            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
             "event": "workflow_run",
-            "runStartedAt": "2026-12-22T04:29:04Z",
-            "lastUpdatedAt": "2026-12-22T04:29:12Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972369421",
+            "runStartedAt": "2026-12-22T13:53:29Z",
+            "lastUpdatedAt": "2026-12-22T13:53:36Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074797044",
             "isHead": true
           },
           {
@@ -3525,12 +3533,12 @@
             "conclusion": "failure",
             "lastConclusion": "failure",
             "headBranch": "main",
-            "headSha": "9933780c96f2a659f00259529a7bb786e2a90fc3",
+            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T15:39:26Z",
-            "lastUpdatedAt": "2026-12-21T15:39:42Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50836436954",
-            "isHead": false
+            "runStartedAt": "2026-12-22T14:14:39Z",
+            "lastUpdatedAt": "2026-12-22T14:15:02Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51079345634",
+            "isHead": true
           },
           {
             "configured": "pages",
@@ -3542,11 +3550,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
+            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
             "event": "push",
-            "runStartedAt": "2026-12-22T04:28:10Z",
-            "lastUpdatedAt": "2026-12-22T04:28:35Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972246585",
+            "runStartedAt": "2026-12-22T13:52:38Z",
+            "lastUpdatedAt": "2026-12-22T13:53:11Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074617395",
             "isHead": true
           }
         ]
@@ -3555,10 +3563,10 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 14,
+            "total": 15,
             "owner": 14,
             "external": 0,
-            "bot": 0
+            "bot": 1
           },
           "prs": {
             "total": 1,
@@ -3571,7 +3579,7 @@
           }
         },
         "page": {
-          "fetched": 15,
+          "fetched": 16,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -3579,16 +3587,31 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 90,
-            "title": "README: tools ↔ RouterOS map by group, linking routeros-linux-tools",
+            "number": 92,
+            "title": "Seed the RouterOS host address book in the background (#47)",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/app-t3code/pull/90",
-            "createdAt": "2026-12-22T04:27:42Z",
-            "updatedAt": "2026-12-22T04:40:08Z",
+            "url": "https://github.com/tikoci/app-t3code/pull/92",
+            "createdAt": "2026-12-22T14:17:02Z",
+            "updatedAt": "2026-12-22T16:51:11Z",
             "isPR": true,
             "draft": false,
             "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 91,
+            "title": "Freshness: upstream drift",
+            "author": "github-actions[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/app-t3code/issues/91",
+            "createdAt": "2026-12-22T14:14:58Z",
+            "updatedAt": "2026-12-22T14:14:59Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "freshness"
+            ],
             "milestone": null
           },
           {
@@ -3704,28 +3727,12 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/app-t3code/issues/47",
             "createdAt": "2026-11-10T12:53:06Z",
-            "updatedAt": "2026-11-26T21:43:02Z",
+            "updatedAt": "2026-12-22T14:19:35Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "research",
               "upstream"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 46,
-            "title": "Skills track",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/app-t3code/issues/46",
-            "createdAt": "2026-11-10T12:53:05Z",
-            "updatedAt": "2026-11-25T03:34:04Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "track",
-              "research"
             ],
             "milestone": null
           }
@@ -3735,7 +3742,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 14,
+        "totalIssues": 15,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -4262,10 +4269,10 @@
       "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
       "evidence": [
         "repos.app-t3code.ci.workflows[freshness].conclusion=failure",
-        "repos.app-t3code.ci.workflows[freshness].headSha=9933780c96f2a659f00259529a7bb786e2a90fc3"
+        "repos.app-t3code.ci.workflows[freshness].headSha=0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/50836436954"
+        "https://github.com/tikoci/app-t3code/actions/runs/51079345634"
       ]
     },
     {
@@ -4356,6 +4363,24 @@
       ],
       "urls": [
         "https://github.com/tikoci/tzsp-sniff/actions/runs/50842499700"
+      ]
+    },
+    {
+      "id": "ci-default-branch-failing:tzsp-sniff:Nightly",
+      "rule": "ci-default-branch-failing",
+      "severity": "failure",
+      "category": "ci",
+      "repos": [
+        "tzsp-sniff"
+      ],
+      "summary": "tzsp-sniff: Nightly failure on main",
+      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
+      "evidence": [
+        "repos.tzsp-sniff.ci.workflows[Nightly].conclusion=failure",
+        "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
+      ],
+      "urls": [
+        "https://github.com/tikoci/tzsp-sniff/actions/runs/51050165932"
       ]
     },
     {
@@ -4497,6 +4522,23 @@
       ]
     },
     {
+      "id": "work-external-prs:centrs",
+      "rule": "work-external-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open external PR",
+      "detail": "External pull requests await maintainer review. Review queue depth, not an alert.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.external=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
+      ]
+    },
+    {
       "id": "work-maintainer-prs:m2ir",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4528,42 +4570,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:app-t3code:freshness",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "app-t3code"
-      ],
-      "summary": "app-t3code: freshness latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.app-t3code.ci.workflows[freshness].headSha=9933780c96f2a659f00259529a7bb786e2a90fc3",
-        "repos.app-t3code.ci.headSha=34696b4c21872dd2dbc596ec626a95b806288737"
-      ],
-      "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/50836436954"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
-        "repos.centrs.ci.headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/50809667919"
       ]
     },
     {
@@ -4618,24 +4624,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/48811884980"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=092d1eef6c690087902abb4b39dd3a48db3b6732",
-        "repos.quickchr.ci.headSha=c994e218414786a7d19e52fb88263feb8cd92f02"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/50794428167"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2026-12-22T09:01:12.669Z",
+  "generatedAt": "2026-12-22T16:53:05.673Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,10 +9,10 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 14,
+        "total": 15,
         "owner": 14,
         "external": 0,
-        "bot": 0
+        "bot": 1
       },
       "prs": {
         "total": 1,
@@ -25,7 +25,7 @@
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 16,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,16 +33,31 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 90,
-        "title": "README: tools ↔ RouterOS map by group, linking routeros-linux-tools",
+        "number": 92,
+        "title": "Seed the RouterOS host address book in the background (#47)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/app-t3code/pull/90",
-        "createdAt": "2026-12-22T04:27:42Z",
-        "updatedAt": "2026-12-22T04:40:08Z",
+        "url": "https://github.com/tikoci/app-t3code/pull/92",
+        "createdAt": "2026-12-22T14:17:02Z",
+        "updatedAt": "2026-12-22T16:51:11Z",
         "isPR": true,
         "draft": false,
         "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 91,
+        "title": "Freshness: upstream drift",
+        "author": "github-actions[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/app-t3code/issues/91",
+        "createdAt": "2026-12-22T14:14:58Z",
+        "updatedAt": "2026-12-22T14:14:59Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "freshness"
+        ],
         "milestone": null
       },
       {
@@ -158,7 +173,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/47",
         "createdAt": "2026-11-10T12:53:06Z",
-        "updatedAt": "2026-11-26T21:43:02Z",
+        "updatedAt": "2026-12-22T14:19:35Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -190,7 +205,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/30",
         "createdAt": "2026-11-08T21:25:12Z",
-        "updatedAt": "2026-12-22T04:28:24Z",
+        "updatedAt": "2026-12-22T14:19:37Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -205,7 +220,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/29",
         "createdAt": "2026-11-08T21:25:10Z",
-        "updatedAt": "2026-12-21T15:36:06Z",
+        "updatedAt": "2026-12-22T16:47:03Z",
         "isPR": false,
         "draft": null,
         "labels": [
