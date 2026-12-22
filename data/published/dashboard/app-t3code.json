@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2026-12-22T01:30:40.466Z",
+  "generatedAt": "2026-12-22T09:01:12.669Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,17 +9,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
+        "total": 14,
         "owner": 14,
         "external": 0,
-        "bot": 1
+        "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -33,6 +33,19 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 90,
+        "title": "README: tools ↔ RouterOS map by group, linking routeros-linux-tools",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/pull/90",
+        "createdAt": "2026-12-22T04:27:42Z",
+        "updatedAt": "2026-12-22T04:40:08Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 85,
         "title": "RouterOS container lab: rows #7 left untested",
         "author": "mobileskyfi",
@@ -44,21 +57,6 @@
         "draft": null,
         "labels": [
           "research"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 80,
-        "title": "Freshness: upstream drift",
-        "author": "github-actions[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/app-t3code/issues/80",
-        "createdAt": "2026-12-16T17:21:42Z",
-        "updatedAt": "2026-12-21T15:39:40Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "freshness"
         ],
         "milestone": null
       },
@@ -192,7 +190,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/30",
         "createdAt": "2026-11-08T21:25:12Z",
-        "updatedAt": "2026-12-21T15:38:48Z",
+        "updatedAt": "2026-12-22T04:28:24Z",
         "isPR": false,
         "draft": null,
         "labels": [

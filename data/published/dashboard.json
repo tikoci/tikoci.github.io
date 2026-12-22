@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T01:30:40.466Z",
+  "generatedAt": "2026-12-22T09:01:12.669Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4867
+    "rateLimitRemaining": 4871
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -618,9 +618,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T04:27:45Z",
-            "lastUpdatedAt": "2026-12-21T04:28:22Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50728230714",
+            "runStartedAt": "2026-12-22T05:50:39Z",
+            "lastUpdatedAt": "2026-12-22T05:51:07Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50984624467",
             "isHead": true
           }
         ]
@@ -2661,7 +2661,7 @@
       ],
       "detail": "data/dashboard/netinstall.json",
       "ci": {
-        "state": "ok",
+        "state": "partial",
         "defaultBranch": "master",
         "headSha": "0c13a683bfc66ac888db0345ca3839549c51bed6",
         "headUrl": "https://github.com/tikoci/netinstall/commit/0c13a683bfc66ac888db0345ca3839549c51bed6",
@@ -2671,19 +2671,68 @@
             "name": "repo-as-web",
             "path": ".github/workflows/repo-as-web.yaml",
             "present": true,
-            "state": "ok",
-            "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
-            "headBranch": "master",
-            "headSha": "0c13a683bfc66ac888db0345ca3839549c51bed6",
-            "event": "push",
-            "runStartedAt": "2026-03-30T19:39:57Z",
-            "lastUpdatedAt": "2026-11-28T05:36:46Z",
-            "lastUrl": "https://github.com/tikoci/netinstall/actions/runs/23764019575",
-            "isHead": true
+            "state": "unknown",
+            "status": null,
+            "conclusion": null,
+            "lastConclusion": null,
+            "headBranch": null,
+            "headSha": null,
+            "event": null,
+            "runStartedAt": null,
+            "lastUpdatedAt": null,
+            "lastUrl": null,
+            "isHead": null,
+            "error": "no runs on the default branch",
+            "lastKnownGood": {
+              "observedAt": "2026-12-22T01:30:40.466Z",
+              "value": {
+                "configured": "repo-as-web",
+                "name": "repo-as-web",
+                "path": ".github/workflows/repo-as-web.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "master",
+                "headSha": "0c13a683bfc66ac888db0345ca3839549c51bed6",
+                "event": "push",
+                "runStartedAt": "2026-03-30T19:39:57Z",
+                "lastUpdatedAt": "2026-11-28T05:36:46Z",
+                "lastUrl": "https://github.com/tikoci/netinstall/actions/runs/23764019575",
+                "isHead": true
+              }
+            }
           }
-        ]
+        ],
+        "lastKnownGood": {
+          "observedAt": "2026-12-22T01:30:40.466Z",
+          "value": {
+            "state": "ok",
+            "defaultBranch": "master",
+            "headSha": "0c13a683bfc66ac888db0345ca3839549c51bed6",
+            "headUrl": "https://github.com/tikoci/netinstall/commit/0c13a683bfc66ac888db0345ca3839549c51bed6",
+            "workflows": [
+              {
+                "configured": "repo-as-web",
+                "name": "repo-as-web",
+                "path": ".github/workflows/repo-as-web.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "master",
+                "headSha": "0c13a683bfc66ac888db0345ca3839549c51bed6",
+                "event": "push",
+                "runStartedAt": "2026-03-30T19:39:57Z",
+                "lastUpdatedAt": "2026-11-28T05:36:46Z",
+                "lastUrl": "https://github.com/tikoci/netinstall/actions/runs/23764019575",
+                "isHead": true
+              }
+            ]
+          }
+        }
       },
       "work": {
         "state": "ok",
@@ -3429,8 +3478,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "9933780c96f2a659f00259529a7bb786e2a90fc3",
-        "headUrl": "https://github.com/tikoci/app-t3code/commit/9933780c96f2a659f00259529a7bb786e2a90fc3",
+        "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
+        "headUrl": "https://github.com/tikoci/app-t3code/commit/34696b4c21872dd2dbc596ec626a95b806288737",
         "workflows": [
           {
             "configured": "ci",
@@ -3442,11 +3491,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9933780c96f2a659f00259529a7bb786e2a90fc3",
+            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
             "event": "push",
-            "runStartedAt": "2026-12-21T15:38:30Z",
-            "lastUpdatedAt": "2026-12-21T15:39:25Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50836253676",
+            "runStartedAt": "2026-12-22T04:28:10Z",
+            "lastUpdatedAt": "2026-12-22T04:29:02Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972246643",
             "isHead": true
           },
           {
@@ -3459,11 +3508,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9933780c96f2a659f00259529a7bb786e2a90fc3",
+            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
             "event": "workflow_run",
-            "runStartedAt": "2026-12-21T15:39:28Z",
-            "lastUpdatedAt": "2026-12-21T15:39:35Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50836444881",
+            "runStartedAt": "2026-12-22T04:29:04Z",
+            "lastUpdatedAt": "2026-12-22T04:29:12Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972369421",
             "isHead": true
           },
           {
@@ -3481,7 +3530,7 @@
             "runStartedAt": "2026-12-21T15:39:26Z",
             "lastUpdatedAt": "2026-12-21T15:39:42Z",
             "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50836436954",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "pages",
@@ -3493,11 +3542,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9933780c96f2a659f00259529a7bb786e2a90fc3",
+            "headSha": "34696b4c21872dd2dbc596ec626a95b806288737",
             "event": "push",
-            "runStartedAt": "2026-12-21T15:38:30Z",
-            "lastUpdatedAt": "2026-12-21T15:39:06Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50836253553",
+            "runStartedAt": "2026-12-22T04:28:10Z",
+            "lastUpdatedAt": "2026-12-22T04:28:35Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/50972246585",
             "isHead": true
           }
         ]
@@ -3506,17 +3555,17 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 15,
+            "total": 14,
             "owner": 14,
             "external": 0,
-            "bot": 1
+            "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
+            "ownerReady": 1,
             "ownerDraft": 0,
             "draftUnknown": false
           }
@@ -3530,6 +3579,19 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 90,
+            "title": "README: tools ↔ RouterOS map by group, linking routeros-linux-tools",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/app-t3code/pull/90",
+            "createdAt": "2026-12-22T04:27:42Z",
+            "updatedAt": "2026-12-22T04:40:08Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 85,
             "title": "RouterOS container lab: rows #7 left untested",
             "author": "mobileskyfi",
@@ -3541,21 +3603,6 @@
             "draft": null,
             "labels": [
               "research"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 80,
-            "title": "Freshness: upstream drift",
-            "author": "github-actions[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/app-t3code/issues/80",
-            "createdAt": "2026-12-16T17:21:42Z",
-            "updatedAt": "2026-12-21T15:39:40Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "freshness"
             ],
             "milestone": null
           },
@@ -3688,8 +3735,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 15,
-        "totalPRs": 0,
+        "totalIssues": 14,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -4329,6 +4376,23 @@
       ]
     },
     {
+      "id": "ci-no-default-runs:netinstall:repo-as-web",
+      "rule": "ci-no-default-runs",
+      "severity": "gap",
+      "category": "ci",
+      "repos": [
+        "netinstall"
+      ],
+      "summary": "netinstall: repo-as-web never ran on master",
+      "detail": "The workflow exists but has no runs on the default branch. There is no passing evidence either way — this answers 'is CI passing?' with unknown, not yes.",
+      "evidence": [
+        "repos.netinstall.ci.workflows[repo-as-web].state=unknown"
+      ],
+      "urls": [
+        "https://github.com/tikoci/netinstall/actions"
+      ]
+    },
+    {
       "id": "ci-no-default-runs:vscode-tikbook:Build-and-Release",
       "rule": "ci-no-default-runs",
       "severity": "gap",
@@ -4399,6 +4463,23 @@
       ]
     },
     {
+      "id": "work-maintainer-prs:app-t3code",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "app-t3code"
+      ],
+      "summary": "app-t3code: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.app-t3code.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/app-t3code/pulls"
+      ]
+    },
+    {
       "id": "work-maintainer-prs:bench-routeros-tools",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4447,6 +4528,24 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:app-t3code:freshness",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "app-t3code"
+      ],
+      "summary": "app-t3code: freshness latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.app-t3code.ci.workflows[freshness].headSha=9933780c96f2a659f00259529a7bb786e2a90fc3",
+        "repos.app-t3code.ci.headSha=34696b4c21872dd2dbc596ec626a95b806288737"
+      ],
+      "urls": [
+        "https://github.com/tikoci/app-t3code/actions/runs/50836436954"
       ]
     },
     {
