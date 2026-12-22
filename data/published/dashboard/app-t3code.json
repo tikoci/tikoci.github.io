@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2026-12-22T16:53:05.673Z",
+  "generatedAt": "2026-12-22T22:03:47.831Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,17 +9,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
-        "owner": 14,
+        "total": 16,
+        "owner": 15,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -33,16 +33,18 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 92,
-        "title": "Seed the RouterOS host address book in the background (#47)",
+        "number": 93,
+        "title": "A root shell runs programs from folders the app user can write",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/app-t3code/pull/92",
-        "createdAt": "2026-12-22T14:17:02Z",
-        "updatedAt": "2026-12-22T16:51:11Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
+        "url": "https://github.com/tikoci/app-t3code/issues/93",
+        "createdAt": "2026-12-22T17:22:30Z",
+        "updatedAt": "2026-12-22T17:22:30Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug"
+        ],
         "milestone": null
       },
       {
@@ -173,7 +175,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/47",
         "createdAt": "2026-11-10T12:53:06Z",
-        "updatedAt": "2026-12-22T14:19:35Z",
+        "updatedAt": "2026-12-22T17:46:32Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -205,7 +207,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/30",
         "createdAt": "2026-11-08T21:25:12Z",
-        "updatedAt": "2026-12-22T14:19:37Z",
+        "updatedAt": "2026-12-22T17:46:33Z",
         "isPR": false,
         "draft": null,
         "labels": [

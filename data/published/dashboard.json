@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T16:53:05.673Z",
+  "generatedAt": "2026-12-22T22:03:47.831Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4872
+    "rateLimitRemaining": 4866
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1292,8 +1292,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 40,
-            "owner": 39,
+            "total": 42,
+            "owner": 41,
             "external": 0,
             "bot": 1
           },
@@ -1308,13 +1308,43 @@
           }
         },
         "page": {
-          "fetched": 41,
+          "fetched": 43,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 278,
+            "title": "command_version_check: a path with no version data loses the x86-only caveat",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/278",
+            "createdAt": "2026-12-22T17:42:11Z",
+            "updatedAt": "2026-12-22T17:42:11Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 277,
+            "title": "explain_command: an unrecognised verb swallows the next argument into the menu path",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/277",
+            "createdAt": "2026-12-22T17:42:10Z",
+            "updatedAt": "2026-12-22T17:42:10Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
           {
             "number": 276,
             "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",
@@ -1335,7 +1365,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/issues/271",
             "createdAt": "2026-12-02T19:38:33Z",
-            "updatedAt": "2026-12-02T19:58:14Z",
+            "updatedAt": "2026-12-22T17:42:13Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1426,36 +1456,6 @@
               "enhancement"
             ],
             "milestone": null
-          },
-          {
-            "number": 262,
-            "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/262",
-            "createdAt": "2026-11-29T02:09:49Z",
-            "updatedAt": "2026-11-29T02:09:49Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 261,
-            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/261",
-            "createdAt": "2026-11-29T02:05:47Z",
-            "updatedAt": "2026-11-29T02:05:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1463,7 +1463,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 40,
+        "totalIssues": 42,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -2546,23 +2546,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
+            "ownerReady": 1,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 5,
+          "fetched": 6,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 99,
+            "title": "routeros-zerotier: add backup-priorities and peer hints",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/pull/99",
+            "createdAt": "2026-12-22T21:27:07Z",
+            "updatedAt": "2026-12-22T21:46:59Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 80,
             "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
@@ -2642,7 +2655,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 5,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3486,8 +3499,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
-        "headUrl": "https://github.com/tikoci/app-t3code/commit/0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+        "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
+        "headUrl": "https://github.com/tikoci/app-t3code/commit/1971d8d211a40b79d3095d981fac2a0128cde97c",
         "workflows": [
           {
             "configured": "ci",
@@ -3499,11 +3512,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+            "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "push",
-            "runStartedAt": "2026-12-22T13:52:38Z",
-            "lastUpdatedAt": "2026-12-22T13:53:26Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074617293",
+            "runStartedAt": "2026-12-22T17:38:42Z",
+            "lastUpdatedAt": "2026-12-22T17:39:33Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51125478109",
             "isHead": true
           },
           {
@@ -3516,11 +3529,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+            "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "workflow_run",
-            "runStartedAt": "2026-12-22T13:53:29Z",
-            "lastUpdatedAt": "2026-12-22T13:53:36Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074797044",
+            "runStartedAt": "2026-12-22T17:39:37Z",
+            "lastUpdatedAt": "2026-12-22T17:39:46Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51125674681",
             "isHead": true
           },
           {
@@ -3538,7 +3551,7 @@
             "runStartedAt": "2026-12-22T14:14:39Z",
             "lastUpdatedAt": "2026-12-22T14:15:02Z",
             "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51079345634",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "pages",
@@ -3550,11 +3563,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+            "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "push",
-            "runStartedAt": "2026-12-22T13:52:38Z",
-            "lastUpdatedAt": "2026-12-22T13:53:11Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51074617395",
+            "runStartedAt": "2026-12-22T17:38:42Z",
+            "lastUpdatedAt": "2026-12-22T17:39:12Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51125478276",
             "isHead": true
           }
         ]
@@ -3563,17 +3576,17 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 15,
-            "owner": 14,
+            "total": 16,
+            "owner": 15,
             "external": 0,
             "bot": 1
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
@@ -3587,16 +3600,18 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 92,
-            "title": "Seed the RouterOS host address book in the background (#47)",
+            "number": 93,
+            "title": "A root shell runs programs from folders the app user can write",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/app-t3code/pull/92",
-            "createdAt": "2026-12-22T14:17:02Z",
-            "updatedAt": "2026-12-22T16:51:11Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
+            "url": "https://github.com/tikoci/app-t3code/issues/93",
+            "createdAt": "2026-12-22T17:22:30Z",
+            "updatedAt": "2026-12-22T17:22:30Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
             "milestone": null
           },
           {
@@ -3727,7 +3742,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/app-t3code/issues/47",
             "createdAt": "2026-11-10T12:53:06Z",
-            "updatedAt": "2026-12-22T14:19:35Z",
+            "updatedAt": "2026-12-22T17:46:32Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -3742,8 +3757,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 15,
-        "totalPRs": 1,
+        "totalIssues": 16,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -4488,23 +4503,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:app-t3code",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "app-t3code"
-      ],
-      "summary": "app-t3code: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.app-t3code.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/app-t3code/pulls"
-      ]
-    },
-    {
       "id": "work-maintainer-prs:bench-routeros-tools",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4570,6 +4568,41 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:routeros-skills",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "routeros-skills"
+      ],
+      "summary": "routeros-skills: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.routeros-skills.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/routeros-skills/pulls"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:app-t3code:freshness",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "app-t3code"
+      ],
+      "summary": "app-t3code: freshness latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.app-t3code.ci.workflows[freshness].headSha=0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+        "repos.app-t3code.ci.headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
+      ],
+      "urls": [
+        "https://github.com/tikoci/app-t3code/actions/runs/51079345634"
       ]
     },
     {
