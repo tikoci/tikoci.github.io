@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T22:03:47.831Z",
+  "generatedAt": "2026-12-23T02:28:42.964Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4866
+    "rateLimitRemaining": 4864
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -2514,8 +2514,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
-        "headUrl": "https://github.com/tikoci/routeros-skills/commit/2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
+        "headSha": "5298318866e54984e95097051ff53de92c65c1fd",
+        "headUrl": "https://github.com/tikoci/routeros-skills/commit/5298318866e54984e95097051ff53de92c65c1fd",
         "workflows": [
           {
             "configured": "CI",
@@ -2527,11 +2527,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "2edf0cc087a04a84d33aac6667ecb974ed55f4a8",
+            "headSha": "5298318866e54984e95097051ff53de92c65c1fd",
             "event": "push",
-            "runStartedAt": "2026-12-20T23:24:53Z",
-            "lastUpdatedAt": "2026-12-20T23:25:25Z",
-            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/50694452245",
+            "runStartedAt": "2026-12-22T23:15:01Z",
+            "lastUpdatedAt": "2026-12-22T23:15:23Z",
+            "lastUrl": "https://github.com/tikoci/routeros-skills/actions/runs/51195351669",
             "isHead": true
           }
         ]
@@ -2546,36 +2546,23 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 6,
+          "fetched": 5,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 99,
-            "title": "routeros-zerotier: add backup-priorities and peer hints",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/routeros-skills/pull/99",
-            "createdAt": "2026-12-22T21:27:07Z",
-            "updatedAt": "2026-12-22T21:46:59Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 80,
             "title": "routeros-mac-telnet: console section says replies carry no ANSI; 7.23–7.24 captures show prompt/echo framing escapes",
@@ -2655,7 +2642,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 5,
-        "totalPRs": 1,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -4568,23 +4555,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "work-maintainer-prs:routeros-skills",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "routeros-skills"
-      ],
-      "summary": "routeros-skills: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.routeros-skills.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/routeros-skills/pulls"
       ]
     },
     {
