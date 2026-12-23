@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T10:14:45.703Z",
+  "generatedAt": "2026-12-23T17:26:25.054Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4871
+    "rateLimitRemaining": 4867
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -84,6 +84,7 @@
         "locator": "contents-dirs:docs",
         "kind": "published",
         "coverage": [
+          "7.26rc4",
           "7.26rc2",
           "7.26rc1",
           "7.26beta8",
@@ -99,7 +100,7 @@
           "7.25rc3",
           "7.24.8"
         ],
-        "totalKnown": 78,
+        "totalKnown": 79,
         "truncated": true,
         "channels": {
           "stable": {
@@ -108,11 +109,11 @@
           },
           "testing": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "development": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "long-term": {
             "version": "7.24.8",
@@ -123,8 +124,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
-        "headUrl": "https://github.com/tikoci/restraml/commit/4eb085f14851ee41236af122a0d7458fafaf5bcb",
+        "headSha": "663738105fe5b8d7e357a5c6a0a7a894f81e6640",
+        "headUrl": "https://github.com/tikoci/restraml/commit/663738105fe5b8d7e357a5c6a0a7a894f81e6640",
         "workflows": [
           {
             "configured": "Auto-Build New RouterOS Versions",
@@ -138,10 +139,10 @@
             "headBranch": "main",
             "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T10:58:01Z",
-            "lastUpdatedAt": "2026-12-22T10:59:32Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51039961125",
-            "isHead": true
+            "runStartedAt": "2026-12-23T11:07:44Z",
+            "lastUpdatedAt": "2026-12-23T11:09:42Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51317051278",
+            "isHead": false
           },
           {
             "configured": "Build: Base Schema",
@@ -153,11 +154,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
+            "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
             "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-09T17:37:26Z",
-            "lastUpdatedAt": "2026-12-09T17:44:11Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/48363895720",
+            "runStartedAt": "2026-12-23T11:09:21Z",
+            "lastUpdatedAt": "2026-12-23T11:14:36Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51317364541",
             "isHead": false
           },
           {
@@ -170,11 +171,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
+            "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
             "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-09T17:37:34Z",
-            "lastUpdatedAt": "2026-12-09T17:52:26Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/48363921259",
+            "runStartedAt": "2026-12-23T11:09:23Z",
+            "lastUpdatedAt": "2026-12-23T11:28:23Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51317370453",
             "isHead": false
           }
         ]
@@ -183,8 +184,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 14,
-            "owner": 14,
+            "total": 15,
+            "owner": 15,
             "external": 0,
             "bot": 0
           },
@@ -199,13 +200,28 @@
           }
         },
         "page": {
-          "fetched": 14,
+          "fetched": 15,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 132,
+            "title": "OpenAPI enrichment lost most argument descriptions: read them from rosetta's CLI Reference data",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/restraml/issues/132",
+            "createdAt": "2026-12-23T15:07:02Z",
+            "updatedAt": "2026-12-23T15:07:02Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
           {
             "number": 128,
             "title": "Derive the per-version list of sensitive menus (print show-sensitive) into deep-inspect",
@@ -332,22 +348,6 @@
             "draft": null,
             "labels": [],
             "milestone": null
-          },
-          {
-            "number": 108,
-            "title": "app-yaml schema: sync descriptions with new manual.mikrotik.com Apps doc — supported-archs / compatible-boards are documented but rejected",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/restraml/issues/108",
-            "createdAt": "2026-10-25T16:19:43Z",
-            "updatedAt": "2026-12-15T15:03:15Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "app-yaml-schema"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -355,7 +355,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 14,
+        "totalIssues": 15,
         "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
@@ -377,6 +377,7 @@
         "locator": "github-tags:",
         "kind": "tagged",
         "coverage": [
+          "7.26rc4",
           "7.26rc2",
           "7.26rc1",
           "7.26beta8",
@@ -401,11 +402,11 @@
           },
           "testing": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "development": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "long-term": {
             "version": "7.24.8",
@@ -431,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T11:05:33Z",
-            "lastUpdatedAt": "2026-12-22T11:05:55Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51041436680",
+            "runStartedAt": "2026-12-23T11:14:11Z",
+            "lastUpdatedAt": "2026-12-23T11:17:10Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51318303485",
             "isHead": true
           },
           {
@@ -443,14 +444,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
+            "conclusion": "failure",
+            "lastConclusion": "failure",
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-09T17:45:59Z",
-            "lastUpdatedAt": "2026-12-09T17:50:01Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/48365628445",
+            "runStartedAt": "2026-12-23T11:17:07Z",
+            "lastUpdatedAt": "2026-12-23T11:18:17Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51318860649",
             "isHead": true
           },
           {
@@ -527,23 +528,18 @@
       },
       "release": {
         "state": "ok",
-        "latestTag": "chr-7.26rc2",
-        "latestDate": "2026-12-09T17:46:24Z",
-        "latestUrl": "https://github.com/tikoci/mikropkl/releases/tag/chr-7.26rc2",
+        "latestTag": "chr-7.26rc4",
+        "latestDate": "2026-12-23T11:17:50Z",
+        "latestUrl": "https://github.com/tikoci/mikropkl/releases/tag/chr-7.26rc4",
         "prerelease": true,
-        "stable": {
-          "tag": "chr-7.25.2",
-          "date": "2026-11-23T08:39:22Z",
-          "url": "https://github.com/tikoci/mikropkl/releases/tag/chr-7.25.2",
-          "prerelease": false
-        },
+        "stable": null,
         "newest": {
-          "tag": "chr-7.26rc2",
-          "date": "2026-12-09T17:46:24Z",
-          "url": "https://github.com/tikoci/mikropkl/releases/tag/chr-7.26rc2",
+          "tag": "chr-7.26rc4",
+          "date": "2026-12-23T11:17:50Z",
+          "url": "https://github.com/tikoci/mikropkl/releases/tag/chr-7.26rc4",
           "prerelease": true
         },
-        "prereleaseChannel": true,
+        "prereleaseChannel": false,
         "windowFetched": 5
       }
     },
@@ -561,6 +557,7 @@
         "locator": "github-releases:",
         "kind": "published",
         "coverage": [
+          "7.26rc4",
           "7.26rc2",
           "7.26rc1",
           "7.26beta8",
@@ -585,11 +582,11 @@
           },
           "testing": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "development": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "long-term": {
             "version": "7.24.8",
@@ -614,10 +611,10 @@
             "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
-            "event": "schedule",
-            "runStartedAt": "2026-12-23T05:05:38Z",
-            "lastUpdatedAt": "2026-12-23T05:05:57Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51252891662",
+            "event": "workflow_dispatch",
+            "runStartedAt": "2026-12-23T11:14:40Z",
+            "lastUpdatedAt": "2026-12-23T11:16:42Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51318394412",
             "isHead": true
           }
         ]
@@ -712,6 +709,7 @@
         "locator": "raw-json:ci-data:tested-versions.json",
         "kind": "tested",
         "coverage": [
+          "7.26rc4",
           "7.26rc2",
           "7.26rc1",
           "7.26beta8",
@@ -727,7 +725,7 @@
           "7.25rc3",
           "7.24.8"
         ],
-        "totalKnown": 41,
+        "totalKnown": 42,
         "truncated": true,
         "channels": {
           "stable": {
@@ -736,11 +734,11 @@
           },
           "testing": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "development": {
             "version": "7.26rc4",
-            "covered": false
+            "covered": true
           },
           "long-term": {
             "version": "7.24.8",
@@ -751,8 +749,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "c994e218414786a7d19e52fb88263feb8cd92f02",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/c994e218414786a7d19e52fb88263feb8cd92f02",
+        "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
         "workflows": [
           {
             "configured": "CI",
@@ -764,11 +762,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "c994e218414786a7d19e52fb88263feb8cd92f02",
+            "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
             "event": "push",
-            "runStartedAt": "2026-12-21T15:58:27Z",
-            "lastUpdatedAt": "2026-12-21T16:03:36Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/50840230048",
+            "runStartedAt": "2026-12-23T16:55:00Z",
+            "lastUpdatedAt": "2026-12-23T17:00:12Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51387551424",
             "isHead": true
           },
           {
@@ -800,10 +798,10 @@
             "headBranch": "main",
             "headSha": "c994e218414786a7d19e52fb88263feb8cd92f02",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T11:39:12Z",
-            "lastUpdatedAt": "2026-12-22T11:39:28Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51047979260",
-            "isHead": true
+            "runStartedAt": "2026-12-23T11:29:59Z",
+            "lastUpdatedAt": "2026-12-23T11:30:25Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51321266659",
+            "isHead": false
           }
         ]
       },
@@ -1294,23 +1292,62 @@
             "bot": 1
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 4,
+            "owner": 4,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 4,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 43,
+          "fetched": 46,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 281,
+            "title": "QA floors: follow the 2026-12-23 move of GPS, Modbus, Bluetooth, W60G and Wiliot into the CLI Reference",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/281",
+            "createdAt": "2026-12-23T15:25:35Z",
+            "updatedAt": "2026-12-23T15:32:42Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 280,
+            "title": "B-0028: datasets-first direction for the CLI Reference era",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/280",
+            "createdAt": "2026-12-23T15:08:43Z",
+            "updatedAt": "2026-12-23T15:15:43Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 279,
+            "title": "Store each distinct command version list once: DB 492 MB → 95 MB (schema v13)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/279",
+            "createdAt": "2026-12-23T15:07:07Z",
+            "updatedAt": "2026-12-23T15:32:40Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 278,
             "title": "command_version_check: a path with no version data loses the x86-only caveat",
@@ -1409,49 +1446,6 @@
               "enhancement"
             ],
             "milestone": null
-          },
-          {
-            "number": 266,
-            "title": "Adopt tikoci house layout: AGENTS.md entry, .agents/skills, house exceptions",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/266",
-            "createdAt": "2026-12-01T22:43:33Z",
-            "updatedAt": "2026-12-02T19:39:11Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [
-              "skip-review"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 265,
-            "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/265",
-            "createdAt": "2026-12-01T22:43:03Z",
-            "updatedAt": "2026-12-01T23:09:57Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 263,
-            "title": "Extract 'List of menus with sensitive parameters' per manual tree and surface sensitive in lookup/explain",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/263",
-            "createdAt": "2026-11-30T16:09:01Z",
-            "updatedAt": "2026-11-30T16:09:24Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1460,7 +1454,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 42,
-        "totalPRs": 1,
+        "totalPRs": 4,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1566,9 +1560,9 @@
             "headBranch": "main",
             "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T12:51:11Z",
-            "lastUpdatedAt": "2026-12-22T13:32:05Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51061994459",
+            "runStartedAt": "2026-12-23T12:31:06Z",
+            "lastUpdatedAt": "2026-12-23T13:12:17Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51332783859",
             "isHead": true
           }
         ]
@@ -1892,13 +1886,13 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 10,
-            "title": "Bump the bun group across 1 directory with 5 updates",
+            "number": 11,
+            "title": "Bump the bun group across 1 directory with 6 updates",
             "author": "dependabot[bot]",
             "authorClass": "bot",
-            "url": "https://github.com/tikoci/routeros-muse/pull/10",
-            "createdAt": "2026-11-18T17:06:39Z",
-            "updatedAt": "2026-12-16T17:05:50Z",
+            "url": "https://github.com/tikoci/routeros-muse/pull/11",
+            "createdAt": "2026-12-23T17:05:17Z",
+            "updatedAt": "2026-12-23T17:05:19Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -3256,9 +3250,9 @@
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T11:50:45Z",
-            "lastUpdatedAt": "2026-12-22T11:52:58Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51050165932",
+            "runStartedAt": "2026-12-23T11:40:30Z",
+            "lastUpdatedAt": "2026-12-23T11:45:26Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51323249746",
             "isHead": true
           }
         ]
@@ -3342,7 +3336,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-22T11:52:56Z",
+            "updatedAt": "2026-12-23T11:45:24Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3529,12 +3523,12 @@
             "conclusion": "failure",
             "lastConclusion": "failure",
             "headBranch": "main",
-            "headSha": "0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
+            "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T14:14:39Z",
-            "lastUpdatedAt": "2026-12-22T14:15:02Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51079345634",
-            "isHead": false
+            "runStartedAt": "2026-12-23T13:57:26Z",
+            "lastUpdatedAt": "2026-12-23T13:57:43Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51349720664",
+            "isHead": true
           },
           {
             "configured": "pages",
@@ -4267,10 +4261,10 @@
       "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
       "evidence": [
         "repos.app-t3code.ci.workflows[freshness].conclusion=failure",
-        "repos.app-t3code.ci.workflows[freshness].headSha=0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de"
+        "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/51079345634"
+        "https://github.com/tikoci/app-t3code/actions/runs/51349720664"
       ]
     },
     {
@@ -4289,6 +4283,24 @@
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/50845586213"
+      ]
+    },
+    {
+      "id": "ci-default-branch-failing:mikropkl:CHR-Packages",
+      "rule": "ci-default-branch-failing",
+      "severity": "failure",
+      "category": "ci",
+      "repos": [
+        "mikropkl"
+      ],
+      "summary": "mikropkl: CHR Packages failure on main",
+      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
+      "evidence": [
+        "repos.mikropkl.ci.workflows[CHR Packages].conclusion=failure",
+        "repos.mikropkl.ci.workflows[CHR Packages].headSha=22bd30486d9764a071041580c2589a59a554d389"
+      ],
+      "urls": [
+        "https://github.com/tikoci/mikropkl/actions/runs/51318860649"
       ]
     },
     {
@@ -4378,7 +4390,7 @@
         "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
       ],
       "urls": [
-        "https://github.com/tikoci/tzsp-sniff/actions/runs/51050165932"
+        "https://github.com/tikoci/tzsp-sniff/actions/runs/51323249746"
       ]
     },
     {
@@ -4469,74 +4481,6 @@
       ]
     },
     {
-      "id": "ros-missing-channel:fat-chr:development",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "fat-chr"
-      ],
-      "summary": "fat-chr: missing development 7.26rc4 (published coverage)",
-      "detail": "The current development version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.fat-chr.ros.channels.development=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/fat-chr/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:fat-chr:testing",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "fat-chr"
-      ],
-      "summary": "fat-chr: missing testing 7.26rc4 (published coverage)",
-      "detail": "The current testing version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.fat-chr.ros.channels.testing=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/fat-chr/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:mikropkl:development",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "mikropkl"
-      ],
-      "summary": "mikropkl: missing development 7.26rc4 (tagged coverage)",
-      "detail": "The current development version is absent from this repo's tagged coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.mikropkl.ros.channels.development=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/mikropkl/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:mikropkl:testing",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "mikropkl"
-      ],
-      "summary": "mikropkl: missing testing 7.26rc4 (tagged coverage)",
-      "detail": "The current testing version is absent from this repo's tagged coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.mikropkl.ros.channels.testing=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/mikropkl/actions"
-      ]
-    },
-    {
       "id": "ros-missing-channel:mikrotik-gpl:long-term",
       "rule": "ros-missing-channel",
       "severity": "pending",
@@ -4551,74 +4495,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/mikrotik-gpl/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:quickchr:development",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: missing development 7.26rc4 (tested coverage)",
-      "detail": "The current development version is absent from this repo's tested coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.quickchr.ros.channels.development=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:quickchr:testing",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: missing testing 7.26rc4 (tested coverage)",
-      "detail": "The current testing version is absent from this repo's tested coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.quickchr.ros.channels.testing=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:restraml:development",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: missing development 7.26rc4 (published coverage)",
-      "detail": "The current development version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.restraml.ros.channels.development=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/actions"
-      ]
-    },
-    {
-      "id": "ros-missing-channel:restraml:testing",
-      "rule": "ros-missing-channel",
-      "severity": "pending",
-      "category": "ros",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: missing testing 7.26rc4 (published coverage)",
-      "detail": "The current testing version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
-      "evidence": [
-        "repos.restraml.ros.channels.testing=missing 7.26rc4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/actions"
       ]
     },
     {
@@ -4680,31 +4556,13 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 1 open maintainer PR",
+      "summary": "rosetta: 4 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=1"
+        "repos.rosetta.work.counts.prs.ownerReady=4"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:app-t3code:freshness",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "app-t3code"
-      ],
-      "summary": "app-t3code: freshness latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.app-t3code.ci.workflows[freshness].headSha=0b1cd2d38fab3f2e90cfd17bdaf1dcbada4e73de",
-        "repos.app-t3code.ci.headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
-      ],
-      "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/51079345634"
       ]
     },
     {
@@ -4755,10 +4613,46 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=092d1eef6c690087902abb4b39dd3a48db3b6732",
-        "repos.quickchr.ci.headSha=c994e218414786a7d19e52fb88263feb8cd92f02"
+        "repos.quickchr.ci.headSha=f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/48811884980"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=c994e218414786a7d19e52fb88263feb8cd92f02",
+        "repos.quickchr.ci.headSha=f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions/runs/51321266659"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:restraml:Auto-Build-New-RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: Auto-Build New RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.restraml.ci.workflows[Auto-Build New RouterOS Versions].headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb",
+        "repos.restraml.ci.headSha=663738105fe5b8d7e357a5c6a0a7a894f81e6640"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/actions/runs/51317051278"
       ]
     },
     {
@@ -4772,11 +4666,11 @@
       "summary": "restraml: Build: Base Schema latest run is not on the current head commit",
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.restraml.ci.workflows[Build: Base Schema].headSha=c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
-        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
+        "repos.restraml.ci.workflows[Build: Base Schema].headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb",
+        "repos.restraml.ci.headSha=663738105fe5b8d7e357a5c6a0a7a894f81e6640"
       ],
       "urls": [
-        "https://github.com/tikoci/restraml/actions/runs/48363895720"
+        "https://github.com/tikoci/restraml/actions/runs/51317364541"
       ]
     },
     {
@@ -4790,11 +4684,11 @@
       "summary": "restraml: Build: Deep-Inspect Multi-Arch latest run is not on the current head commit",
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
-        "repos.restraml.ci.workflows[Build: Deep-Inspect Multi-Arch].headSha=c9be0c2dedeb3c635b9ad5a129c623163a92e51a",
-        "repos.restraml.ci.headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb"
+        "repos.restraml.ci.workflows[Build: Deep-Inspect Multi-Arch].headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb",
+        "repos.restraml.ci.headSha=663738105fe5b8d7e357a5c6a0a7a894f81e6640"
       ],
       "urls": [
-        "https://github.com/tikoci/restraml/actions/runs/48363921259"
+        "https://github.com/tikoci/restraml/actions/runs/51317370453"
       ]
     },
     {
@@ -5007,21 +4901,21 @@
       ]
     },
     {
-      "id": "release-prerelease-newest:mikropkl",
-      "rule": "release-prerelease-newest",
+      "id": "release-no-stable-in-window:mikropkl",
+      "rule": "release-no-stable-in-window",
       "severity": "info",
       "category": "releases",
       "repos": [
         "mikropkl"
       ],
-      "summary": "mikropkl: newest release chr-7.26rc2 is a prerelease (stable chr-7.25.2)",
-      "detail": "The newest release is flagged prerelease while a stable release exists. Routine for repos that ship -next builds; the stable tag is the installable one.",
+      "summary": "mikropkl: newest 5 releases are all prereleases (no stable in window)",
+      "detail": "Only the newest five releases are collected, and all of them are flagged prerelease. An older stable may exist below the window — check the releases page before concluding there is none.",
       "evidence": [
-        "repos.mikropkl.release.newest.tag=chr-7.26rc2",
-        "repos.mikropkl.release.stable.tag=chr-7.25.2"
+        "repos.mikropkl.release.newest.tag=chr-7.26rc4",
+        "repos.mikropkl.release.windowFetched=5"
       ],
       "urls": [
-        "https://github.com/tikoci/mikropkl/releases/tag/chr-7.26rc2"
+        "https://github.com/tikoci/mikropkl/releases"
       ]
     },
     {
