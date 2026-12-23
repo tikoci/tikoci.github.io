@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T02:28:42.964Z",
+  "generatedAt": "2026-12-23T10:14:45.703Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4864
+    "rateLimitRemaining": 4871
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -56,13 +56,13 @@
     },
     "testing": {
       "state": "ok",
-      "version": "7.26rc2",
-      "raw": "7.26rc2 1796733836"
+      "version": "7.26rc4",
+      "raw": "7.26rc4 1797938796"
     },
     "development": {
       "state": "ok",
-      "version": "7.26rc2",
-      "raw": "7.26rc2 1796733836"
+      "version": "7.26rc4",
+      "raw": "7.26rc4 1797938796"
     },
     "long-term": {
       "state": "ok",
@@ -97,7 +97,6 @@
           "7.25.1",
           "7.25",
           "7.25rc3",
-          "7.25rc2",
           "7.24.8"
         ],
         "totalKnown": 78,
@@ -108,12 +107,12 @@
             "covered": true
           },
           "testing": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "development": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "long-term": {
             "version": "7.24.8",
@@ -391,7 +390,6 @@
           "7.25.1",
           "7.25",
           "7.25rc3",
-          "7.25rc2",
           "7.24.8"
         ],
         "totalKnown": 100,
@@ -402,12 +400,12 @@
             "covered": true
           },
           "testing": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "development": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "long-term": {
             "version": "7.24.8",
@@ -576,7 +574,6 @@
           "7.25.1",
           "7.25",
           "7.25rc3",
-          "7.25rc2",
           "7.24.8"
         ],
         "totalKnown": 100,
@@ -587,12 +584,12 @@
             "covered": true
           },
           "testing": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "development": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "long-term": {
             "version": "7.24.8",
@@ -618,9 +615,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-22T05:50:39Z",
-            "lastUpdatedAt": "2026-12-22T05:51:07Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/50984624467",
+            "runStartedAt": "2026-12-23T05:05:38Z",
+            "lastUpdatedAt": "2026-12-23T05:05:57Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51252891662",
             "isHead": true
           }
         ]
@@ -728,7 +725,6 @@
           "7.25.1",
           "7.25",
           "7.25rc3",
-          "7.25rc2",
           "7.24.8"
         ],
         "totalKnown": 41,
@@ -739,12 +735,12 @@
             "covered": true
           },
           "testing": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "development": {
-            "version": "7.26rc2",
-            "covered": true
+            "version": "7.26rc4",
+            "covered": false
           },
           "long-term": {
             "version": "7.24.8",
@@ -1128,9 +1124,9 @@
             "headBranch": "main",
             "headSha": "3f8863249e7d944c935b3a58bcbebb1e9b307b58",
             "event": "schedule",
-            "runStartedAt": "2026-12-19T08:59:52Z",
-            "lastUpdatedAt": "2026-12-19T09:00:23Z",
-            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/50468151541",
+            "runStartedAt": "2026-12-23T09:38:12Z",
+            "lastUpdatedAt": "2026-12-23T09:38:40Z",
+            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/51299916154",
             "isHead": true
           }
         ]
@@ -4473,6 +4469,74 @@
       ]
     },
     {
+      "id": "ros-missing-channel:fat-chr:development",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "fat-chr"
+      ],
+      "summary": "fat-chr: missing development 7.26rc4 (published coverage)",
+      "detail": "The current development version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.fat-chr.ros.channels.development=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/fat-chr/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:fat-chr:testing",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "fat-chr"
+      ],
+      "summary": "fat-chr: missing testing 7.26rc4 (published coverage)",
+      "detail": "The current testing version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.fat-chr.ros.channels.testing=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/fat-chr/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:mikropkl:development",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "mikropkl"
+      ],
+      "summary": "mikropkl: missing development 7.26rc4 (tagged coverage)",
+      "detail": "The current development version is absent from this repo's tagged coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.mikropkl.ros.channels.development=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/mikropkl/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:mikropkl:testing",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "mikropkl"
+      ],
+      "summary": "mikropkl: missing testing 7.26rc4 (tagged coverage)",
+      "detail": "The current testing version is absent from this repo's tagged coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.mikropkl.ros.channels.testing=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/mikropkl/actions"
+      ]
+    },
+    {
       "id": "ros-missing-channel:mikrotik-gpl:long-term",
       "rule": "ros-missing-channel",
       "severity": "pending",
@@ -4487,6 +4551,74 @@
       ],
       "urls": [
         "https://github.com/tikoci/mikrotik-gpl/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:quickchr:development",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: missing development 7.26rc4 (tested coverage)",
+      "detail": "The current development version is absent from this repo's tested coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.quickchr.ros.channels.development=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:quickchr:testing",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: missing testing 7.26rc4 (tested coverage)",
+      "detail": "The current testing version is absent from this repo's tested coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.quickchr.ros.channels.testing=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:restraml:development",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: missing development 7.26rc4 (published coverage)",
+      "detail": "The current development version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.restraml.ros.channels.development=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/actions"
+      ]
+    },
+    {
+      "id": "ros-missing-channel:restraml:testing",
+      "rule": "ros-missing-channel",
+      "severity": "pending",
+      "category": "ros",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: missing testing 7.26rc4 (published coverage)",
+      "detail": "The current testing version is absent from this repo's published coverage list. Work to do (usually picked up by the polling workflow), not a failure. Only channels listed in rosChannels are judged.",
+      "evidence": [
+        "repos.restraml.ros.channels.testing=missing 7.26rc4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/actions"
       ]
     },
     {
