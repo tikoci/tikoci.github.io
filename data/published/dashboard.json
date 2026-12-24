@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T11:36:02.124Z",
+  "generatedAt": "2026-12-24T18:50:29.110Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4870
+    "rateLimitRemaining": 4865
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1558,12 +1558,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
+            "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
             "event": "schedule",
-            "runStartedAt": "2026-12-21T13:19:52Z",
-            "lastUpdatedAt": "2026-12-21T13:20:12Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/50809667919",
-            "isHead": false
+            "runStartedAt": "2026-12-24T12:39:33Z",
+            "lastUpdatedAt": "2026-12-24T12:39:51Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51586858156",
+            "isHead": true
           }
         ]
       },
@@ -3298,9 +3298,9 @@
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T11:40:30Z",
-            "lastUpdatedAt": "2026-12-23T11:45:26Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51323249746",
+            "runStartedAt": "2026-12-24T11:45:42Z",
+            "lastUpdatedAt": "2026-12-24T11:48:12Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51578219006",
             "isHead": true
           }
         ]
@@ -3384,7 +3384,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-23T11:45:24Z",
+            "updatedAt": "2026-12-24T11:48:09Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3573,9 +3573,9 @@
             "headBranch": "main",
             "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T13:57:26Z",
-            "lastUpdatedAt": "2026-12-23T13:57:43Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51349720664",
+            "runStartedAt": "2026-12-24T14:00:00Z",
+            "lastUpdatedAt": "2026-12-24T14:00:25Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51599927702",
             "isHead": true
           },
           {
@@ -4312,7 +4312,7 @@
         "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/51349720664"
+        "https://github.com/tikoci/app-t3code/actions/runs/51599927702"
       ]
     },
     {
@@ -4438,7 +4438,7 @@
         "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
       ],
       "urls": [
-        "https://github.com/tikoci/tzsp-sniff/actions/runs/51323249746"
+        "https://github.com/tikoci/tzsp-sniff/actions/runs/51578219006"
       ]
     },
     {
@@ -4611,24 +4611,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
-        "repos.centrs.ci.headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/50809667919"
       ]
     },
     {
