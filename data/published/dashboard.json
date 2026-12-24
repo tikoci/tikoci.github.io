@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T18:50:29.110Z",
+  "generatedAt": "2026-12-24T23:30:50.118Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4865
+    "rateLimitRemaining": 4863
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1209,8 +1209,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "headUrl": "https://github.com/tikoci/rosetta/commit/f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
+        "headSha": "ae7c1c6f821a7fa5640282d513062f012ff6eb76",
+        "headUrl": "https://github.com/tikoci/rosetta/commit/ae7c1c6f821a7fa5640282d513062f012ff6eb76",
         "workflows": [
           {
             "configured": "Test",
@@ -1219,14 +1219,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
+            "headSha": "ae7c1c6f821a7fa5640282d513062f012ff6eb76",
             "event": "push",
-            "runStartedAt": "2026-12-21T15:13:24Z",
-            "lastUpdatedAt": "2026-12-21T15:28:32Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/50831214294",
+            "runStartedAt": "2026-12-24T23:23:59Z",
+            "lastUpdatedAt": "2026-12-24T23:29:30Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/51685813562",
             "isHead": true
           },
           {
@@ -1244,7 +1244,7 @@
             "runStartedAt": "2026-12-21T15:13:26Z",
             "lastUpdatedAt": "2026-12-21T15:48:54Z",
             "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/50831221148",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "QA",
@@ -1278,7 +1278,7 @@
             "runStartedAt": "2026-12-21T18:57:12Z",
             "lastUpdatedAt": "2026-12-21T19:04:03Z",
             "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/50874870692",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1292,17 +1292,17 @@
             "bot": 1
           },
           "prs": {
-            "total": 4,
-            "owner": 4,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0,
-            "ownerReady": 4,
+            "ownerReady": 2,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 46,
+          "fetched": 44,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1310,39 +1310,13 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 281,
-            "title": "QA floors: follow the 2026-12-23 move of GPS, Modbus, Bluetooth, W60G and Wiliot into the CLI Reference",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/281",
-            "createdAt": "2026-12-23T15:25:35Z",
-            "updatedAt": "2026-12-23T15:32:42Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 280,
-            "title": "B-0028: datasets-first direction for the CLI Reference era",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/280",
-            "createdAt": "2026-12-23T15:08:43Z",
-            "updatedAt": "2026-12-23T15:15:43Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
             "number": 279,
             "title": "Store each distinct command version list once: DB 492 MB → 95 MB (schema v13)",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/pull/279",
             "createdAt": "2026-12-23T15:07:07Z",
-            "updatedAt": "2026-12-23T15:32:40Z",
+            "updatedAt": "2026-12-24T23:25:30Z",
             "isPR": true,
             "draft": false,
             "labels": [],
@@ -1446,6 +1420,34 @@
               "enhancement"
             ],
             "milestone": null
+          },
+          {
+            "number": 266,
+            "title": "Adopt tikoci house layout: AGENTS.md entry, .agents/skills, house exceptions",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/266",
+            "createdAt": "2026-12-01T22:43:33Z",
+            "updatedAt": "2026-12-24T23:26:25Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "skip-review"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 265,
+            "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/265",
+            "createdAt": "2026-12-01T22:43:03Z",
+            "updatedAt": "2026-12-01T23:09:57Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
           }
         ]
       },
@@ -1454,7 +1456,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 42,
-        "totalPRs": 4,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3339,7 +3341,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/pull/45",
             "createdAt": "2026-12-17T19:34:56Z",
-            "updatedAt": "2026-12-17T19:34:58Z",
+            "updatedAt": "2026-12-24T19:34:26Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -3368,7 +3370,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/pull/42",
             "createdAt": "2026-12-10T19:34:40Z",
-            "updatedAt": "2026-12-17T19:34:36Z",
+            "updatedAt": "2026-12-24T19:34:09Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -4388,24 +4390,6 @@
       ]
     },
     {
-      "id": "ci-default-branch-failing:rosetta:Test",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "rosetta"
-      ],
-      "summary": "rosetta: Test failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.rosetta.ci.workflows[Test].conclusion=failure",
-        "repos.rosetta.ci.workflows[Test].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c"
-      ],
-      "urls": [
-        "https://github.com/tikoci/rosetta/actions/runs/50831214294"
-      ]
-    },
-    {
       "id": "ci-default-branch-failing:tzsp-sniff:CI",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -4604,10 +4588,10 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 4 open maintainer PRs",
+      "summary": "rosetta: 2 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=4"
+        "repos.rosetta.work.counts.prs.ownerReady=2"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
@@ -4704,6 +4688,24 @@
       ]
     },
     {
+      "id": "ci-run-not-head:rosetta:Device-Map-Refresh",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: Device Map Refresh latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[Device Map Refresh].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
+        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/50874870692"
+      ]
+    },
+    {
       "id": "ci-run-not-head:rosetta:QA",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -4715,10 +4717,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
-        "repos.rosetta.ci.headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c"
+        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/46683801736"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:rosetta:Release",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: Release latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[Release].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
+        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/50831221148"
       ]
     },
     {
