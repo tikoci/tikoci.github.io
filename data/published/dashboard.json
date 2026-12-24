@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T03:22:14.576Z",
+  "generatedAt": "2026-12-24T11:36:02.124Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4872
+    "rateLimitRemaining": 4870
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -137,12 +137,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "4eb085f14851ee41236af122a0d7458fafaf5bcb",
+            "headSha": "663738105fe5b8d7e357a5c6a0a7a894f81e6640",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T11:07:44Z",
-            "lastUpdatedAt": "2026-12-23T11:09:42Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51317051278",
-            "isHead": false
+            "runStartedAt": "2026-12-24T11:08:29Z",
+            "lastUpdatedAt": "2026-12-24T11:09:53Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51572237670",
+            "isHead": true
           },
           {
             "configured": "Build: Base Schema",
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T11:14:11Z",
-            "lastUpdatedAt": "2026-12-23T11:17:10Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51318303485",
+            "runStartedAt": "2026-12-24T11:13:25Z",
+            "lastUpdatedAt": "2026-12-24T11:13:43Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51573052007",
             "isHead": true
           },
           {
@@ -611,10 +611,10 @@
             "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
-            "event": "workflow_dispatch",
-            "runStartedAt": "2026-12-23T11:14:40Z",
-            "lastUpdatedAt": "2026-12-23T11:16:42Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51318394412",
+            "event": "schedule",
+            "runStartedAt": "2026-12-24T05:12:47Z",
+            "lastUpdatedAt": "2026-12-24T05:13:21Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51515661628",
             "isHead": true
           }
         ]
@@ -796,12 +796,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "c994e218414786a7d19e52fb88263feb8cd92f02",
+            "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T11:29:59Z",
-            "lastUpdatedAt": "2026-12-23T11:30:25Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51321266659",
-            "isHead": false
+            "runStartedAt": "2026-12-24T11:30:05Z",
+            "lastUpdatedAt": "2026-12-24T11:30:21Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51575711153",
+            "isHead": true
           }
         ]
       },
@@ -1558,12 +1558,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
+            "headSha": "d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T12:31:06Z",
-            "lastUpdatedAt": "2026-12-23T13:12:17Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51332783859",
-            "isHead": true
+            "runStartedAt": "2026-12-21T13:19:52Z",
+            "lastUpdatedAt": "2026-12-21T13:20:12Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/50809667919",
+            "isHead": false
           }
         ]
       },
@@ -2004,23 +2004,71 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
+            "total": 3,
             "owner": 0,
             "external": 0,
-            "bot": 0,
+            "bot": 3,
             "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 6,
+          "fetched": 9,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 46,
+            "title": "build(deps-dev): bump the bun-root group with 6 updates",
+            "author": "dependabot[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/46",
+            "createdAt": "2026-12-24T08:23:24Z",
+            "updatedAt": "2026-12-24T08:23:30Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 45,
+            "title": "build(deps): bump the bun-client group in /client with 3 updates",
+            "author": "dependabot[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/45",
+            "createdAt": "2026-12-24T08:23:01Z",
+            "updatedAt": "2026-12-24T08:23:09Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 44,
+            "title": "build(deps): bump the bun-server group in /server with 3 updates",
+            "author": "dependabot[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/44",
+            "createdAt": "2026-12-24T08:23:00Z",
+            "updatedAt": "2026-12-24T08:23:07Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "milestone": null
+          },
           {
             "number": 38,
             "title": "corpus: forum importers double-decode entities and can introduce variable interpolation",
@@ -2108,7 +2156,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 6,
-        "totalPRs": 0,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -4566,6 +4614,24 @@
       ]
     },
     {
+      "id": "ci-run-not-head:centrs:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[QA].headSha=d9a8ff2b460fa83420d452a9417a9d8c9984db7a",
+        "repos.centrs.ci.headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/50809667919"
+      ]
+    },
+    {
       "id": "ci-run-not-head:centrs:Release",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -4617,42 +4683,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/48811884980"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=c994e218414786a7d19e52fb88263feb8cd92f02",
-        "repos.quickchr.ci.headSha=f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/actions/runs/51321266659"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:restraml:Auto-Build-New-RouterOS-Versions",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "restraml"
-      ],
-      "summary": "restraml: Auto-Build New RouterOS Versions latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.restraml.ci.workflows[Auto-Build New RouterOS Versions].headSha=4eb085f14851ee41236af122a0d7458fafaf5bcb",
-        "repos.restraml.ci.headSha=663738105fe5b8d7e357a5c6a0a7a894f81e6640"
-      ],
-      "urls": [
-        "https://github.com/tikoci/restraml/actions/runs/51317051278"
       ]
     },
     {

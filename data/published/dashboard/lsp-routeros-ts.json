@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "lsp-routeros-ts",
-  "generatedAt": "2026-12-24T03:22:14.576Z",
+  "generatedAt": "2026-12-24T11:36:02.124Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,71 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
+        "total": 3,
         "owner": 0,
         "external": 0,
-        "bot": 0,
+        "bot": 3,
         "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 6,
+      "fetched": 9,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 46,
+        "title": "build(deps-dev): bump the bun-root group with 6 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/46",
+        "createdAt": "2026-12-24T08:23:24Z",
+        "updatedAt": "2026-12-24T08:23:30Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 45,
+        "title": "build(deps): bump the bun-client group in /client with 3 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/45",
+        "createdAt": "2026-12-24T08:23:01Z",
+        "updatedAt": "2026-12-24T08:23:09Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 44,
+        "title": "build(deps): bump the bun-server group in /server with 3 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/44",
+        "createdAt": "2026-12-24T08:23:00Z",
+        "updatedAt": "2026-12-24T08:23:07Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
       {
         "number": 38,
         "title": "corpus: forum importers double-decode entities and can introduce variable interpolation",
