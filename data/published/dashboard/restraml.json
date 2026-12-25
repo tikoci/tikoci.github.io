@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-25T13:59:14.368Z",
+  "generatedAt": "2026-12-25T19:54:51.498Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -120,9 +120,9 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
+        "total": 1,
         "owner": 0,
-        "external": 0,
+        "external": 1,
         "bot": 0,
         "ownerReady": 0,
         "ownerDraft": 0,
@@ -130,13 +130,26 @@
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 16,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 133,
+        "title": "Fix native API reader dropping sentences split across chunks",
+        "author": "Paradoxicaly",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/restraml/pull/133",
+        "createdAt": "2026-12-25T19:09:53Z",
+        "updatedAt": "2026-12-25T19:14:28Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 132,
         "title": "OpenAPI enrichment lost most argument descriptions: read them from rosetta's CLI Reference data",

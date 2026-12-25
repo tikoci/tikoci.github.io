@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-25T13:59:14.368Z",
+  "generatedAt": "2026-12-25T19:54:51.498Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
-        "ownerDraft": 0,
+        "ownerReady": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
@@ -32,6 +32,19 @@
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 3,
+        "title": "Rebuild the benchmark around checked network scenarios",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/3",
+        "createdAt": "2026-12-25T19:46:07Z",
+        "updatedAt": "2026-12-25T19:46:18Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 2,
         "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",
@@ -45,19 +58,6 @@
         "labels": [
           "enhancement"
         ],
-        "milestone": null
-      },
-      {
-        "number": 1,
-        "title": "chore: cleanup pass — refresh skills snapshot (12→18), fix stale copy",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/bench-routeros-tools/pull/1",
-        "createdAt": "2026-10-19T20:09:38Z",
-        "updatedAt": "2026-10-19T20:29:45Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
         "milestone": null
       }
     ]

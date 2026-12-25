@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T13:59:14.368Z",
+  "generatedAt": "2026-12-25T19:54:51.498Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4860
+    "rateLimitRemaining": 4862
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -190,9 +190,9 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
+            "total": 1,
             "owner": 0,
-            "external": 0,
+            "external": 1,
             "bot": 0,
             "ownerReady": 0,
             "ownerDraft": 0,
@@ -200,13 +200,26 @@
           }
         },
         "page": {
-          "fetched": 15,
+          "fetched": 16,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 133,
+            "title": "Fix native API reader dropping sentences split across chunks",
+            "author": "Paradoxicaly",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/restraml/pull/133",
+            "createdAt": "2026-12-25T19:09:53Z",
+            "updatedAt": "2026-12-25T19:14:28Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 132,
             "title": "OpenAPI enrichment lost most argument descriptions: read them from rosetta's CLI Reference data",
@@ -335,32 +348,30 @@
             "draft": null,
             "labels": [],
             "milestone": null
-          },
-          {
-            "number": 112,
-            "title": "Remove nightly (ab) build support — MikroTik no longer publishes nightly builds",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/restraml/issues/112",
-            "createdAt": "2026-10-27T14:02:45Z",
-            "updatedAt": "2026-10-27T14:02:45Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
           }
         ]
       },
       "community": {
         "state": "ok",
         "openIssues": 0,
-        "openPRs": 0,
+        "openPRs": 1,
         "totalIssues": 15,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
-        "newest": []
+        "newest": [
+          {
+            "number": 133,
+            "title": "Fix native API reader dropping sentences split across chunks",
+            "author": "Paradoxicaly",
+            "url": "https://github.com/tikoci/restraml/pull/133",
+            "createdAt": "2026-12-25T19:09:53Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          }
+        ]
       }
     },
     "mikropkl": {
@@ -1209,8 +1220,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "95c9b7cba3daa7e49b2721c66763815dfb471f7c",
-        "headUrl": "https://github.com/tikoci/rosetta/commit/95c9b7cba3daa7e49b2721c66763815dfb471f7c",
+        "headSha": "57b163dd1153d81971969978e09a7d900022e579",
+        "headUrl": "https://github.com/tikoci/rosetta/commit/57b163dd1153d81971969978e09a7d900022e579",
         "workflows": [
           {
             "configured": "Test",
@@ -1222,11 +1233,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "95c9b7cba3daa7e49b2721c66763815dfb471f7c",
+            "headSha": "57b163dd1153d81971969978e09a7d900022e579",
             "event": "push",
-            "runStartedAt": "2026-12-25T11:03:53Z",
-            "lastUpdatedAt": "2026-12-25T11:09:25Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/51774847281",
+            "runStartedAt": "2026-12-25T18:46:37Z",
+            "lastUpdatedAt": "2026-12-25T18:48:08Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/51831496350",
             "isHead": true
           },
           {
@@ -1310,6 +1321,32 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 284,
+            "title": "Save a daily raw copy of MikroTik's manual on the manual-raw branch",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/284",
+            "createdAt": "2026-12-25T19:24:06Z",
+            "updatedAt": "2026-12-25T19:53:28Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 283,
+            "title": "Save raw copies of the manual and compare extractors on them (B-0028 step 2)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/283",
+            "createdAt": "2026-12-25T19:17:22Z",
+            "updatedAt": "2026-12-25T19:17:22Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 276,
             "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",
             "author": "github-actions[bot]",
@@ -1379,28 +1416,13 @@
             "milestone": null
           },
           {
-            "number": 266,
-            "title": "Adopt tikoci house layout: AGENTS.md entry, .agents/skills, house exceptions",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/266",
-            "createdAt": "2026-12-01T22:43:33Z",
-            "updatedAt": "2026-12-24T23:35:40Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [
-              "skip-review"
-            ],
-            "milestone": null
-          },
-          {
             "number": 265,
             "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/issues/265",
             "createdAt": "2026-12-01T22:43:03Z",
-            "updatedAt": "2026-12-24T23:34:00Z",
+            "updatedAt": "2026-12-25T18:45:57Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1429,21 +1451,6 @@
             "url": "https://github.com/tikoci/rosetta/issues/262",
             "createdAt": "2026-11-29T02:09:49Z",
             "updatedAt": "2026-11-29T02:09:49Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 261,
-            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/261",
-            "createdAt": "2026-11-29T02:05:47Z",
-            "updatedAt": "2026-11-29T02:05:47Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1515,8 +1522,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
-        "headUrl": "https://github.com/tikoci/centrs/commit/dad9b2569385b53b71d9a5a9edc499dc8519521d",
+        "headSha": "42eb20e0db50c74028e3975f831add9265838b0a",
+        "headUrl": "https://github.com/tikoci/centrs/commit/42eb20e0db50c74028e3975f831add9265838b0a",
         "workflows": [
           {
             "configured": "CI",
@@ -1525,14 +1532,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
+            "headSha": "42eb20e0db50c74028e3975f831add9265838b0a",
             "event": "push",
-            "runStartedAt": "2026-12-21T16:24:53Z",
-            "lastUpdatedAt": "2026-12-21T16:40:20Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/50845586213",
+            "runStartedAt": "2026-12-25T19:11:53Z",
+            "lastUpdatedAt": "2026-12-25T19:23:16Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51834528134",
             "isHead": true
           },
           {
@@ -1567,7 +1574,7 @@
             "runStartedAt": "2026-12-25T12:25:58Z",
             "lastUpdatedAt": "2026-12-25T12:26:14Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51784797102",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1575,23 +1582,23 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 28,
-            "owner": 28,
+            "total": 30,
+            "owner": 30,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 2,
-            "owner": 0,
-            "external": 1,
-            "bot": 1,
+            "total": 1,
+            "owner": 1,
+            "external": 0,
+            "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 30,
+          "fetched": 31,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1599,31 +1606,47 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 711,
-            "title": "build(deps): bump the npm group across 1 directory with 4 updates",
-            "author": "dependabot[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/centrs/pull/711",
-            "createdAt": "2026-12-25T01:33:52Z",
-            "updatedAt": "2026-12-25T01:33:53Z",
-            "isPR": true,
-            "draft": false,
+            "number": 715,
+            "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/715",
+            "createdAt": "2026-12-25T19:37:28Z",
+            "updatedAt": "2026-12-25T19:43:07Z",
+            "isPR": false,
+            "draft": null,
             "labels": [
-              "dependencies",
-              "javascript"
+              "bug",
+              "cmd-explain"
             ],
             "milestone": null
           },
           {
-            "number": 710,
-            "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
-            "author": "ali-master",
-            "authorClass": "external",
-            "url": "https://github.com/tikoci/centrs/pull/710",
-            "createdAt": "2026-12-22T13:18:18Z",
-            "updatedAt": "2026-12-22T13:21:14Z",
+            "number": 714,
+            "title": "explain: read every command and scope in a bracket, and code behind a lone CR",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/714",
+            "createdAt": "2026-12-25T19:37:27Z",
+            "updatedAt": "2026-12-25T19:37:27Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "cmd-explain"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 713,
+            "title": "fix(explain): read strings, substitutions and comments in one scan",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/713",
+            "createdAt": "2026-12-25T19:20:29Z",
+            "updatedAt": "2026-12-25T19:52:33Z",
             "isPR": true,
-            "draft": false,
+            "draft": true,
             "labels": [],
             "milestone": null
           },
@@ -1651,7 +1674,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/702",
             "createdAt": "2026-12-12T16:47:11Z",
-            "updatedAt": "2026-12-12T16:47:11Z",
+            "updatedAt": "2026-12-25T19:20:32Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1666,7 +1689,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/701",
             "createdAt": "2026-12-12T16:47:06Z",
-            "updatedAt": "2026-12-12T16:47:06Z",
+            "updatedAt": "2026-12-25T19:20:30Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1681,7 +1704,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/700",
             "createdAt": "2026-12-12T16:46:59Z",
-            "updatedAt": "2026-12-12T16:46:59Z",
+            "updatedAt": "2026-12-25T19:20:31Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1696,7 +1719,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/696",
             "createdAt": "2026-12-11T22:18:05Z",
-            "updatedAt": "2026-12-11T22:18:05Z",
+            "updatedAt": "2026-12-25T19:20:32Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1709,7 +1732,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/695",
             "createdAt": "2026-12-11T22:18:00Z",
-            "updatedAt": "2026-12-11T23:14:27Z",
+            "updatedAt": "2026-12-25T19:20:31Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1730,47 +1753,19 @@
               "cmd-explain"
             ],
             "milestone": null
-          },
-          {
-            "number": 685,
-            "title": "explain: surface sensitive RouterOS arguments from the manual and inspect signals (parked: Auth and secrets)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/685",
-            "createdAt": "2026-11-30T16:09:16Z",
-            "updatedAt": "2026-11-30T16:09:16Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "needs-decision",
-              "hardening",
-              "cmd-explain"
-            ],
-            "milestone": null
           }
         ]
       },
       "community": {
         "state": "ok",
         "openIssues": 0,
-        "openPRs": 1,
-        "totalIssues": 28,
-        "totalPRs": 2,
+        "openPRs": 0,
+        "totalIssues": 30,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
-        "newest": [
-          {
-            "number": 710,
-            "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
-            "author": "ali-master",
-            "url": "https://github.com/tikoci/centrs/pull/710",
-            "createdAt": "2026-12-22T13:18:18Z",
-            "isPR": true,
-            "labels": [],
-            "milestone": null
-          }
-        ]
+        "newest": []
       },
       "npm": {
         "package": "@tikoci/centrs",
@@ -3057,8 +3052,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
-            "ownerDraft": 0,
+            "ownerReady": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
@@ -3070,6 +3065,19 @@
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 3,
+            "title": "Rebuild the benchmark around checked network scenarios",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/pull/3",
+            "createdAt": "2026-12-25T19:46:07Z",
+            "updatedAt": "2026-12-25T19:46:18Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 2,
             "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",
@@ -3083,19 +3091,6 @@
             "labels": [
               "enhancement"
             ],
-            "milestone": null
-          },
-          {
-            "number": 1,
-            "title": "chore: cleanup pass — refresh skills snapshot (12→18), fix stale copy",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/bench-routeros-tools/pull/1",
-            "createdAt": "2026-10-19T20:09:38Z",
-            "updatedAt": "2026-10-19T20:29:45Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
             "milestone": null
           }
         ]
@@ -4320,24 +4315,6 @@
       ]
     },
     {
-      "id": "ci-default-branch-failing:centrs:CI",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: CI failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.centrs.ci.workflows[CI].conclusion=failure",
-        "repos.centrs.ci.workflows[CI].headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/50845586213"
-      ]
-    },
-    {
       "id": "ci-default-branch-failing:mikropkl:CHR-Packages",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -4532,40 +4509,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:bench-routeros-tools",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "bench-routeros-tools"
-      ],
-      "summary": "bench-routeros-tools: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.bench-routeros-tools.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/bench-routeros-tools/pulls"
-      ]
-    },
-    {
-      "id": "work-external-prs:centrs",
-      "rule": "work-external-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: 1 open external PR",
-      "detail": "External pull requests await maintainer review. Review queue depth, not an alert.",
-      "evidence": [
-        "repos.centrs.work.counts.prs.external=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/pulls"
-      ]
-    },
-    {
       "id": "work-maintainer-prs:m2ir",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4580,6 +4523,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/m2ir/pulls"
+      ]
+    },
+    {
+      "id": "work-external-prs:restraml",
+      "rule": "work-external-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: 1 open external PR",
+      "detail": "External pull requests await maintainer review. Review queue depth, not an alert.",
+      "evidence": [
+        "repos.restraml.work.counts.prs.external=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/pulls"
       ]
     },
     {
@@ -4600,6 +4560,24 @@
       ]
     },
     {
+      "id": "ci-run-not-head:centrs:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[QA].headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d",
+        "repos.centrs.ci.headSha=42eb20e0db50c74028e3975f831add9265838b0a"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/51784797102"
+      ]
+    },
+    {
       "id": "ci-run-not-head:centrs:Release",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -4611,7 +4589,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[Release].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
-        "repos.centrs.ci.headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d"
+        "repos.centrs.ci.headSha=42eb20e0db50c74028e3975f831add9265838b0a"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/49175562781"
@@ -4701,7 +4679,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Device Map Refresh].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
+        "repos.rosetta.ci.headSha=57b163dd1153d81971969978e09a7d900022e579"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50874870692"
@@ -4719,7 +4697,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
-        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
+        "repos.rosetta.ci.headSha=57b163dd1153d81971969978e09a7d900022e579"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/46683801736"
@@ -4737,7 +4715,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Release].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
+        "repos.rosetta.ci.headSha=57b163dd1153d81971969978e09a7d900022e579"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50831221148"

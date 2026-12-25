@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-25T13:59:14.368Z",
+  "generatedAt": "2026-12-25T19:54:51.498Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,23 +9,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 28,
-        "owner": 28,
+        "total": 30,
+        "owner": 30,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 0,
-        "external": 1,
-        "bot": 1,
+        "total": 1,
+        "owner": 1,
+        "external": 0,
+        "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 30,
+      "fetched": 31,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,31 +33,47 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 711,
-        "title": "build(deps): bump the npm group across 1 directory with 4 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/centrs/pull/711",
-        "createdAt": "2026-12-25T01:33:52Z",
-        "updatedAt": "2026-12-25T01:33:53Z",
-        "isPR": true,
-        "draft": false,
+        "number": 715,
+        "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/715",
+        "createdAt": "2026-12-25T19:37:28Z",
+        "updatedAt": "2026-12-25T19:43:07Z",
+        "isPR": false,
+        "draft": null,
         "labels": [
-          "dependencies",
-          "javascript"
+          "bug",
+          "cmd-explain"
         ],
         "milestone": null
       },
       {
-        "number": 710,
-        "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
-        "author": "ali-master",
-        "authorClass": "external",
-        "url": "https://github.com/tikoci/centrs/pull/710",
-        "createdAt": "2026-12-22T13:18:18Z",
-        "updatedAt": "2026-12-22T13:21:14Z",
+        "number": 714,
+        "title": "explain: read every command and scope in a bracket, and code behind a lone CR",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/714",
+        "createdAt": "2026-12-25T19:37:27Z",
+        "updatedAt": "2026-12-25T19:37:27Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "cmd-explain"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 713,
+        "title": "fix(explain): read strings, substitutions and comments in one scan",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/713",
+        "createdAt": "2026-12-25T19:20:29Z",
+        "updatedAt": "2026-12-25T19:52:33Z",
         "isPR": true,
-        "draft": false,
+        "draft": true,
         "labels": [],
         "milestone": null
       },
@@ -85,7 +101,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/702",
         "createdAt": "2026-12-12T16:47:11Z",
-        "updatedAt": "2026-12-12T16:47:11Z",
+        "updatedAt": "2026-12-25T19:20:32Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -100,7 +116,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/701",
         "createdAt": "2026-12-12T16:47:06Z",
-        "updatedAt": "2026-12-12T16:47:06Z",
+        "updatedAt": "2026-12-25T19:20:30Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -115,7 +131,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/700",
         "createdAt": "2026-12-12T16:46:59Z",
-        "updatedAt": "2026-12-12T16:46:59Z",
+        "updatedAt": "2026-12-25T19:20:31Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -130,7 +146,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/696",
         "createdAt": "2026-12-11T22:18:05Z",
-        "updatedAt": "2026-12-11T22:18:05Z",
+        "updatedAt": "2026-12-25T19:20:32Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -143,7 +159,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/695",
         "createdAt": "2026-12-11T22:18:00Z",
-        "updatedAt": "2026-12-11T23:14:27Z",
+        "updatedAt": "2026-12-25T19:20:31Z",
         "isPR": false,
         "draft": null,
         "labels": [],
