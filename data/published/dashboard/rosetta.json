@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-25T06:13:46.489Z",
+  "generatedAt": "2026-12-25T13:59:14.368Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,85 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 42,
-        "owner": 41,
+        "total": 40,
+        "owner": 39,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 3,
-        "owner": 3,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 3,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 45,
+      "fetched": 41,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 282,
-        "title": "Explain: name an unrecognized verb; version check: keep the x86-only caveat",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/282",
-        "createdAt": "2026-12-24T23:45:06Z",
-        "updatedAt": "2026-12-25T00:09:30Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 279,
-        "title": "Store each distinct command version list once: DB 492 MB → 95 MB (schema v13)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/279",
-        "createdAt": "2026-12-23T15:07:07Z",
-        "updatedAt": "2026-12-24T23:25:30Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 278,
-        "title": "command_version_check: a path with no version data loses the x86-only caveat",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/278",
-        "createdAt": "2026-12-22T17:42:11Z",
-        "updatedAt": "2026-12-24T23:45:07Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 277,
-        "title": "explain_command: an unrecognised verb swallows the next argument into the menu path",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/277",
-        "createdAt": "2026-12-22T17:42:10Z",
-        "updatedAt": "2026-12-24T23:45:07Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug"
-        ],
-        "milestone": null
-      },
       {
         "number": 276,
         "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",

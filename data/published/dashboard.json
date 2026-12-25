@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T06:13:46.489Z",
+  "generatedAt": "2026-12-25T13:59:14.368Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4867
+    "rateLimitRemaining": 4860
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -139,9 +139,9 @@
             "headBranch": "main",
             "headSha": "663738105fe5b8d7e357a5c6a0a7a894f81e6640",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T11:08:29Z",
-            "lastUpdatedAt": "2026-12-24T11:09:53Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51572237670",
+            "runStartedAt": "2026-12-25T11:17:43Z",
+            "lastUpdatedAt": "2026-12-25T11:19:21Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51776598073",
             "isHead": true
           },
           {
@@ -432,9 +432,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T11:13:25Z",
-            "lastUpdatedAt": "2026-12-24T11:13:43Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51573052007",
+            "runStartedAt": "2026-12-25T11:22:11Z",
+            "lastUpdatedAt": "2026-12-25T11:22:46Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51777149129",
             "isHead": true
           },
           {
@@ -798,9 +798,9 @@
             "headBranch": "main",
             "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T11:30:05Z",
-            "lastUpdatedAt": "2026-12-24T11:30:21Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51575711153",
+            "runStartedAt": "2026-12-25T11:33:13Z",
+            "lastUpdatedAt": "2026-12-25T11:33:28Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51778483436",
             "isHead": true
           }
         ]
@@ -1209,8 +1209,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "ae7c1c6f821a7fa5640282d513062f012ff6eb76",
-        "headUrl": "https://github.com/tikoci/rosetta/commit/ae7c1c6f821a7fa5640282d513062f012ff6eb76",
+        "headSha": "95c9b7cba3daa7e49b2721c66763815dfb471f7c",
+        "headUrl": "https://github.com/tikoci/rosetta/commit/95c9b7cba3daa7e49b2721c66763815dfb471f7c",
         "workflows": [
           {
             "configured": "Test",
@@ -1222,11 +1222,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "ae7c1c6f821a7fa5640282d513062f012ff6eb76",
+            "headSha": "95c9b7cba3daa7e49b2721c66763815dfb471f7c",
             "event": "push",
-            "runStartedAt": "2026-12-24T23:23:59Z",
-            "lastUpdatedAt": "2026-12-24T23:29:30Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/51685813562",
+            "runStartedAt": "2026-12-25T11:03:53Z",
+            "lastUpdatedAt": "2026-12-25T11:09:25Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/51774847281",
             "isHead": true
           },
           {
@@ -1286,85 +1286,29 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 42,
-            "owner": 41,
+            "total": 40,
+            "owner": 39,
             "external": 0,
             "bot": 1
           },
           "prs": {
-            "total": 3,
-            "owner": 3,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 3,
+            "ownerReady": 1,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 45,
+          "fetched": 41,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 282,
-            "title": "Explain: name an unrecognized verb; version check: keep the x86-only caveat",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/282",
-            "createdAt": "2026-12-24T23:45:06Z",
-            "updatedAt": "2026-12-25T00:09:30Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 279,
-            "title": "Store each distinct command version list once: DB 492 MB → 95 MB (schema v13)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/279",
-            "createdAt": "2026-12-23T15:07:07Z",
-            "updatedAt": "2026-12-24T23:25:30Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 278,
-            "title": "command_version_check: a path with no version data loses the x86-only caveat",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/278",
-            "createdAt": "2026-12-22T17:42:11Z",
-            "updatedAt": "2026-12-24T23:45:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 277,
-            "title": "explain_command: an unrecognised verb swallows the next argument into the menu path",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/277",
-            "createdAt": "2026-12-22T17:42:10Z",
-            "updatedAt": "2026-12-24T23:45:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug"
-            ],
-            "milestone": null
-          },
           {
             "number": 276,
             "title": "Scheduled device-map refresh: committed artifacts drifted from live sources",
@@ -1448,6 +1392,64 @@
               "skip-review"
             ],
             "milestone": null
+          },
+          {
+            "number": 265,
+            "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/265",
+            "createdAt": "2026-12-01T22:43:03Z",
+            "updatedAt": "2026-12-24T23:34:00Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 263,
+            "title": "Extract 'List of menus with sensitive parameters' per manual tree and surface sensitive in lookup/explain",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/263",
+            "createdAt": "2026-11-30T16:09:01Z",
+            "updatedAt": "2026-11-30T16:09:24Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 262,
+            "title": "Migrate MCP server to SDK v2 (@modelcontextprotocol/server) and serve protocol 2026-07-28",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/262",
+            "createdAt": "2026-11-29T02:09:49Z",
+            "updatedAt": "2026-11-29T02:09:49Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 261,
+            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/261",
+            "createdAt": "2026-11-29T02:05:47Z",
+            "updatedAt": "2026-11-29T02:05:47Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1455,8 +1457,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 42,
-        "totalPRs": 3,
+        "totalIssues": 40,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1562,9 +1564,9 @@
             "headBranch": "main",
             "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T12:39:33Z",
-            "lastUpdatedAt": "2026-12-24T12:39:51Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51586858156",
+            "runStartedAt": "2026-12-25T12:25:58Z",
+            "lastUpdatedAt": "2026-12-25T12:26:14Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51784797102",
             "isHead": true
           }
         ]
@@ -3300,9 +3302,9 @@
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T11:45:42Z",
-            "lastUpdatedAt": "2026-12-24T11:48:12Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51578219006",
+            "runStartedAt": "2026-12-25T11:40:11Z",
+            "lastUpdatedAt": "2026-12-25T11:42:44Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51779308689",
             "isHead": true
           }
         ]
@@ -3386,7 +3388,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-24T11:48:09Z",
+            "updatedAt": "2026-12-25T11:42:42Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3575,9 +3577,9 @@
             "headBranch": "main",
             "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T14:00:00Z",
-            "lastUpdatedAt": "2026-12-24T14:00:25Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51599927702",
+            "runStartedAt": "2026-12-25T13:58:01Z",
+            "lastUpdatedAt": "2026-12-25T13:58:14Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51795967915",
             "isHead": true
           },
           {
@@ -4314,7 +4316,7 @@
         "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/51599927702"
+        "https://github.com/tikoci/app-t3code/actions/runs/51795967915"
       ]
     },
     {
@@ -4422,7 +4424,7 @@
         "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
       ],
       "urls": [
-        "https://github.com/tikoci/tzsp-sniff/actions/runs/51578219006"
+        "https://github.com/tikoci/tzsp-sniff/actions/runs/51779308689"
       ]
     },
     {
@@ -4588,10 +4590,10 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 3 open maintainer PRs",
+      "summary": "rosetta: 1 open maintainer PR",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=3"
+        "repos.rosetta.work.counts.prs.ownerReady=1"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
@@ -4699,7 +4701,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Device Map Refresh].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
+        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50874870692"
@@ -4717,7 +4719,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
-        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
+        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/46683801736"
@@ -4735,7 +4737,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Release].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=ae7c1c6f821a7fa5640282d513062f012ff6eb76"
+        "repos.rosetta.ci.headSha=95c9b7cba3daa7e49b2721c66763815dfb471f7c"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50831221148"
