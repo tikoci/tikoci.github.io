@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-24T23:30:50.118Z",
+  "generatedAt": "2026-12-25T06:13:46.489Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,6 +33,22 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 711,
+        "title": "build(deps): bump the npm group across 1 directory with 4 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/centrs/pull/711",
+        "createdAt": "2026-12-25T01:33:52Z",
+        "updatedAt": "2026-12-25T01:33:53Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
+      {
         "number": 710,
         "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
         "author": "ali-master",
@@ -43,22 +59,6 @@
         "isPR": true,
         "draft": false,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 709,
-        "title": "build(deps): bump the npm group across 1 directory with 3 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/centrs/pull/709",
-        "createdAt": "2026-12-21T16:27:19Z",
-        "updatedAt": "2026-12-21T16:27:20Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
         "milestone": null
       },
       {

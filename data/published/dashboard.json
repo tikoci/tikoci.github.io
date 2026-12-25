@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T23:30:50.118Z",
+  "generatedAt": "2026-12-25T06:13:46.489Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4863
+    "rateLimitRemaining": 4867
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -612,9 +612,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-24T05:12:47Z",
-            "lastUpdatedAt": "2026-12-24T05:13:21Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51515661628",
+            "runStartedAt": "2026-12-25T04:57:19Z",
+            "lastUpdatedAt": "2026-12-25T04:57:40Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51728135017",
             "isHead": true
           }
         ]
@@ -1292,23 +1292,36 @@
             "bot": 1
           },
           "prs": {
-            "total": 2,
-            "owner": 2,
+            "total": 3,
+            "owner": 3,
             "external": 0,
             "bot": 0,
-            "ownerReady": 2,
+            "ownerReady": 3,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 44,
+          "fetched": 45,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 282,
+            "title": "Explain: name an unrecognized verb; version check: keep the x86-only caveat",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/282",
+            "createdAt": "2026-12-24T23:45:06Z",
+            "updatedAt": "2026-12-25T00:09:30Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 279,
             "title": "Store each distinct command version list once: DB 492 MB → 95 MB (schema v13)",
@@ -1329,7 +1342,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/issues/278",
             "createdAt": "2026-12-22T17:42:11Z",
-            "updatedAt": "2026-12-22T17:42:11Z",
+            "updatedAt": "2026-12-24T23:45:07Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1344,7 +1357,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/issues/277",
             "createdAt": "2026-12-22T17:42:10Z",
-            "updatedAt": "2026-12-22T17:42:10Z",
+            "updatedAt": "2026-12-24T23:45:07Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1428,25 +1441,12 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/pull/266",
             "createdAt": "2026-12-01T22:43:33Z",
-            "updatedAt": "2026-12-24T23:26:25Z",
+            "updatedAt": "2026-12-24T23:35:40Z",
             "isPR": true,
             "draft": false,
             "labels": [
               "skip-review"
             ],
-            "milestone": null
-          },
-          {
-            "number": 265,
-            "title": "Close the gaps to tikoci house rules as work touches them (toolchain/CI Bun pin, SHA-pinned actions, release flow, TIKOCI_HOME, strict tsc, release DB journal mode)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/265",
-            "createdAt": "2026-12-01T22:43:03Z",
-            "updatedAt": "2026-12-01T23:09:57Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
             "milestone": null
           }
         ]
@@ -1456,7 +1456,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 42,
-        "totalPRs": 2,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1597,6 +1597,22 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 711,
+            "title": "build(deps): bump the npm group across 1 directory with 4 updates",
+            "author": "dependabot[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/centrs/pull/711",
+            "createdAt": "2026-12-25T01:33:52Z",
+            "updatedAt": "2026-12-25T01:33:53Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "milestone": null
+          },
+          {
             "number": 710,
             "title": "fix(protocols): preserve ArrayBuffer type for binary REST bodies",
             "author": "ali-master",
@@ -1607,22 +1623,6 @@
             "isPR": true,
             "draft": false,
             "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 709,
-            "title": "build(deps): bump the npm group across 1 directory with 3 updates",
-            "author": "dependabot[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/centrs/pull/709",
-            "createdAt": "2026-12-21T16:27:19Z",
-            "updatedAt": "2026-12-21T16:27:20Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [
-              "dependencies",
-              "javascript"
-            ],
             "milestone": null
           },
           {
@@ -4588,10 +4588,10 @@
       "repos": [
         "rosetta"
       ],
-      "summary": "rosetta: 2 open maintainer PRs",
+      "summary": "rosetta: 3 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=2"
+        "repos.rosetta.work.counts.prs.ownerReady=3"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/pulls"
