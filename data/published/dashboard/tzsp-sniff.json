@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "tzsp-sniff",
-  "generatedAt": "2026-12-26T06:01:53.007Z",
+  "generatedAt": "2026-12-26T13:16:34.792Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -84,7 +84,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
         "createdAt": "2026-12-08T15:45:45Z",
-        "updatedAt": "2026-12-25T11:42:42Z",
+        "updatedAt": "2026-12-26T11:11:06Z",
         "isPR": false,
         "draft": null,
         "labels": [],

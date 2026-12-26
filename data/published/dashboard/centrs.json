@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-26T06:01:53.007Z",
+  "generatedAt": "2026-12-26T13:16:34.792Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,9 +15,9 @@
         "bot": 0
       },
       "prs": {
-        "total": 2,
+        "total": 6,
         "owner": 2,
-        "external": 0,
+        "external": 4,
         "bot": 0,
         "ownerReady": 1,
         "ownerDraft": 1,
@@ -25,13 +25,65 @@
       }
     },
     "page": {
-      "fetched": 33,
+      "fetched": 37,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 721,
+        "title": "fix(cli): send devices, settings and discover text notes to stderr",
+        "author": "ali-master",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/centrs/pull/721",
+        "createdAt": "2026-12-26T13:15:58Z",
+        "updatedAt": "2026-12-26T13:16:04Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 720,
+        "title": "test(cdb): run encrypted fixture checks on clean checkouts",
+        "author": "ali-master",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/centrs/pull/720",
+        "createdAt": "2026-12-26T13:14:22Z",
+        "updatedAt": "2026-12-26T13:14:29Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 719,
+        "title": "fix(explain): report bracket spans in UTF-8 bytes after Unicode and BOMs",
+        "author": "ali-master",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/centrs/pull/719",
+        "createdAt": "2026-12-26T13:12:23Z",
+        "updatedAt": "2026-12-26T13:12:29Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 718,
+        "title": "fix(settings): finish and sync the temporary file before replacing settings",
+        "author": "ali-master",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/centrs/pull/718",
+        "createdAt": "2026-12-26T13:07:19Z",
+        "updatedAt": "2026-12-26T13:07:26Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 717,
         "title": "REST and SSH dial the WinBox port saved in a CDB target",

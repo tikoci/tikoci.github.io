@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T06:01:53.007Z",
+  "generatedAt": "2026-12-26T13:16:34.792Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4868
+    "rateLimitRemaining": 4865
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -139,9 +139,9 @@
             "headBranch": "main",
             "headSha": "663738105fe5b8d7e357a5c6a0a7a894f81e6640",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T11:17:43Z",
-            "lastUpdatedAt": "2026-12-25T11:19:21Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51776598073",
+            "runStartedAt": "2026-12-26T10:47:18Z",
+            "lastUpdatedAt": "2026-12-26T10:48:42Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/51936757508",
             "isHead": true
           },
           {
@@ -443,9 +443,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T11:22:11Z",
-            "lastUpdatedAt": "2026-12-25T11:22:46Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51777149129",
+            "runStartedAt": "2026-12-26T10:50:32Z",
+            "lastUpdatedAt": "2026-12-26T10:50:55Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/51937098342",
             "isHead": true
           },
           {
@@ -809,9 +809,9 @@
             "headBranch": "main",
             "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T11:33:13Z",
-            "lastUpdatedAt": "2026-12-25T11:33:28Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51778483436",
+            "runStartedAt": "2026-12-26T10:59:22Z",
+            "lastUpdatedAt": "2026-12-26T10:59:37Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51938006744",
             "isHead": true
           }
         ]
@@ -1133,9 +1133,9 @@
             "headBranch": "main",
             "headSha": "3f8863249e7d944c935b3a58bcbebb1e9b307b58",
             "event": "schedule",
-            "runStartedAt": "2026-12-23T09:38:12Z",
-            "lastUpdatedAt": "2026-12-23T09:38:40Z",
-            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/51299916154",
+            "runStartedAt": "2026-12-26T09:39:04Z",
+            "lastUpdatedAt": "2026-12-26T09:39:32Z",
+            "lastUrl": "https://github.com/tikoci/mikrotik-gpl/actions/runs/51929400807",
             "isHead": true
           }
         ]
@@ -1571,12 +1571,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "dad9b2569385b53b71d9a5a9edc499dc8519521d",
+            "headSha": "42eb20e0db50c74028e3975f831add9265838b0a",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T12:25:58Z",
-            "lastUpdatedAt": "2026-12-25T12:26:14Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51784797102",
-            "isHead": false
+            "runStartedAt": "2026-12-26T11:48:32Z",
+            "lastUpdatedAt": "2026-12-26T12:27:10Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/51943356818",
+            "isHead": true
           }
         ]
       },
@@ -1590,9 +1590,9 @@
             "bot": 0
           },
           "prs": {
-            "total": 2,
+            "total": 6,
             "owner": 2,
-            "external": 0,
+            "external": 4,
             "bot": 0,
             "ownerReady": 1,
             "ownerDraft": 1,
@@ -1600,13 +1600,65 @@
           }
         },
         "page": {
-          "fetched": 33,
+          "fetched": 37,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 721,
+            "title": "fix(cli): send devices, settings and discover text notes to stderr",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/721",
+            "createdAt": "2026-12-26T13:15:58Z",
+            "updatedAt": "2026-12-26T13:16:04Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 720,
+            "title": "test(cdb): run encrypted fixture checks on clean checkouts",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/720",
+            "createdAt": "2026-12-26T13:14:22Z",
+            "updatedAt": "2026-12-26T13:14:29Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 719,
+            "title": "fix(explain): report bracket spans in UTF-8 bytes after Unicode and BOMs",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/719",
+            "createdAt": "2026-12-26T13:12:23Z",
+            "updatedAt": "2026-12-26T13:12:29Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 718,
+            "title": "fix(settings): finish and sync the temporary file before replacing settings",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/718",
+            "createdAt": "2026-12-26T13:07:19Z",
+            "updatedAt": "2026-12-26T13:07:26Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 717,
             "title": "REST and SSH dial the WinBox port saved in a CDB target",
@@ -1694,77 +1746,60 @@
               "cmd-settings"
             ],
             "milestone": null
-          },
-          {
-            "number": 702,
-            "title": "explain: whole-bracket dedupe re-masks nested scope bodies (cost grows with depth)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/702",
-            "createdAt": "2026-12-12T16:47:11Z",
-            "updatedAt": "2026-12-26T03:43:18Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 701,
-            "title": "explain: a `]` in a leading comment closes `$[…]` early and hides a write",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/701",
-            "createdAt": "2026-12-12T16:47:06Z",
-            "updatedAt": "2026-12-26T03:43:17Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 700,
-            "title": "explain: `[/ip/address/print;]` warns \"no leading path token\" (regression from #680)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/700",
-            "createdAt": "2026-12-12T16:46:59Z",
-            "updatedAt": "2026-12-26T03:43:17Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 696,
-            "title": "explain: sequential `$[…]` substitutions in one string take quadratic time",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/696",
-            "createdAt": "2026-12-11T22:18:05Z",
-            "updatedAt": "2026-12-26T03:43:17Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
           }
         ]
       },
       "community": {
         "state": "ok",
         "openIssues": 0,
-        "openPRs": 0,
+        "openPRs": 4,
         "totalIssues": 31,
-        "totalPRs": 2,
+        "totalPRs": 6,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
-        "newest": []
+        "newest": [
+          {
+            "number": 721,
+            "title": "fix(cli): send devices, settings and discover text notes to stderr",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/721",
+            "createdAt": "2026-12-26T13:15:58Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 720,
+            "title": "test(cdb): run encrypted fixture checks on clean checkouts",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/720",
+            "createdAt": "2026-12-26T13:14:22Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 719,
+            "title": "fix(explain): report bracket spans in UTF-8 bytes after Unicode and BOMs",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/719",
+            "createdAt": "2026-12-26T13:12:23Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 718,
+            "title": "fix(settings): finish and sync the temporary file before replacing settings",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/718",
+            "createdAt": "2026-12-26T13:07:19Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          }
+        ]
       },
       "npm": {
         "package": "@tikoci/centrs",
@@ -3307,14 +3342,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T11:40:11Z",
-            "lastUpdatedAt": "2026-12-25T11:42:44Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51779308689",
+            "runStartedAt": "2026-12-26T11:08:29Z",
+            "lastUpdatedAt": "2026-12-26T11:11:07Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/51939031194",
             "isHead": true
           }
         ]
@@ -3398,7 +3433,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-25T11:42:42Z",
+            "updatedAt": "2026-12-26T11:11:06Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -4402,24 +4437,6 @@
       ]
     },
     {
-      "id": "ci-default-branch-failing:tzsp-sniff:Nightly",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "tzsp-sniff"
-      ],
-      "summary": "tzsp-sniff: Nightly failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.tzsp-sniff.ci.workflows[Nightly].conclusion=failure",
-        "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
-      ],
-      "urls": [
-        "https://github.com/tikoci/tzsp-sniff/actions/runs/51779308689"
-      ]
-    },
-    {
       "id": "ci-no-default-runs:make.d:build-yaml",
       "rule": "ci-no-default-runs",
       "severity": "gap",
@@ -4541,6 +4558,23 @@
       ]
     },
     {
+      "id": "work-external-prs:centrs",
+      "rule": "work-external-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 4 open external PRs",
+      "detail": "External pull requests await maintainer review. Review queue depth, not an alert.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.external=4"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
+      ]
+    },
+    {
       "id": "work-maintainer-prs:centrs",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4589,24 +4623,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=dad9b2569385b53b71d9a5a9edc499dc8519521d",
-        "repos.centrs.ci.headSha=42eb20e0db50c74028e3975f831add9265838b0a"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/51784797102"
       ]
     },
     {
