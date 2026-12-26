@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T13:16:34.792Z",
+  "generatedAt": "2026-12-26T18:12:56.077Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4865
+    "rateLimitRemaining": 4867
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1590,17 +1590,17 @@
             "bot": 0
           },
           "prs": {
-            "total": 6,
+            "total": 18,
             "owner": 2,
-            "external": 4,
+            "external": 16,
             "bot": 0,
-            "ownerReady": 1,
-            "ownerDraft": 1,
+            "ownerReady": 2,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 37,
+          "fetched": 49,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1608,143 +1608,133 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 721,
-            "title": "fix(cli): send devices, settings and discover text notes to stderr",
+            "number": 733,
+            "title": "fix(native-api): explain missing validation and script support on RouterOS 6",
             "author": "ali-master",
             "authorClass": "external",
-            "url": "https://github.com/tikoci/centrs/pull/721",
-            "createdAt": "2026-12-26T13:15:58Z",
-            "updatedAt": "2026-12-26T13:16:04Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 720,
-            "title": "test(cdb): run encrypted fixture checks on clean checkouts",
-            "author": "ali-master",
-            "authorClass": "external",
-            "url": "https://github.com/tikoci/centrs/pull/720",
-            "createdAt": "2026-12-26T13:14:22Z",
-            "updatedAt": "2026-12-26T13:14:29Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 719,
-            "title": "fix(explain): report bracket spans in UTF-8 bytes after Unicode and BOMs",
-            "author": "ali-master",
-            "authorClass": "external",
-            "url": "https://github.com/tikoci/centrs/pull/719",
-            "createdAt": "2026-12-26T13:12:23Z",
-            "updatedAt": "2026-12-26T13:12:29Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 718,
-            "title": "fix(settings): finish and sync the temporary file before replacing settings",
-            "author": "ali-master",
-            "authorClass": "external",
-            "url": "https://github.com/tikoci/centrs/pull/718",
-            "createdAt": "2026-12-26T13:07:19Z",
-            "updatedAt": "2026-12-26T13:07:26Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 717,
-            "title": "REST and SSH dial the WinBox port saved in a CDB target",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/717",
-            "createdAt": "2026-12-25T21:54:33Z",
-            "updatedAt": "2026-12-25T21:54:33Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 716,
-            "title": "feat: native-api by default with rest-api as fallback",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/716",
-            "createdAt": "2026-12-25T20:22:17Z",
-            "updatedAt": "2026-12-25T21:54:56Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 715,
-            "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/715",
-            "createdAt": "2026-12-25T19:37:28Z",
-            "updatedAt": "2026-12-25T19:43:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-explain"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 714,
-            "title": "explain: read every command and scope in a bracket, and code behind a lone CR",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/714",
-            "createdAt": "2026-12-25T19:37:27Z",
-            "updatedAt": "2026-12-25T20:43:23Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-explain"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 713,
-            "title": "fix(explain): read strings, substitutions and comments in one scan",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/713",
-            "createdAt": "2026-12-25T19:20:29Z",
-            "updatedAt": "2026-12-26T03:59:33Z",
+            "url": "https://github.com/tikoci/centrs/pull/733",
+            "createdAt": "2026-12-26T13:48:51Z",
+            "updatedAt": "2026-12-26T14:31:38Z",
             "isPR": true,
             "draft": false,
             "labels": [],
             "milestone": null
           },
           {
-            "number": 704,
-            "title": "settings: a short write can replace the settings file with a truncated copy",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/704",
-            "createdAt": "2026-12-13T01:20:02Z",
-            "updatedAt": "2026-12-13T01:20:02Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "hardening",
-              "cmd-settings"
-            ],
+            "number": 732,
+            "title": "fix(mac-telnet): quit the RouterOS pager before returning a typed error",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/732",
+            "createdAt": "2026-12-26T13:47:18Z",
+            "updatedAt": "2026-12-26T14:31:37Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 731,
+            "title": "test(native-api): compare parsed replies with RouterOS JSON on 7.26beta7+",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/731",
+            "createdAt": "2026-12-26T13:46:06Z",
+            "updatedAt": "2026-12-26T14:31:36Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 730,
+            "title": "fix(btest): back off silent UDP peers and verify both directions on CHR",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/730",
+            "createdAt": "2026-12-26T13:40:21Z",
+            "updatedAt": "2026-12-26T14:31:34Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 729,
+            "title": "fix(btest): batch UDP datagrams at sub-millisecond feedback intervals",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/729",
+            "createdAt": "2026-12-26T13:39:06Z",
+            "updatedAt": "2026-12-26T14:31:31Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 728,
+            "title": "fix(btest): report unsupported parallel TCP sessions on the server",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/728",
+            "createdAt": "2026-12-26T13:26:08Z",
+            "updatedAt": "2026-12-26T14:31:30Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 727,
+            "title": "feat(btest): accept tx and rx as CLI direction aliases",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/727",
+            "createdAt": "2026-12-26T13:24:31Z",
+            "updatedAt": "2026-12-26T14:31:26Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 726,
+            "title": "feat(settings): resolve per-service ports from the environment and centrs.env",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/726",
+            "createdAt": "2026-12-26T13:24:31Z",
+            "updatedAt": "2026-12-26T14:31:23Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 725,
+            "title": "fix(resolver): ignore the saved WinBox port for REST and SSH",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/725",
+            "createdAt": "2026-12-26T13:23:27Z",
+            "updatedAt": "2026-12-26T14:31:22Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 724,
+            "title": "feat(resolver): suggest a service key when a legacy CDB port wins",
+            "author": "ali-master",
+            "authorClass": "external",
+            "url": "https://github.com/tikoci/centrs/pull/724",
+            "createdAt": "2026-12-26T13:22:03Z",
+            "updatedAt": "2026-12-26T14:31:20Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
             "milestone": null
           }
         ]
@@ -1752,49 +1742,59 @@
       "community": {
         "state": "ok",
         "openIssues": 0,
-        "openPRs": 4,
+        "openPRs": 16,
         "totalIssues": 31,
-        "totalPRs": 6,
+        "totalPRs": 18,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
         "newest": [
           {
-            "number": 721,
-            "title": "fix(cli): send devices, settings and discover text notes to stderr",
+            "number": 733,
+            "title": "fix(native-api): explain missing validation and script support on RouterOS 6",
             "author": "ali-master",
-            "url": "https://github.com/tikoci/centrs/pull/721",
-            "createdAt": "2026-12-26T13:15:58Z",
+            "url": "https://github.com/tikoci/centrs/pull/733",
+            "createdAt": "2026-12-26T13:48:51Z",
             "isPR": true,
             "labels": [],
             "milestone": null
           },
           {
-            "number": 720,
-            "title": "test(cdb): run encrypted fixture checks on clean checkouts",
+            "number": 732,
+            "title": "fix(mac-telnet): quit the RouterOS pager before returning a typed error",
             "author": "ali-master",
-            "url": "https://github.com/tikoci/centrs/pull/720",
-            "createdAt": "2026-12-26T13:14:22Z",
+            "url": "https://github.com/tikoci/centrs/pull/732",
+            "createdAt": "2026-12-26T13:47:18Z",
             "isPR": true,
             "labels": [],
             "milestone": null
           },
           {
-            "number": 719,
-            "title": "fix(explain): report bracket spans in UTF-8 bytes after Unicode and BOMs",
+            "number": 731,
+            "title": "test(native-api): compare parsed replies with RouterOS JSON on 7.26beta7+",
             "author": "ali-master",
-            "url": "https://github.com/tikoci/centrs/pull/719",
-            "createdAt": "2026-12-26T13:12:23Z",
+            "url": "https://github.com/tikoci/centrs/pull/731",
+            "createdAt": "2026-12-26T13:46:06Z",
             "isPR": true,
             "labels": [],
             "milestone": null
           },
           {
-            "number": 718,
-            "title": "fix(settings): finish and sync the temporary file before replacing settings",
+            "number": 730,
+            "title": "fix(btest): back off silent UDP peers and verify both directions on CHR",
             "author": "ali-master",
-            "url": "https://github.com/tikoci/centrs/pull/718",
-            "createdAt": "2026-12-26T13:07:19Z",
+            "url": "https://github.com/tikoci/centrs/pull/730",
+            "createdAt": "2026-12-26T13:40:21Z",
+            "isPR": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 729,
+            "title": "fix(btest): batch UDP datagrams at sub-millisecond feedback intervals",
+            "author": "ali-master",
+            "url": "https://github.com/tikoci/centrs/pull/729",
+            "createdAt": "2026-12-26T13:39:06Z",
             "isPR": true,
             "labels": [],
             "milestone": null
@@ -3622,9 +3622,9 @@
             "headBranch": "main",
             "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T13:58:01Z",
-            "lastUpdatedAt": "2026-12-25T13:58:14Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51795967915",
+            "runStartedAt": "2026-12-26T13:19:47Z",
+            "lastUpdatedAt": "2026-12-26T13:20:10Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/51953462079",
             "isHead": true
           },
           {
@@ -3695,7 +3695,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/app-t3code/issues/91",
             "createdAt": "2026-12-22T14:14:58Z",
-            "updatedAt": "2026-12-22T14:14:59Z",
+            "updatedAt": "2026-12-26T13:20:07Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -4361,7 +4361,7 @@
         "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/51795967915"
+        "https://github.com/tikoci/app-t3code/actions/runs/51953462079"
       ]
     },
     {
@@ -4565,10 +4565,10 @@
       "repos": [
         "centrs"
       ],
-      "summary": "centrs: 4 open external PRs",
+      "summary": "centrs: 16 open external PRs",
       "detail": "External pull requests await maintainer review. Review queue depth, not an alert.",
       "evidence": [
-        "repos.centrs.work.counts.prs.external=4"
+        "repos.centrs.work.counts.prs.external=16"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/pulls"
@@ -4582,10 +4582,10 @@
       "repos": [
         "centrs"
       ],
-      "summary": "centrs: 1 open maintainer PR (1 draft excluded)",
+      "summary": "centrs: 2 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.centrs.work.counts.prs.ownerReady=1"
+        "repos.centrs.work.counts.prs.ownerReady=2"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/pulls"

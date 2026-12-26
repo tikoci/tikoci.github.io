@@ -2,7 +2,7 @@
   {
     "name": "restraml",
     "description": "RouterOS Web Tools (`diff`, /app YAML Editor, command lookup by version, REST API Explorer)   + Schemas (RAML 1.0, OpenAPI 3.0, RouterOS /app YAML) & more",
-    "stars": 77,
+    "stars": 78,
     "language": "TypeScript",
     "topics": [
       "diff2html",
