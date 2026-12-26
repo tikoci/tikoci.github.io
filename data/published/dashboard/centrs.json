@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-25T19:54:51.498Z",
+  "generatedAt": "2026-12-26T00:07:38.669Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,55 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 30,
-        "owner": 30,
+        "total": 31,
+        "owner": 31,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 31,
+      "fetched": 33,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 717,
+        "title": "REST and SSH dial the WinBox port saved in a CDB target",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/717",
+        "createdAt": "2026-12-25T21:54:33Z",
+        "updatedAt": "2026-12-25T21:54:33Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 716,
+        "title": "feat: native-api by default with rest-api as fallback",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/716",
+        "createdAt": "2026-12-25T20:22:17Z",
+        "updatedAt": "2026-12-25T21:54:56Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 715,
         "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
@@ -55,7 +81,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/714",
         "createdAt": "2026-12-25T19:37:27Z",
-        "updatedAt": "2026-12-25T19:37:27Z",
+        "updatedAt": "2026-12-25T20:43:23Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -71,7 +97,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/713",
         "createdAt": "2026-12-25T19:20:29Z",
-        "updatedAt": "2026-12-25T19:52:33Z",
+        "updatedAt": "2026-12-25T20:47:24Z",
         "isPR": true,
         "draft": true,
         "labels": [],
@@ -387,7 +413,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/588",
         "createdAt": "2026-11-02T16:24:52Z",
-        "updatedAt": "2026-11-05T13:07:40Z",
+        "updatedAt": "2026-12-25T20:22:18Z",
         "isPR": false,
         "draft": null,
         "labels": [

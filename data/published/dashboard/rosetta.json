@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-25T19:54:51.498Z",
+  "generatedAt": "2026-12-26T00:07:38.669Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,36 +15,23 @@
         "bot": 1
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 41,
+      "fetched": 40,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 284,
-        "title": "Save a daily raw copy of MikroTik's manual on the manual-raw branch",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/284",
-        "createdAt": "2026-12-25T19:24:06Z",
-        "updatedAt": "2026-12-25T19:53:28Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 283,
         "title": "Save raw copies of the manual and compare extractors on them (B-0028 step 2)",

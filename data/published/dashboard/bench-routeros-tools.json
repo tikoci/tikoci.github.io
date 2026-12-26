@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-25T19:54:51.498Z",
+  "generatedAt": "2026-12-26T00:07:38.669Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerReady": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
@@ -39,9 +39,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/bench-routeros-tools/pull/3",
         "createdAt": "2026-12-25T19:46:07Z",
-        "updatedAt": "2026-12-25T19:46:18Z",
+        "updatedAt": "2026-12-25T21:58:21Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
