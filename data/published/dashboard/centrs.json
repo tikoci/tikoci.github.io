@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-26T00:07:38.669Z",
+  "generatedAt": "2026-12-26T06:01:53.007Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 2,
+        "ownerReady": 1,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
@@ -97,9 +97,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/713",
         "createdAt": "2026-12-25T19:20:29Z",
-        "updatedAt": "2026-12-25T20:47:24Z",
+        "updatedAt": "2026-12-26T03:59:33Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -127,7 +127,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/702",
         "createdAt": "2026-12-12T16:47:11Z",
-        "updatedAt": "2026-12-25T19:20:32Z",
+        "updatedAt": "2026-12-26T03:43:18Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -142,7 +142,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/701",
         "createdAt": "2026-12-12T16:47:06Z",
-        "updatedAt": "2026-12-25T19:20:30Z",
+        "updatedAt": "2026-12-26T03:43:17Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -157,7 +157,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/700",
         "createdAt": "2026-12-12T16:46:59Z",
-        "updatedAt": "2026-12-25T19:20:31Z",
+        "updatedAt": "2026-12-26T03:43:17Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -172,7 +172,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/696",
         "createdAt": "2026-12-11T22:18:05Z",
-        "updatedAt": "2026-12-25T19:20:32Z",
+        "updatedAt": "2026-12-26T03:43:17Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -185,7 +185,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/695",
         "createdAt": "2026-12-11T22:18:00Z",
-        "updatedAt": "2026-12-25T19:20:31Z",
+        "updatedAt": "2026-12-26T03:43:16Z",
         "isPR": false,
         "draft": null,
         "labels": [],

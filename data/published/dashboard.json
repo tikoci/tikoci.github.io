@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T00:07:38.669Z",
+  "generatedAt": "2026-12-26T06:01:53.007Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4862
+    "rateLimitRemaining": 4868
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -623,9 +623,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-25T04:57:19Z",
-            "lastUpdatedAt": "2026-12-25T04:57:40Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51728135017",
+            "runStartedAt": "2026-12-26T04:55:37Z",
+            "lastUpdatedAt": "2026-12-26T04:55:55Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/51899589354",
             "isHead": true
           }
         ]
@@ -1594,8 +1594,8 @@
             "owner": 2,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
-            "ownerDraft": 2,
+            "ownerReady": 1,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
@@ -1672,9 +1672,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/713",
             "createdAt": "2026-12-25T19:20:29Z",
-            "updatedAt": "2026-12-25T20:47:24Z",
+            "updatedAt": "2026-12-26T03:59:33Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [],
             "milestone": null
           },
@@ -1702,7 +1702,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/702",
             "createdAt": "2026-12-12T16:47:11Z",
-            "updatedAt": "2026-12-25T19:20:32Z",
+            "updatedAt": "2026-12-26T03:43:18Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1717,7 +1717,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/701",
             "createdAt": "2026-12-12T16:47:06Z",
-            "updatedAt": "2026-12-25T19:20:30Z",
+            "updatedAt": "2026-12-26T03:43:17Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1732,7 +1732,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/700",
             "createdAt": "2026-12-12T16:46:59Z",
-            "updatedAt": "2026-12-25T19:20:31Z",
+            "updatedAt": "2026-12-26T03:43:17Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1747,7 +1747,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/696",
             "createdAt": "2026-12-11T22:18:05Z",
-            "updatedAt": "2026-12-25T19:20:32Z",
+            "updatedAt": "2026-12-26T03:43:17Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -4538,6 +4538,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/bench-routeros-tools/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:centrs",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open maintainer PR (1 draft excluded)",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
       ]
     },
     {
