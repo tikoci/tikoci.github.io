@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T21:57:37.266Z",
+  "generatedAt": "2026-12-27T01:37:01.238Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4861
+    "rateLimitRemaining": 4871
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1534,13 +1534,13 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
             "headSha": "c8ad71a37f5d0392a30cfbde9b61856c114ae604",
             "event": "push",
-            "runStartedAt": "2026-12-26T21:19:06Z",
-            "lastUpdatedAt": "2026-12-26T21:34:33Z",
+            "runStartedAt": "2026-12-26T23:11:01Z",
+            "lastUpdatedAt": "2026-12-26T23:22:15Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52010162544",
             "isHead": true
           },
@@ -4346,24 +4346,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/app-t3code/actions/runs/51953462079"
-      ]
-    },
-    {
-      "id": "ci-default-branch-failing:centrs:CI",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: CI failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.centrs.ci.workflows[CI].conclusion=failure",
-        "repos.centrs.ci.workflows[CI].headSha=c8ad71a37f5d0392a30cfbde9b61856c114ae604"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/52010162544"
       ]
     },
     {
