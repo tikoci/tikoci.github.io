@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,18 +9,18 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
-        "owner": 15,
+        "total": 14,
+        "owner": 14,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 4,
-        "owner": 4,
+        "total": 5,
+        "owner": 5,
         "external": 0,
         "bot": 0,
         "ownerReady": 3,
-        "ownerDraft": 1,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
@@ -33,15 +33,28 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 738,
-        "title": "feat(cli): accept rest, http, https, api and the RouterOS service names as via",
+        "number": 740,
+        "title": "fix(cmr): name clients that match the labels but are not paired",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/738",
-        "createdAt": "2026-12-27T03:36:50Z",
-        "updatedAt": "2026-12-27T16:19:17Z",
+        "url": "https://github.com/tikoci/centrs/pull/740",
+        "createdAt": "2026-12-27T17:15:11Z",
+        "updatedAt": "2026-12-27T18:27:51Z",
         "isPR": true,
-        "draft": false,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 739,
+        "title": "fix(cmr)!: match RouterOS 7.26's fleet-command policy and drop beta support",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/739",
+        "createdAt": "2026-12-27T17:09:50Z",
+        "updatedAt": "2026-12-27T18:19:15Z",
+        "isPR": true,
+        "draft": true,
         "labels": [],
         "milestone": null
       },
@@ -52,7 +65,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/737",
         "createdAt": "2026-12-27T03:35:43Z",
-        "updatedAt": "2026-12-27T16:01:21Z",
+        "updatedAt": "2026-12-27T18:10:22Z",
         "isPR": true,
         "draft": false,
         "labels": [
@@ -67,9 +80,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/736",
         "createdAt": "2026-12-27T03:22:55Z",
-        "updatedAt": "2026-12-27T16:17:56Z",
+        "updatedAt": "2026-12-27T21:05:11Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -95,7 +108,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/734",
         "createdAt": "2026-12-27T03:12:57Z",
-        "updatedAt": "2026-12-27T03:22:58Z",
+        "updatedAt": "2026-12-27T16:57:26Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -161,12 +174,11 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/657",
         "createdAt": "2026-11-12T04:33:20Z",
-        "updatedAt": "2026-12-27T16:18:05Z",
+        "updatedAt": "2026-12-27T17:01:07Z",
         "isPR": false,
         "draft": null,
         "labels": [
           "bug",
-          "needs-decision",
           "cmd-execute",
           "provider-cmr"
         ],
@@ -229,7 +241,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/527",
         "createdAt": "2026-10-19T14:02:52Z",
-        "updatedAt": "2026-12-27T16:18:03Z",
+        "updatedAt": "2026-12-27T17:09:52Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -308,26 +320,6 @@
           "needs-research"
         ],
         "milestone": null
-      },
-      {
-        "number": 131,
-        "title": "CLI aliases: btest `--direction tx|rx`; `--via http|https|api` + service-name remediation tips; TLS-mismatch detection",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/131",
-        "createdAt": "2026-07-02T01:19:39Z",
-        "updatedAt": "2026-12-27T15:58:02Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "enhancement",
-          "cmd-btest",
-          "CLI",
-          "UX",
-          "dry-july",
-          "agent-ready"
-        ],
-        "milestone": "next"
       },
       {
         "number": 69,

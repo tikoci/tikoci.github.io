@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4737
+    "rateLimitRemaining": 4871
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -190,23 +190,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 0,
+            "total": 2,
+            "owner": 1,
             "external": 1,
             "bot": 0,
-            "ownerReady": 0,
+            "ownerReady": 1,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 16,
+          "fetched": 17,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 134,
+            "title": "Read OpenAPI argument descriptions from the CLI Reference",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/restraml/pull/134",
+            "createdAt": "2026-12-27T18:27:49Z",
+            "updatedAt": "2026-12-27T21:18:57Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 133,
             "title": "Fix native API reader dropping sentences split across chunks",
@@ -227,7 +240,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/restraml/issues/132",
             "createdAt": "2026-12-23T15:07:02Z",
-            "updatedAt": "2026-12-23T15:07:02Z",
+            "updatedAt": "2026-12-27T19:46:45Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -335,19 +348,6 @@
             "draft": null,
             "labels": [],
             "milestone": null
-          },
-          {
-            "number": 114,
-            "title": "Document and automate the beta/RC retention policy for docs/{version}/",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/restraml/issues/114",
-            "createdAt": "2026-10-27T14:41:38Z",
-            "updatedAt": "2026-10-27T14:41:38Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [],
-            "milestone": null
           }
         ]
       },
@@ -356,7 +356,7 @@
         "openIssues": 0,
         "openPRs": 1,
         "totalIssues": 15,
-        "totalPRs": 1,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -760,8 +760,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
+        "headSha": "722917d2400d9e5cc3d6c162cf64c03a267f28e2",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/722917d2400d9e5cc3d6c162cf64c03a267f28e2",
         "workflows": [
           {
             "configured": "CI",
@@ -773,11 +773,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
+            "headSha": "722917d2400d9e5cc3d6c162cf64c03a267f28e2",
             "event": "push",
-            "runStartedAt": "2026-12-23T16:55:00Z",
-            "lastUpdatedAt": "2026-12-23T17:00:12Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/51387551424",
+            "runStartedAt": "2026-12-27T19:16:53Z",
+            "lastUpdatedAt": "2026-12-27T19:21:57Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52158405369",
             "isHead": true
           },
           {
@@ -812,7 +812,7 @@
             "runStartedAt": "2026-12-27T11:10:53Z",
             "lastUpdatedAt": "2026-12-27T11:11:07Z",
             "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52099684721",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1303,17 +1303,17 @@
             "bot": 1
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
+            "ownerReady": 1,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 40,
+          "fetched": 41,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1321,13 +1321,26 @@
         "pullsEnriched": true,
         "items": [
           {
+            "number": 285,
+            "title": "Compare extractors on saved captures: tell our bugs from MikroTik's edits",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/pull/285",
+            "createdAt": "2026-12-27T18:24:49Z",
+            "updatedAt": "2026-12-27T19:22:37Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
             "number": 283,
             "title": "Save raw copies of the manual and compare extractors on them (B-0028 step 2)",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/rosetta/issues/283",
             "createdAt": "2026-12-25T19:17:22Z",
-            "updatedAt": "2026-12-25T19:17:22Z",
+            "updatedAt": "2026-12-27T19:16:52Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -1444,21 +1457,6 @@
               "enhancement"
             ],
             "milestone": null
-          },
-          {
-            "number": 261,
-            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/261",
-            "createdAt": "2026-11-29T02:05:47Z",
-            "updatedAt": "2026-11-29T02:05:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1467,7 +1465,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 40,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1524,8 +1522,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "c8ad71a37f5d0392a30cfbde9b61856c114ae604",
-        "headUrl": "https://github.com/tikoci/centrs/commit/c8ad71a37f5d0392a30cfbde9b61856c114ae604",
+        "headSha": "6b329cef5d9ebba09a9f372bbcd9abedea97ea12",
+        "headUrl": "https://github.com/tikoci/centrs/commit/6b329cef5d9ebba09a9f372bbcd9abedea97ea12",
         "workflows": [
           {
             "configured": "CI",
@@ -1534,14 +1532,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
+            "conclusion": "failure",
+            "lastConclusion": "failure",
             "headBranch": "main",
-            "headSha": "c8ad71a37f5d0392a30cfbde9b61856c114ae604",
+            "headSha": "6b329cef5d9ebba09a9f372bbcd9abedea97ea12",
             "event": "push",
-            "runStartedAt": "2026-12-26T23:11:01Z",
-            "lastUpdatedAt": "2026-12-26T23:22:15Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52010162544",
+            "runStartedAt": "2026-12-27T17:09:49Z",
+            "lastUpdatedAt": "2026-12-27T17:25:19Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52142816115",
             "isHead": true
           },
           {
@@ -1576,7 +1574,7 @@
             "runStartedAt": "2026-12-27T11:55:37Z",
             "lastUpdatedAt": "2026-12-27T12:37:59Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52104746714",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1584,18 +1582,18 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 15,
-            "owner": 15,
+            "total": 14,
+            "owner": 14,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 4,
-            "owner": 4,
+            "total": 5,
+            "owner": 5,
             "external": 0,
             "bot": 0,
             "ownerReady": 3,
-            "ownerDraft": 1,
+            "ownerDraft": 2,
             "draftUnknown": false
           }
         },
@@ -1608,15 +1606,28 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 738,
-            "title": "feat(cli): accept rest, http, https, api and the RouterOS service names as via",
+            "number": 740,
+            "title": "fix(cmr): name clients that match the labels but are not paired",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/738",
-            "createdAt": "2026-12-27T03:36:50Z",
-            "updatedAt": "2026-12-27T16:19:17Z",
+            "url": "https://github.com/tikoci/centrs/pull/740",
+            "createdAt": "2026-12-27T17:15:11Z",
+            "updatedAt": "2026-12-27T18:27:51Z",
             "isPR": true,
-            "draft": false,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 739,
+            "title": "fix(cmr)!: match RouterOS 7.26's fleet-command policy and drop beta support",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/739",
+            "createdAt": "2026-12-27T17:09:50Z",
+            "updatedAt": "2026-12-27T18:19:15Z",
+            "isPR": true,
+            "draft": true,
             "labels": [],
             "milestone": null
           },
@@ -1627,7 +1638,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/737",
             "createdAt": "2026-12-27T03:35:43Z",
-            "updatedAt": "2026-12-27T16:01:21Z",
+            "updatedAt": "2026-12-27T18:10:22Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -1642,9 +1653,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/736",
             "createdAt": "2026-12-27T03:22:55Z",
-            "updatedAt": "2026-12-27T16:17:56Z",
+            "updatedAt": "2026-12-27T21:05:11Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [],
             "milestone": null
           },
@@ -1670,7 +1681,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/734",
             "createdAt": "2026-12-27T03:12:57Z",
-            "updatedAt": "2026-12-27T03:22:58Z",
+            "updatedAt": "2026-12-27T16:57:26Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -1736,33 +1747,15 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/657",
             "createdAt": "2026-11-12T04:33:20Z",
-            "updatedAt": "2026-12-27T16:18:05Z",
+            "updatedAt": "2026-12-27T17:01:07Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "bug",
-              "needs-decision",
               "cmd-execute",
               "provider-cmr"
             ],
             "milestone": "next"
-          },
-          {
-            "number": 652,
-            "title": "btest UDP: feedback-paced transmit is capped near 900 pps (~7 Mbps at 1000 B)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/652",
-            "createdAt": "2026-11-12T00:15:28Z",
-            "updatedAt": "2026-12-27T15:58:38Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-btest",
-              "proto-btest"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1770,8 +1763,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 15,
-        "totalPRs": 4,
+        "totalIssues": 14,
+        "totalPRs": 5,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1962,7 +1955,7 @@
       ],
       "detail": "data/dashboard/lsp-routeros-ts.json",
       "ci": {
-        "state": "ok",
+        "state": "partial",
         "defaultBranch": "main",
         "headSha": "6b8fc36a903e17e42da0f42096bf1f0750202873",
         "headUrl": "https://github.com/tikoci/lsp-routeros-ts/commit/6b8fc36a903e17e42da0f42096bf1f0750202873",
@@ -1989,19 +1982,85 @@
             "name": "Build and Release",
             "path": ".github/workflows/build.yaml",
             "present": true,
-            "state": "ok",
-            "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
-            "headBranch": "main",
-            "headSha": "e89ece92b29b5dffef344efe7b66cab6aa6d7875",
-            "event": "workflow_dispatch",
-            "runStartedAt": "2026-04-25T04:40:32Z",
-            "lastUpdatedAt": "2026-11-30T05:22:15Z",
-            "lastUrl": "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315",
-            "isHead": false
+            "state": "unknown",
+            "status": null,
+            "conclusion": null,
+            "lastConclusion": null,
+            "headBranch": null,
+            "headSha": null,
+            "event": null,
+            "runStartedAt": null,
+            "lastUpdatedAt": null,
+            "lastUrl": null,
+            "isHead": null,
+            "error": "no runs on the default branch",
+            "lastKnownGood": {
+              "observedAt": "2026-12-27T16:21:45.985Z",
+              "value": {
+                "configured": "Build and Release",
+                "name": "Build and Release",
+                "path": ".github/workflows/build.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "main",
+                "headSha": "e89ece92b29b5dffef344efe7b66cab6aa6d7875",
+                "event": "workflow_dispatch",
+                "runStartedAt": "2026-04-25T04:40:32Z",
+                "lastUpdatedAt": "2026-11-30T05:22:15Z",
+                "lastUrl": "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315",
+                "isHead": false
+              }
+            }
           }
-        ]
+        ],
+        "lastKnownGood": {
+          "observedAt": "2026-12-27T16:21:45.985Z",
+          "value": {
+            "state": "ok",
+            "defaultBranch": "main",
+            "headSha": "6b8fc36a903e17e42da0f42096bf1f0750202873",
+            "headUrl": "https://github.com/tikoci/lsp-routeros-ts/commit/6b8fc36a903e17e42da0f42096bf1f0750202873",
+            "workflows": [
+              {
+                "configured": "CI",
+                "name": "CI",
+                "path": ".github/workflows/ci.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "main",
+                "headSha": "6b8fc36a903e17e42da0f42096bf1f0750202873",
+                "event": "push",
+                "runStartedAt": "2026-12-21T16:43:07Z",
+                "lastUpdatedAt": "2026-12-21T16:43:48Z",
+                "lastUrl": "https://github.com/tikoci/lsp-routeros-ts/actions/runs/50849205337",
+                "isHead": true
+              },
+              {
+                "configured": "Build and Release",
+                "name": "Build and Release",
+                "path": ".github/workflows/build.yaml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "main",
+                "headSha": "e89ece92b29b5dffef344efe7b66cab6aa6d7875",
+                "event": "workflow_dispatch",
+                "runStartedAt": "2026-04-25T04:40:32Z",
+                "lastUpdatedAt": "2026-11-30T05:22:15Z",
+                "lastUrl": "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315",
+                "isHead": false
+              }
+            ]
+          }
+        }
       },
       "work": {
         "state": "ok",
@@ -2587,8 +2646,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 5,
-            "owner": 5,
+            "total": 6,
+            "owner": 6,
             "external": 0,
             "bot": 0
           },
@@ -2603,13 +2662,29 @@
           }
         },
         "page": {
-          "fetched": 6,
+          "fetched": 7,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 101,
+            "title": "routeros-cmr: re-ground on the 7.26 release candidates (pairing fixed in beta8, controller policy)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/101",
+            "createdAt": "2026-12-27T17:01:05Z",
+            "updatedAt": "2026-12-27T19:17:03Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "skill:refresh",
+              "tool:centrs"
+            ],
+            "milestone": null
+          },
           {
             "number": 100,
             "title": "chore: bump markdownlint-cli2 from 0.24.2 to 0.25.0 in the bun group",
@@ -2704,7 +2779,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 5,
+        "totalIssues": 6,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -3074,23 +3149,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 0,
+            "total": 2,
+            "owner": 1,
             "external": 0,
             "bot": 1,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 2,
+          "fetched": 3,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 5,
+            "title": "Run agents on scenarios, in a sandbox",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/pull/5",
+            "createdAt": "2026-12-27T18:31:25Z",
+            "updatedAt": "2026-12-27T19:38:56Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 4,
             "title": "Bump markdownlint-cli2 from 0.24.2 to 0.25.0 in the bun group",
@@ -3129,7 +3217,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 1,
-        "totalPRs": 1,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3164,23 +3252,38 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 2,
             "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 5,
+          "fetched": 6,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 23,
+            "title": "feat(winbox-cdb): ground 32-bit row ids in files WinBox saved",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/pull/23",
+            "createdAt": "2026-12-27T21:20:33Z",
+            "updatedAt": "2026-12-27T21:20:34Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "skip-review"
+            ],
+            "milestone": null
+          },
           {
             "number": 18,
             "title": "MNDP: SwOS 2.7–2.20 announcements and RouterOS 7.25.3 receiver handling of TLVs 13, 17 and a missing TLV 19",
@@ -3253,7 +3356,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 4,
-        "totalPRs": 1,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -4344,6 +4447,24 @@
       ]
     },
     {
+      "id": "ci-default-branch-failing:centrs:CI",
+      "rule": "ci-default-branch-failing",
+      "severity": "failure",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: CI failure on main",
+      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
+      "evidence": [
+        "repos.centrs.ci.workflows[CI].conclusion=failure",
+        "repos.centrs.ci.workflows[CI].headSha=6b329cef5d9ebba09a9f372bbcd9abedea97ea12"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/52142816115"
+      ]
+    },
+    {
       "id": "ci-default-branch-failing:mikropkl:CHR-Packages",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -4431,6 +4552,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/tzsp-sniff/actions/runs/52100432648"
+      ]
+    },
+    {
+      "id": "ci-no-default-runs:lsp-routeros-ts:Build-and-Release",
+      "rule": "ci-no-default-runs",
+      "severity": "gap",
+      "category": "ci",
+      "repos": [
+        "lsp-routeros-ts"
+      ],
+      "summary": "lsp-routeros-ts: Build and Release never ran on main",
+      "detail": "The workflow exists but has no runs on the default branch. There is no passing evidence either way — this answers 'is CI passing?' with unknown, not yes.",
+      "evidence": [
+        "repos.lsp-routeros-ts.ci.workflows[Build and Release].state=unknown"
+      ],
+      "urls": [
+        "https://github.com/tikoci/lsp-routeros-ts/actions"
       ]
     },
     {
@@ -4545,7 +4683,7 @@
       "repos": [
         "centrs"
       ],
-      "summary": "centrs: 3 open maintainer PRs (1 draft excluded)",
+      "summary": "centrs: 3 open maintainer PRs (2 drafts excluded)",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
         "repos.centrs.work.counts.prs.ownerReady=3"
@@ -4562,10 +4700,10 @@
       "repos": [
         "m2ir"
       ],
-      "summary": "m2ir: 1 open maintainer PR",
+      "summary": "m2ir: 2 open maintainer PRs",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.m2ir.work.counts.prs.ownerReady=1"
+        "repos.m2ir.work.counts.prs.ownerReady=2"
       ],
       "urls": [
         "https://github.com/tikoci/m2ir/pulls"
@@ -4589,6 +4727,58 @@
       ]
     },
     {
+      "id": "work-maintainer-prs:restraml",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "restraml"
+      ],
+      "summary": "restraml: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.restraml.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/restraml/pulls"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:rosetta",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.rosetta.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/pulls"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:centrs:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[QA].headSha=c8ad71a37f5d0392a30cfbde9b61856c114ae604",
+        "repos.centrs.ci.headSha=6b329cef5d9ebba09a9f372bbcd9abedea97ea12"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/52104746714"
+      ]
+    },
+    {
       "id": "ci-run-not-head:centrs:Release",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -4600,28 +4790,10 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[Release].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
-        "repos.centrs.ci.headSha=c8ad71a37f5d0392a30cfbde9b61856c114ae604"
+        "repos.centrs.ci.headSha=6b329cef5d9ebba09a9f372bbcd9abedea97ea12"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/49175562781"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:lsp-routeros-ts:Build-and-Release",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "lsp-routeros-ts"
-      ],
-      "summary": "lsp-routeros-ts: Build and Release latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.lsp-routeros-ts.ci.workflows[Build and Release].headSha=e89ece92b29b5dffef344efe7b66cab6aa6d7875",
-        "repos.lsp-routeros-ts.ci.headSha=6b8fc36a903e17e42da0f42096bf1f0750202873"
-      ],
-      "urls": [
-        "https://github.com/tikoci/lsp-routeros-ts/actions/runs/24922776315"
       ]
     },
     {
@@ -4636,10 +4808,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=092d1eef6c690087902abb4b39dd3a48db3b6732",
-        "repos.quickchr.ci.headSha=f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b"
+        "repos.quickchr.ci.headSha=722917d2400d9e5cc3d6c162cf64c03a267f28e2"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/48811884980"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=f7ad76a7a26d8376e3684df7efc0ed44ce0b0d4b",
+        "repos.quickchr.ci.headSha=722917d2400d9e5cc3d6c162cf64c03a267f28e2"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions/runs/52099684721"
       ]
     },
     {

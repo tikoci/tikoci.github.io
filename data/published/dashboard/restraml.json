@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -120,23 +120,36 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 0,
+        "total": 2,
+        "owner": 1,
         "external": 1,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 16,
+      "fetched": 17,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 134,
+        "title": "Read OpenAPI argument descriptions from the CLI Reference",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/restraml/pull/134",
+        "createdAt": "2026-12-27T18:27:49Z",
+        "updatedAt": "2026-12-27T21:18:57Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 133,
         "title": "Fix native API reader dropping sentences split across chunks",
@@ -157,7 +170,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/restraml/issues/132",
         "createdAt": "2026-12-23T15:07:02Z",
-        "updatedAt": "2026-12-23T15:07:02Z",
+        "updatedAt": "2026-12-27T19:46:45Z",
         "isPR": false,
         "draft": null,
         "labels": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 5,
-        "owner": 5,
+        "total": 6,
+        "owner": 6,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,29 @@
       }
     },
     "page": {
-      "fetched": 6,
+      "fetched": 7,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 101,
+        "title": "routeros-cmr: re-ground on the 7.26 release candidates (pairing fixed in beta8, controller policy)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/issues/101",
+        "createdAt": "2026-12-27T17:01:05Z",
+        "updatedAt": "2026-12-27T19:17:03Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "skill:refresh",
+          "tool:centrs"
+        ],
+        "milestone": null
+      },
       {
         "number": 100,
         "title": "chore: bump markdownlint-cli2 from 0.24.2 to 0.25.0 in the bun group",

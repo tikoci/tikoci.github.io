@@ -1,5 +1,14 @@
 [
   {
+    "name": "bench-routeros-tools",
+    "description": "Benchmark RouterOS agent-support strategies across MCPs, skills, and retrieval.",
+    "stars": 2,
+    "language": "TypeScript",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/bench-routeros-tools",
+    "category": "ai"
+  },
+  {
     "name": "restraml",
     "description": "RouterOS Web Tools (`diff`, /app YAML Editor, command lookup by version, REST API Explorer)   + Schemas (RAML 1.0, OpenAPI 3.0, RouterOS /app YAML) & more",
     "stars": 78,
@@ -317,15 +326,6 @@
     ],
     "html_url": "https://github.com/tikoci/cligames",
     "category": "containers"
-  },
-  {
-    "name": "bench-routeros-tools",
-    "description": "Benchmark RouterOS agent-support strategies across MCPs, skills, and retrieval.",
-    "stars": 2,
-    "language": "Python",
-    "topics": [],
-    "html_url": "https://github.com/tikoci/bench-routeros-tools",
-    "category": "ai"
   },
   {
     "name": "donny",

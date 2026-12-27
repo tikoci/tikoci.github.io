@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,36 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 0,
+        "total": 2,
+        "owner": 1,
         "external": 0,
         "bot": 1,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 2,
+      "fetched": 3,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 5,
+        "title": "Run agents on scenarios, in a sandbox",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/5",
+        "createdAt": "2026-12-27T18:31:25Z",
+        "updatedAt": "2026-12-27T19:38:56Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 4,
         "title": "Bump markdownlint-cli2 from 0.24.2 to 0.25.0 in the bun group",

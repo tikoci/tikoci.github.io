@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2026-12-27T16:21:45.985Z",
+  "generatedAt": "2026-12-27T21:28:15.224Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,38 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 2,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 5,
+      "fetched": 6,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 23,
+        "title": "feat(winbox-cdb): ground 32-bit row ids in files WinBox saved",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/m2ir/pull/23",
+        "createdAt": "2026-12-27T21:20:33Z",
+        "updatedAt": "2026-12-27T21:20:34Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "skip-review"
+        ],
+        "milestone": null
+      },
       {
         "number": 18,
         "title": "MNDP: SwOS 2.7–2.20 announcements and RouterOS 7.25.3 receiver handling of TLVs 13, 17 and a missing TLV 19",
