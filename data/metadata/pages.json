@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-20T09:45:40.527Z",
-  "attemptedAt": "2026-12-20T09:45:36.282Z",
+  "observedAt": "2026-12-27T10:44:25.848Z",
+  "attemptedAt": "2026-12-27T10:44:20.658Z",
   "error": null,
   "provenance": {
     "collector": "scripts/repo-github-pages.ts",
@@ -377,24 +377,24 @@
           "/chr-images.html",
           "/containers.html",
           "/dev-tools.html",
+          "/p/app-t3code.html",
           "/p/bench-routeros-tools.html",
           "/p/centrs.html",
           "/p/cligames.html",
           "/p/donny.html",
-          "/p/fat-chr.html",
-          "/p/make.d.html"
+          "/p/fat-chr.html"
         ],
         "pagesWithSnippet": [
           "/",
           "/chr-images.html",
           "/containers.html",
           "/dev-tools.html",
+          "/p/app-t3code.html",
           "/p/bench-routeros-tools.html",
           "/p/centrs.html",
           "/p/cligames.html",
           "/p/donny.html",
-          "/p/fat-chr.html",
-          "/p/make.d.html"
+          "/p/fat-chr.html"
         ],
         "truncated": true,
         "events": [
@@ -423,10 +423,10 @@
       "state": "ok",
       "htmlUrl": "https://tikoci.dev/traefik-wasm-grain/",
       "serve": {
-        "kind": "empty",
+        "kind": "repo-as-web",
         "root": 404,
         "title": "Page not found · GitHub Pages",
-        "probeFile": null
+        "probeFile": "/README.md"
       },
       "plausible": null
     },
