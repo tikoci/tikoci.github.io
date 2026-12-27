@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-27T10:44:07.508Z",
+  "generatedAt": "2026-12-27T16:18:03.435Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,9 +19,9 @@
         "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
-        "draftUnknown": false
+        "draftUnknown": true
       }
     },
     "page": {
@@ -41,7 +41,7 @@
         "createdAt": "2026-12-25T19:46:07Z",
         "updatedAt": "2026-12-26T19:59:10Z",
         "isPR": true,
-        "draft": false,
+        "draft": null,
         "labels": [],
         "milestone": null
       },
@@ -60,6 +60,66 @@
         ],
         "milestone": null
       }
-    ]
+    ],
+    "error": "1 PR is missing from the pulls listing; some draft flags unknown",
+    "lastKnownGood": {
+      "observedAt": "2026-12-27T10:44:07.508Z",
+      "value": {
+        "counts": {
+          "issues": {
+            "total": 1,
+            "owner": 1,
+            "external": 0,
+            "bot": 0
+          },
+          "prs": {
+            "total": 1,
+            "owner": 1,
+            "external": 0,
+            "bot": 0,
+            "ownerReady": 1,
+            "ownerDraft": 0,
+            "draftUnknown": false
+          }
+        },
+        "page": {
+          "fetched": 2,
+          "perPage": 100,
+          "truncated": false,
+          "countsAreLowerBounds": false
+        },
+        "pullsEnriched": true,
+        "items": [
+          {
+            "number": 3,
+            "title": "Rebuild the benchmark around checked network scenarios",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/pull/3",
+            "createdAt": "2026-12-25T19:46:07Z",
+            "updatedAt": "2026-12-26T19:59:10Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 2,
+            "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/issues/2",
+            "createdAt": "2026-10-19T20:29:37Z",
+            "updatedAt": "2026-10-19T20:29:37Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
+          }
+        ]
+      }
+    }
   }
 }
