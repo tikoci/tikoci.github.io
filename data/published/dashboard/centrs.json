@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-27T01:37:01.238Z",
+  "generatedAt": "2026-12-27T08:55:56.834Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,98 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 14,
-        "owner": 14,
+        "total": 15,
+        "owner": 15,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 4,
+        "owner": 4,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 4,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 14,
+      "fetched": 19,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 738,
+        "title": "feat(cli): accept rest, http, https, api and the RouterOS service names as via",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/738",
+        "createdAt": "2026-12-27T03:36:50Z",
+        "updatedAt": "2026-12-27T03:38:25Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 737,
+        "title": "docs(btest): record the UDP send limit and the leftovers of #172",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/737",
+        "createdAt": "2026-12-27T03:35:43Z",
+        "updatedAt": "2026-12-27T03:35:51Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 736,
+        "title": "fix(devices)!: treat the CDB record type as WinBox's row number",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/736",
+        "createdAt": "2026-12-27T03:22:55Z",
+        "updatedAt": "2026-12-27T03:26:41Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 735,
+        "title": "test(cdb): check encryption against files saved by WinBox",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/735",
+        "createdAt": "2026-12-27T03:13:06Z",
+        "updatedAt": "2026-12-27T03:15:14Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 734,
+        "title": "devices: the CDB \"record type\" is a WinBox row number, so --match <record-type> picks the wrong record",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/734",
+        "createdAt": "2026-12-27T03:12:57Z",
+        "updatedAt": "2026-12-27T03:22:58Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "needs-decision",
+          "cmd-devices"
+        ],
+        "milestone": null
+      },
       {
         "number": 715,
         "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
@@ -105,7 +174,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/652",
         "createdAt": "2026-11-12T00:15:28Z",
-        "updatedAt": "2026-11-12T00:15:28Z",
+        "updatedAt": "2026-12-27T03:35:52Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -204,7 +273,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/262",
         "createdAt": "2026-08-11T01:53:02Z",
-        "updatedAt": "2026-11-11T22:20:09Z",
+        "updatedAt": "2026-12-27T03:13:08Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -220,7 +289,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/172",
         "createdAt": "2026-07-05T13:29:16Z",
-        "updatedAt": "2026-11-12T00:15:12Z",
+        "updatedAt": "2026-12-27T03:35:52Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -239,7 +308,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/131",
         "createdAt": "2026-07-02T01:19:39Z",
-        "updatedAt": "2026-11-12T16:54:28Z",
+        "updatedAt": "2026-12-27T03:36:53Z",
         "isPR": false,
         "draft": null,
         "labels": [
