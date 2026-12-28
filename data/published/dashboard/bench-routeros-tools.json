@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-28T09:53:30.794Z",
+  "generatedAt": "2026-12-28T20:51:22.804Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,49 +15,23 @@
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 2,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
-        "ownerDraft": 1,
+        "ownerReady": 0,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 3,
+      "fetched": 1,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 6,
-        "title": "Add a scenario with two internet providers",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/bench-routeros-tools/pull/6",
-        "createdAt": "2026-12-28T01:22:49Z",
-        "updatedAt": "2026-12-28T01:22:57Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 5,
-        "title": "Run agents on scenarios, in a sandbox",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/bench-routeros-tools/pull/5",
-        "createdAt": "2026-12-27T18:31:25Z",
-        "updatedAt": "2026-12-28T01:36:19Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 2,
         "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",

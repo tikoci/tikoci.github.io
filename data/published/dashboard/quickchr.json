@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-28T09:53:30.794Z",
+  "generatedAt": "2026-12-28T20:51:22.804Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -83,17 +83,17 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 48,
+      "fetched": 47,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -101,26 +101,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 467,
-        "title": "research(mlag): the sync storm from one MAC on two bonds, on 7.25.3 and 7.26rc4 (#466)",
+        "number": 469,
+        "title": "research(mlag): do looped frames since 7.26rc1 follow the lost peer session or the build?",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/467",
-        "createdAt": "2026-12-28T01:46:05Z",
-        "updatedAt": "2026-12-28T06:09:46Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 466,
-        "title": "research(mlag): does one MAC on two MLAG bonds start a sync storm (0x88B5) that outlives its cause? 7.25.3 vs 7.26rc4",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/466",
-        "createdAt": "2026-12-28T00:27:15Z",
-        "updatedAt": "2026-12-28T01:46:08Z",
+        "url": "https://github.com/tikoci/quickchr/issues/469",
+        "createdAt": "2026-12-28T20:30:48Z",
+        "updatedAt": "2026-12-28T20:30:48Z",
         "isPR": false,
         "draft": null,
         "labels": [

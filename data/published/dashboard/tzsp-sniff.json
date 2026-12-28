@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "tzsp-sniff",
-  "generatedAt": "2026-12-28T09:53:30.794Z",
+  "generatedAt": "2026-12-28T20:51:22.804Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -55,7 +55,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/tzsp-sniff/issues/44",
         "createdAt": "2026-12-15T02:41:23Z",
-        "updatedAt": "2026-12-21T16:25:03Z",
+        "updatedAt": "2026-12-28T17:29:12Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -84,7 +84,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
         "createdAt": "2026-12-08T15:45:45Z",
-        "updatedAt": "2026-12-27T11:19:45Z",
+        "updatedAt": "2026-12-28T13:30:52Z",
         "isPR": false,
         "draft": null,
         "labels": [],
