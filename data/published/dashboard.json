@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T02:11:52.055Z",
+  "generatedAt": "2026-12-28T09:53:30.794Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -625,9 +625,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-27T04:43:35Z",
-            "lastUpdatedAt": "2026-12-27T04:43:56Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/52058358445",
+            "runStartedAt": "2026-12-28T05:08:38Z",
+            "lastUpdatedAt": "2026-12-28T05:08:57Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/52229237977",
             "isHead": true
           }
         ]
@@ -852,7 +852,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/quickchr/pull/467",
             "createdAt": "2026-12-28T01:46:05Z",
-            "updatedAt": "2026-12-28T02:06:33Z",
+            "updatedAt": "2026-12-28T06:09:46Z",
             "isPR": true,
             "draft": false,
             "labels": [],
@@ -1217,8 +1217,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "afc66eb4330ecbc63818c24225cab220c630d0c8",
-        "headUrl": "https://github.com/tikoci/rosetta/commit/afc66eb4330ecbc63818c24225cab220c630d0c8",
+        "headSha": "fd45adf72432a092a7b8367abbcda3a5029069d1",
+        "headUrl": "https://github.com/tikoci/rosetta/commit/fd45adf72432a092a7b8367abbcda3a5029069d1",
         "workflows": [
           {
             "configured": "Test",
@@ -1227,14 +1227,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
+            "conclusion": "failure",
+            "lastConclusion": "failure",
             "headBranch": "main",
-            "headSha": "afc66eb4330ecbc63818c24225cab220c630d0c8",
+            "headSha": "fd45adf72432a092a7b8367abbcda3a5029069d1",
             "event": "push",
-            "runStartedAt": "2026-12-27T22:51:21Z",
-            "lastUpdatedAt": "2026-12-27T22:56:57Z",
-            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/52183900106",
+            "runStartedAt": "2026-12-28T05:36:18Z",
+            "lastUpdatedAt": "2026-12-28T05:51:21Z",
+            "lastUrl": "https://github.com/tikoci/rosetta/actions/runs/52232856332",
             "isHead": true
           },
           {
@@ -1300,36 +1300,23 @@
             "bot": 1
           },
           "prs": {
-            "total": 2,
-            "owner": 2,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 41,
+          "fetched": 40,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 287,
-            "title": "Search finds CLI Reference menus",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/pull/287",
-            "createdAt": "2026-12-27T22:58:13Z",
-            "updatedAt": "2026-12-28T02:09:16Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 286,
             "title": "Remove the Copilot Gate workflow",
@@ -1454,6 +1441,21 @@
               "enhancement"
             ],
             "milestone": null
+          },
+          {
+            "number": 261,
+            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/261",
+            "createdAt": "2026-11-29T02:05:47Z",
+            "updatedAt": "2026-11-29T02:05:47Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1462,7 +1464,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 39,
-        "totalPRs": 2,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1519,8 +1521,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "9973d872adf0d205b3f3227713d30e124a7571e4",
-        "headUrl": "https://github.com/tikoci/centrs/commit/9973d872adf0d205b3f3227713d30e124a7571e4",
+        "headSha": "84ba9af4a591bee241c6e5365f3c1b0a5d973a65",
+        "headUrl": "https://github.com/tikoci/centrs/commit/84ba9af4a591bee241c6e5365f3c1b0a5d973a65",
         "workflows": [
           {
             "configured": "CI",
@@ -1529,14 +1531,14 @@
             "present": true,
             "state": "ok",
             "status": "completed",
-            "conclusion": "failure",
-            "lastConclusion": "failure",
+            "conclusion": "success",
+            "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "9973d872adf0d205b3f3227713d30e124a7571e4",
+            "headSha": "84ba9af4a591bee241c6e5365f3c1b0a5d973a65",
             "event": "push",
-            "runStartedAt": "2026-12-28T00:39:55Z",
-            "lastUpdatedAt": "2026-12-28T00:59:13Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52184027195",
+            "runStartedAt": "2026-12-28T02:12:28Z",
+            "lastUpdatedAt": "2026-12-28T02:18:55Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52207739450",
             "isHead": true
           },
           {
@@ -1585,17 +1587,17 @@
             "bot": 0
           },
           "prs": {
-            "total": 4,
-            "owner": 4,
+            "total": 3,
+            "owner": 3,
             "external": 0,
             "bot": 0,
-            "ownerReady": 2,
+            "ownerReady": 1,
             "ownerDraft": 2,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 16,
+          "fetched": 15,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
@@ -1603,32 +1605,20 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 742,
-            "title": "fix(ssh): report a failed script as failed when RouterOS sends exit 0",
+            "number": 743,
+            "title": "execute: a script that fails after printing output returns ok: true over REST and native API",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/742",
-            "createdAt": "2026-12-27T23:28:12Z",
-            "updatedAt": "2026-12-28T00:29:56Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 741,
-            "title": "execute/ssh: a failed script can return ok: true, because RouterOS before 7.26beta3 sometimes sends exit 0",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/741",
-            "createdAt": "2026-12-27T23:07:29Z",
-            "updatedAt": "2026-12-28T00:22:38Z",
+            "url": "https://github.com/tikoci/centrs/issues/743",
+            "createdAt": "2026-12-28T02:13:46Z",
+            "updatedAt": "2026-12-28T02:13:46Z",
             "isPR": false,
             "draft": null,
             "labels": [
               "bug",
               "cmd-execute",
-              "proto-ssh"
+              "proto-rest-api",
+              "proto-native-api"
             ],
             "milestone": null
           },
@@ -1754,6 +1744,23 @@
               "proto-mac-telnet"
             ],
             "milestone": null
+          },
+          {
+            "number": 612,
+            "title": "CI: pilot snapshot-isolated CHR reuse for default integration fixtures",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/612",
+            "createdAt": "2026-11-03T05:46:27Z",
+            "updatedAt": "2026-11-11T21:43:54Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "QA",
+              "CI",
+              "provider-quickchr"
+            ],
+            "milestone": null
           }
         ]
       },
@@ -1762,7 +1769,7 @@
         "openIssues": 0,
         "openPRs": 0,
         "totalIssues": 12,
-        "totalPRs": 4,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -2287,7 +2294,7 @@
       ],
       "detail": "data/dashboard/donny.json",
       "ci": {
-        "state": "ok",
+        "state": "partial",
         "defaultBranch": "main",
         "headSha": "aec932da468351d1e13626db901b244d98362f39",
         "headUrl": "https://github.com/tikoci/donny/commit/aec932da468351d1e13626db901b244d98362f39",
@@ -2297,19 +2304,68 @@
             "name": "CI",
             "path": ".github/workflows/ci.yml",
             "present": true,
-            "state": "ok",
-            "status": "completed",
-            "conclusion": "success",
-            "lastConclusion": "success",
-            "headBranch": "main",
-            "headSha": "aec932da468351d1e13626db901b244d98362f39",
-            "event": "push",
-            "runStartedAt": "2026-04-28T21:47:21Z",
-            "lastUpdatedAt": "2026-11-30T21:38:09Z",
-            "lastUrl": "https://github.com/tikoci/donny/actions/runs/25079408013",
-            "isHead": true
+            "state": "unknown",
+            "status": null,
+            "conclusion": null,
+            "lastConclusion": null,
+            "headBranch": null,
+            "headSha": null,
+            "event": null,
+            "runStartedAt": null,
+            "lastUpdatedAt": null,
+            "lastUrl": null,
+            "isHead": null,
+            "error": "no runs on the default branch",
+            "lastKnownGood": {
+              "observedAt": "2026-12-28T02:11:52.055Z",
+              "value": {
+                "configured": "CI",
+                "name": "CI",
+                "path": ".github/workflows/ci.yml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "main",
+                "headSha": "aec932da468351d1e13626db901b244d98362f39",
+                "event": "push",
+                "runStartedAt": "2026-04-28T21:47:21Z",
+                "lastUpdatedAt": "2026-11-30T21:38:09Z",
+                "lastUrl": "https://github.com/tikoci/donny/actions/runs/25079408013",
+                "isHead": true
+              }
+            }
           }
-        ]
+        ],
+        "lastKnownGood": {
+          "observedAt": "2026-12-28T02:11:52.055Z",
+          "value": {
+            "state": "ok",
+            "defaultBranch": "main",
+            "headSha": "aec932da468351d1e13626db901b244d98362f39",
+            "headUrl": "https://github.com/tikoci/donny/commit/aec932da468351d1e13626db901b244d98362f39",
+            "workflows": [
+              {
+                "configured": "CI",
+                "name": "CI",
+                "path": ".github/workflows/ci.yml",
+                "present": true,
+                "state": "ok",
+                "status": "completed",
+                "conclusion": "success",
+                "lastConclusion": "success",
+                "headBranch": "main",
+                "headSha": "aec932da468351d1e13626db901b244d98362f39",
+                "event": "push",
+                "runStartedAt": "2026-04-28T21:47:21Z",
+                "lastUpdatedAt": "2026-11-30T21:38:09Z",
+                "lastUrl": "https://github.com/tikoci/donny/actions/runs/25079408013",
+                "isHead": true
+              }
+            ]
+          }
+        }
       },
       "work": {
         "state": "ok",
@@ -4427,24 +4483,6 @@
       ]
     },
     {
-      "id": "ci-default-branch-failing:centrs:CI",
-      "rule": "ci-default-branch-failing",
-      "severity": "failure",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: CI failure on main",
-      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
-      "evidence": [
-        "repos.centrs.ci.workflows[CI].conclusion=failure",
-        "repos.centrs.ci.workflows[CI].headSha=9973d872adf0d205b3f3227713d30e124a7571e4"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/52184027195"
-      ]
-    },
-    {
       "id": "ci-default-branch-failing:mikropkl:CHR-Packages",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -4499,6 +4537,24 @@
       ]
     },
     {
+      "id": "ci-default-branch-failing:rosetta:Test",
+      "rule": "ci-default-branch-failing",
+      "severity": "failure",
+      "category": "ci",
+      "repos": [
+        "rosetta"
+      ],
+      "summary": "rosetta: Test failure on main",
+      "detail": "The latest default-branch run completed with a failing conclusion. Only default-branch runs count here; PR-branch runs are excluded at collection time.",
+      "evidence": [
+        "repos.rosetta.ci.workflows[Test].conclusion=failure",
+        "repos.rosetta.ci.workflows[Test].headSha=fd45adf72432a092a7b8367abbcda3a5029069d1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/rosetta/actions/runs/52232856332"
+      ]
+    },
+    {
       "id": "ci-default-branch-failing:tzsp-sniff:CI",
       "rule": "ci-default-branch-failing",
       "severity": "failure",
@@ -4532,6 +4588,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/tzsp-sniff/actions/runs/52100432648"
+      ]
+    },
+    {
+      "id": "ci-no-default-runs:donny:CI",
+      "rule": "ci-no-default-runs",
+      "severity": "gap",
+      "category": "ci",
+      "repos": [
+        "donny"
+      ],
+      "summary": "donny: CI never ran on main",
+      "detail": "The workflow exists but has no runs on the default branch. There is no passing evidence either way — this answers 'is CI passing?' with unknown, not yes.",
+      "evidence": [
+        "repos.donny.ci.workflows[CI].state=unknown"
+      ],
+      "urls": [
+        "https://github.com/tikoci/donny/actions"
       ]
     },
     {
@@ -4680,10 +4753,10 @@
       "repos": [
         "centrs"
       ],
-      "summary": "centrs: 2 open maintainer PRs (2 drafts excluded)",
+      "summary": "centrs: 1 open maintainer PR (2 drafts excluded)",
       "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
       "evidence": [
-        "repos.centrs.work.counts.prs.ownerReady=2"
+        "repos.centrs.work.counts.prs.ownerReady=1"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/pulls"
@@ -4741,23 +4814,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:rosetta",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "rosetta"
-      ],
-      "summary": "rosetta: 1 open maintainer PR (1 draft excluded)",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.rosetta.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/rosetta/pulls"
-      ]
-    },
-    {
       "id": "ci-run-not-head:centrs:QA",
       "rule": "ci-run-not-head",
       "severity": "info",
@@ -4769,7 +4825,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[QA].headSha=c8ad71a37f5d0392a30cfbde9b61856c114ae604",
-        "repos.centrs.ci.headSha=9973d872adf0d205b3f3227713d30e124a7571e4"
+        "repos.centrs.ci.headSha=84ba9af4a591bee241c6e5365f3c1b0a5d973a65"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/52104746714"
@@ -4787,7 +4843,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.centrs.ci.workflows[Release].headSha=a6956d9ff9df9fdcfe941cff36206251f0488121",
-        "repos.centrs.ci.headSha=9973d872adf0d205b3f3227713d30e124a7571e4"
+        "repos.centrs.ci.headSha=84ba9af4a591bee241c6e5365f3c1b0a5d973a65"
       ],
       "urls": [
         "https://github.com/tikoci/centrs/actions/runs/49175562781"
@@ -4895,7 +4951,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Device Map Refresh].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=afc66eb4330ecbc63818c24225cab220c630d0c8"
+        "repos.rosetta.ci.headSha=fd45adf72432a092a7b8367abbcda3a5029069d1"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50874870692"
@@ -4913,7 +4969,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[QA].headSha=8a0238263ce34befb685a1c521db1ceb8d70a937",
-        "repos.rosetta.ci.headSha=afc66eb4330ecbc63818c24225cab220c630d0c8"
+        "repos.rosetta.ci.headSha=fd45adf72432a092a7b8367abbcda3a5029069d1"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/46683801736"
@@ -4931,7 +4987,7 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.rosetta.ci.workflows[Release].headSha=f6427f9405f3f3a3f6fb7c167b6ec75ad6eace9c",
-        "repos.rosetta.ci.headSha=afc66eb4330ecbc63818c24225cab220c630d0c8"
+        "repos.rosetta.ci.headSha=fd45adf72432a092a7b8367abbcda3a5029069d1"
       ],
       "urls": [
         "https://github.com/tikoci/rosetta/actions/runs/50831221148"
