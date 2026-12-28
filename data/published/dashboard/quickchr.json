@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-27T21:28:15.224Z",
+  "generatedAt": "2026-12-28T02:11:52.055Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,29 +77,59 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 46,
-        "owner": 46,
+        "total": 47,
+        "owner": 47,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 46,
+      "fetched": 48,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 467,
+        "title": "research(mlag): the sync storm from one MAC on two bonds, on 7.25.3 and 7.26rc4 (#466)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/467",
+        "createdAt": "2026-12-28T01:46:05Z",
+        "updatedAt": "2026-12-28T02:06:33Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 466,
+        "title": "research(mlag): does one MAC on two MLAG bonds start a sync storm (0x88B5) that outlives its cause? 7.25.3 vs 7.26rc4",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/466",
+        "createdAt": "2026-12-28T00:27:15Z",
+        "updatedAt": "2026-12-28T01:46:08Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:examples",
+          "P2",
+          "research"
+        ],
+        "milestone": null
+      },
       {
         "number": 460,
         "title": "snapshot.load(): don't cont after a loadvm that failed past QEMU's reset",

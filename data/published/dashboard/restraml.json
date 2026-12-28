@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-27T21:28:15.224Z",
+  "generatedAt": "2026-12-28T02:11:52.055Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -114,17 +114,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 15,
-        "owner": 15,
+        "total": 16,
+        "owner": 16,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 1,
+        "total": 1,
+        "owner": 0,
         "external": 1,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -138,16 +138,33 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 134,
-        "title": "Read OpenAPI argument descriptions from the CLI Reference",
+        "number": 136,
+        "title": "Rebuild published schemas to pick up the CLI Reference descriptions (#134), starting with 7.25.2 extra",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/restraml/pull/134",
-        "createdAt": "2026-12-27T18:27:49Z",
-        "updatedAt": "2026-12-27T21:18:57Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
+        "url": "https://github.com/tikoci/restraml/issues/136",
+        "createdAt": "2026-12-27T22:51:54Z",
+        "updatedAt": "2026-12-27T22:51:54Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "oas3"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 135,
+        "title": "openapi.json: GET responses and query parameters list the arguments of `get`, not the item's properties",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/restraml/issues/135",
+        "createdAt": "2026-12-27T21:33:59Z",
+        "updatedAt": "2026-12-27T21:33:59Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug"
+        ],
         "milestone": null
       },
       {
@@ -161,21 +178,6 @@
         "isPR": true,
         "draft": false,
         "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 132,
-        "title": "OpenAPI enrichment lost most argument descriptions: read them from rosetta's CLI Reference data",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/restraml/issues/132",
-        "createdAt": "2026-12-23T15:07:02Z",
-        "updatedAt": "2026-12-27T19:46:45Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug"
-        ],
         "milestone": null
       },
       {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-27T21:28:15.224Z",
+  "generatedAt": "2026-12-28T02:11:52.055Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,18 +9,18 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 40,
-        "owner": 39,
+        "total": 39,
+        "owner": 38,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
         "ownerReady": 1,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
@@ -33,28 +33,28 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 285,
-        "title": "Compare extractors on saved captures: tell our bugs from MikroTik's edits",
+        "number": 287,
+        "title": "Search finds CLI Reference menus",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/pull/285",
-        "createdAt": "2026-12-27T18:24:49Z",
-        "updatedAt": "2026-12-27T19:22:37Z",
+        "url": "https://github.com/tikoci/rosetta/pull/287",
+        "createdAt": "2026-12-27T22:58:13Z",
+        "updatedAt": "2026-12-28T02:09:16Z",
         "isPR": true,
         "draft": false,
         "labels": [],
         "milestone": null
       },
       {
-        "number": 283,
-        "title": "Save raw copies of the manual and compare extractors on them (B-0028 step 2)",
+        "number": 286,
+        "title": "Remove the Copilot Gate workflow",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/rosetta/issues/283",
-        "createdAt": "2026-12-25T19:17:22Z",
-        "updatedAt": "2026-12-27T19:16:52Z",
-        "isPR": false,
-        "draft": null,
+        "url": "https://github.com/tikoci/rosetta/pull/286",
+        "createdAt": "2026-12-27T22:52:14Z",
+        "updatedAt": "2026-12-27T22:53:44Z",
+        "isPR": true,
+        "draft": true,
         "labels": [],
         "milestone": null
       },

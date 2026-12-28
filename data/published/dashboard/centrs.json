@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-27T21:28:15.224Z",
+  "generatedAt": "2026-12-28T02:11:52.055Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,59 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 14,
-        "owner": 14,
+        "total": 12,
+        "owner": 12,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 5,
-        "owner": 5,
+        "total": 4,
+        "owner": 4,
         "external": 0,
         "bot": 0,
-        "ownerReady": 3,
+        "ownerReady": 2,
         "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 19,
+      "fetched": 16,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 742,
+        "title": "fix(ssh): report a failed script as failed when RouterOS sends exit 0",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/742",
+        "createdAt": "2026-12-27T23:28:12Z",
+        "updatedAt": "2026-12-28T00:29:56Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 741,
+        "title": "execute/ssh: a failed script can return ok: true, because RouterOS before 7.26beta3 sometimes sends exit 0",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/741",
+        "createdAt": "2026-12-27T23:07:29Z",
+        "updatedAt": "2026-12-28T00:22:38Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "cmd-execute",
+          "proto-ssh"
+        ],
+        "milestone": null
+      },
       {
         "number": 740,
         "title": "fix(cmr): name clients that match the labels but are not paired",
@@ -59,34 +89,6 @@
         "milestone": null
       },
       {
-        "number": 737,
-        "title": "docs(btest): record the UDP send limit and the leftovers of #172",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/737",
-        "createdAt": "2026-12-27T03:35:43Z",
-        "updatedAt": "2026-12-27T18:10:22Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "skip-review"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 736,
-        "title": "fix(devices)!: treat the CDB record type as WinBox's row number",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/736",
-        "createdAt": "2026-12-27T03:22:55Z",
-        "updatedAt": "2026-12-27T21:05:11Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
         "number": 735,
         "title": "test(cdb): check encryption against files saved by WinBox",
         "author": "mobileskyfi",
@@ -98,23 +100,6 @@
         "draft": false,
         "labels": [
           "skip-review"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 734,
-        "title": "devices: the CDB \"record type\" is a WinBox row number, so --match <record-type> picks the wrong record",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/734",
-        "createdAt": "2026-12-27T03:12:57Z",
-        "updatedAt": "2026-12-27T16:57:26Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "needs-decision",
-          "cmd-devices"
         ],
         "milestone": null
       },
@@ -183,23 +168,6 @@
           "provider-cmr"
         ],
         "milestone": "next"
-      },
-      {
-        "number": 652,
-        "title": "btest UDP: feedback-paced transmit is capped near 900 pps (~7 Mbps at 1000 B)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/652",
-        "createdAt": "2026-11-12T00:15:28Z",
-        "updatedAt": "2026-12-27T15:58:38Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-btest",
-          "proto-btest"
-        ],
-        "milestone": null
       },
       {
         "number": 624,
@@ -301,25 +269,6 @@
           "QA"
         ],
         "milestone": "horizon"
-      },
-      {
-        "number": 172,
-        "title": "btest UDP both no-feedback sender floods and current CHR topology lacks true bidirectional UDP coverage",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/172",
-        "createdAt": "2026-07-05T13:29:16Z",
-        "updatedAt": "2026-12-27T15:58:38Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-btest",
-          "QA",
-          "proto-btest",
-          "needs-research"
-        ],
-        "milestone": null
       },
       {
         "number": 69,

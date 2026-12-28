@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-27T21:28:15.224Z",
+  "generatedAt": "2026-12-28T02:11:52.055Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -16,10 +16,10 @@
       },
       "prs": {
         "total": 2,
-        "owner": 1,
+        "owner": 2,
         "external": 0,
-        "bot": 1,
-        "ownerReady": 0,
+        "bot": 0,
+        "ownerReady": 1,
         "ownerDraft": 1,
         "draftUnknown": false
       }
@@ -33,32 +33,29 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 5,
-        "title": "Run agents on scenarios, in a sandbox",
+        "number": 6,
+        "title": "Add a scenario with two internet providers",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/bench-routeros-tools/pull/5",
-        "createdAt": "2026-12-27T18:31:25Z",
-        "updatedAt": "2026-12-27T19:38:56Z",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/6",
+        "createdAt": "2026-12-28T01:22:49Z",
+        "updatedAt": "2026-12-28T01:22:57Z",
         "isPR": true,
         "draft": true,
         "labels": [],
         "milestone": null
       },
       {
-        "number": 4,
-        "title": "Bump markdownlint-cli2 from 0.24.2 to 0.25.0 in the bun group",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/bench-routeros-tools/pull/4",
-        "createdAt": "2026-12-27T16:19:12Z",
-        "updatedAt": "2026-12-27T16:19:13Z",
+        "number": 5,
+        "title": "Run agents on scenarios, in a sandbox",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/5",
+        "createdAt": "2026-12-27T18:31:25Z",
+        "updatedAt": "2026-12-28T01:36:19Z",
         "isPR": true,
         "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
+        "labels": [],
         "milestone": null
       },
       {
