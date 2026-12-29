@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-29T12:40:23.052Z",
+  "generatedAt": "2026-12-29T20:49:28.023Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,17 +77,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 48,
-        "owner": 48,
+        "total": 49,
+        "owner": 49,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 2,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 1,
         "draftUnknown": false
       }
@@ -101,29 +101,56 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 476,
-        "title": "examples(networka): run Networka on two CHRs, and have it notice a broken link",
+        "number": 482,
+        "title": "One RouterOS terminal reader for quickchr and centrs, starting from centrs' version",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/476",
-        "createdAt": "2026-12-29T05:58:53Z",
-        "updatedAt": "2026-12-29T06:56:53Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
+        "url": "https://github.com/tikoci/quickchr/issues/482",
+        "createdAt": "2026-12-29T19:53:40Z",
+        "updatedAt": "2026-12-29T19:53:40Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:library-api",
+          "P3",
+          "needs-decision",
+          "consumer:centrs"
+        ],
         "milestone": null
       },
       {
-        "number": 475,
-        "title": "research(networka): Networka against RouterOS, without containerlab",
+        "number": 481,
+        "title": "research(networka): corrections after the lab's last review (#473)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/475",
-        "createdAt": "2026-12-29T05:56:05Z",
-        "updatedAt": "2026-12-29T12:37:53Z",
+        "url": "https://github.com/tikoci/quickchr/pull/481",
+        "createdAt": "2026-12-29T19:43:12Z",
+        "updatedAt": "2026-12-29T20:40:32Z",
         "isPR": true,
-        "draft": false,
-        "labels": [],
+        "draft": true,
+        "labels": [
+          "skip-review"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 480,
+        "title": "start interrupted just after QEMU launches: stop and remove report success while the VM keeps running",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/480",
+        "createdAt": "2026-12-29T19:35:06Z",
+        "updatedAt": "2026-12-29T19:53:41Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "area:qemu",
+          "area:library-api",
+          "P2",
+          "consumer:centrs"
+        ],
         "milestone": null
       },
       {
@@ -140,23 +167,6 @@
           "enhancement",
           "area:networking",
           "P4"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 473,
-        "title": "Networka against RouterOS: a lab on quickchr, then an example",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/473",
-        "createdAt": "2026-12-29T04:39:43Z",
-        "updatedAt": "2026-12-29T04:39:43Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:examples",
-          "P3",
-          "research"
         ],
         "milestone": null
       },

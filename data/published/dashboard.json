@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T12:40:23.052Z",
+  "generatedAt": "2026-12-29T20:49:28.023Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -762,8 +762,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "68e3015fb2ab960f67a2be78b280497d633f69e4",
-        "headUrl": "https://github.com/tikoci/quickchr/commit/68e3015fb2ab960f67a2be78b280497d633f69e4",
+        "headSha": "39355dadfbca8765a71d45465a83d5b303add116",
+        "headUrl": "https://github.com/tikoci/quickchr/commit/39355dadfbca8765a71d45465a83d5b303add116",
         "workflows": [
           {
             "configured": "CI",
@@ -775,11 +775,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "68e3015fb2ab960f67a2be78b280497d633f69e4",
+            "headSha": "39355dadfbca8765a71d45465a83d5b303add116",
             "event": "push",
-            "runStartedAt": "2026-12-28T22:56:12Z",
-            "lastUpdatedAt": "2026-12-28T23:01:22Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52403546452",
+            "runStartedAt": "2026-12-29T20:33:36Z",
+            "lastUpdatedAt": "2026-12-29T20:38:51Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52608132945",
             "isHead": true
           },
           {
@@ -814,7 +814,7 @@
             "runStartedAt": "2026-12-29T12:35:54Z",
             "lastUpdatedAt": "2026-12-29T12:36:24Z",
             "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52521890095",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -822,17 +822,17 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 48,
-            "owner": 48,
+            "total": 49,
+            "owner": 49,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 2,
-            "owner": 2,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 1,
             "draftUnknown": false
           }
@@ -846,29 +846,56 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 476,
-            "title": "examples(networka): run Networka on two CHRs, and have it notice a broken link",
+            "number": 482,
+            "title": "One RouterOS terminal reader for quickchr and centrs, starting from centrs' version",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/476",
-            "createdAt": "2026-12-29T05:58:53Z",
-            "updatedAt": "2026-12-29T06:56:53Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
+            "url": "https://github.com/tikoci/quickchr/issues/482",
+            "createdAt": "2026-12-29T19:53:40Z",
+            "updatedAt": "2026-12-29T19:53:40Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "area:library-api",
+              "P3",
+              "needs-decision",
+              "consumer:centrs"
+            ],
             "milestone": null
           },
           {
-            "number": 475,
-            "title": "research(networka): Networka against RouterOS, without containerlab",
+            "number": 481,
+            "title": "research(networka): corrections after the lab's last review (#473)",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/pull/475",
-            "createdAt": "2026-12-29T05:56:05Z",
-            "updatedAt": "2026-12-29T12:37:53Z",
+            "url": "https://github.com/tikoci/quickchr/pull/481",
+            "createdAt": "2026-12-29T19:43:12Z",
+            "updatedAt": "2026-12-29T20:40:32Z",
             "isPR": true,
-            "draft": false,
-            "labels": [],
+            "draft": true,
+            "labels": [
+              "skip-review"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 480,
+            "title": "start interrupted just after QEMU launches: stop and remove report success while the VM keeps running",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/480",
+            "createdAt": "2026-12-29T19:35:06Z",
+            "updatedAt": "2026-12-29T19:53:41Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "area:qemu",
+              "area:library-api",
+              "P2",
+              "consumer:centrs"
+            ],
             "milestone": null
           },
           {
@@ -885,23 +912,6 @@
               "enhancement",
               "area:networking",
               "P4"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 473,
-            "title": "Networka against RouterOS: a lab on quickchr, then an example",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/473",
-            "createdAt": "2026-12-29T04:39:43Z",
-            "updatedAt": "2026-12-29T04:39:43Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "area:examples",
-              "P3",
-              "research"
             ],
             "milestone": null
           },
@@ -1020,8 +1030,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 48,
-        "totalPRs": 2,
+        "totalIssues": 49,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -1563,12 +1573,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "84ba9af4a591bee241c6e5365f3c1b0a5d973a65",
+            "headSha": "06aae0cd416675260d857d09c8d84165c0cd78d6",
             "event": "schedule",
-            "runStartedAt": "2026-12-28T14:38:38Z",
-            "lastUpdatedAt": "2026-12-28T15:19:44Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52317174302",
-            "isHead": false
+            "runStartedAt": "2026-12-29T13:46:29Z",
+            "lastUpdatedAt": "2026-12-29T14:28:21Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52533926775",
+            "isHead": true
           }
         ]
       },
@@ -1576,29 +1586,140 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 8,
-            "owner": 8,
+            "total": 12,
+            "owner": 12,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 3,
+            "owner": 3,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerReady": 1,
+            "ownerDraft": 2,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 8,
+          "fetched": 15,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 751,
+            "title": "fix(devices): use the CDB path saved in centrs.env",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/751",
+            "createdAt": "2026-12-29T20:11:11Z",
+            "updatedAt": "2026-12-29T20:49:10Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 750,
+            "title": "transfer: let --via sftp log in with the resolved password, so uploads over 60 KB need no SSH key",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/750",
+            "createdAt": "2026-12-29T20:00:10Z",
+            "updatedAt": "2026-12-29T20:06:54Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "cmd-transfer",
+              "proto-ssh",
+              "from-app-t3code"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 749,
+            "title": "docs: align with the PRs merged since 0.2.0-next.33",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/749",
+            "createdAt": "2026-12-29T19:58:36Z",
+            "updatedAt": "2026-12-29T20:17:52Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 748,
+            "title": "retrieve --oid: return the property → SNMP OID map over the API",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/748",
+            "createdAt": "2026-12-29T19:57:11Z",
+            "updatedAt": "2026-12-29T20:06:51Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement",
+              "cmd-retrieve",
+              "proto-snmp"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 747,
+            "title": "fix(devices): write a symlinked CDB through the link",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/747",
+            "createdAt": "2026-12-29T19:54:44Z",
+            "updatedAt": "2026-12-29T20:49:26Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 746,
+            "title": "devices and discover --save ignore a CDB path set in centrs.env, so records go to a different CDB than retrieve reads",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/746",
+            "createdAt": "2026-12-29T19:51:59Z",
+            "updatedAt": "2026-12-29T20:06:49Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "cmd-devices",
+              "cmd-settings",
+              "from-app-t3code"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 745,
+            "title": "devices: a write through a symlinked CDB replaces the link and leaves the real file unchanged",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/745",
+            "createdAt": "2026-12-29T19:51:58Z",
+            "updatedAt": "2026-12-29T20:27:58Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "hardening",
+              "cmd-devices",
+              "cmd-settings",
+              "from-app-t3code"
+            ],
+            "milestone": null
+          },
           {
             "number": 715,
             "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
@@ -1647,89 +1768,6 @@
               "cmd-explain"
             ],
             "milestone": null
-          },
-          {
-            "number": 624,
-            "title": "CHR integration: MAC-Telnet L2 tests flaky on main (console prompt timeout, MTWEI not ready)",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/624",
-            "createdAt": "2026-11-04T03:09:02Z",
-            "updatedAt": "2026-11-26T15:03:18Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "QA",
-              "proto-mac-telnet"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 612,
-            "title": "CI: pilot snapshot-isolated CHR reuse for default integration fixtures",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/612",
-            "createdAt": "2026-11-03T05:46:27Z",
-            "updatedAt": "2026-11-11T21:43:54Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "QA",
-              "CI",
-              "provider-quickchr"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 517,
-            "title": "btest-client: EC-SRP5 auth fails only in the full integration suite (\"server confirmation did not verify\")",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/517",
-            "createdAt": "2026-10-18T03:01:25Z",
-            "updatedAt": "2026-11-12T00:15:13Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-btest",
-              "QA",
-              "proto-btest",
-              "needs-research"
-            ],
-            "milestone": "horizon"
-          },
-          {
-            "number": 477,
-            "title": "text stdout is data: devices, settings, discover and explain still print Tips:/warnings on stdout",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/477",
-            "createdAt": "2026-10-16T00:07:50Z",
-            "updatedAt": "2026-11-11T22:20:08Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": "horizon"
-          },
-          {
-            "number": 69,
-            "title": "Windows unit tier: UDP-loopback tests fail with bind ENOTSUP 127.0.0.1 (centrs not Windows-clean)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/69",
-            "createdAt": "2026-06-20T17:08:37Z",
-            "updatedAt": "2026-11-11T22:20:03Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "hardening"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1737,8 +1775,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 8,
-        "totalPRs": 0,
+        "totalIssues": 12,
+        "totalPRs": 3,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3240,8 +3278,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 4,
-            "owner": 3,
+            "total": 7,
+            "owner": 6,
             "external": 1,
             "bot": 0
           },
@@ -3256,13 +3294,52 @@
           }
         },
         "page": {
-          "fetched": 5,
+          "fetched": 8,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 26,
+            "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/issues/26",
+            "createdAt": "2026-12-29T20:33:46Z",
+            "updatedAt": "2026-12-29T20:33:46Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 25,
+            "title": "WinBox terminal (mepty, `[76]`): ground login, data, flow control and close",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/issues/25",
+            "createdAt": "2026-12-29T20:33:45Z",
+            "updatedAt": "2026-12-29T20:33:45Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 24,
+            "title": "RoMON through an agent: ground the WinBox relay for centrs",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/issues/24",
+            "createdAt": "2026-12-29T19:55:01Z",
+            "updatedAt": "2026-12-29T20:34:17Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 18,
             "title": "MNDP: SwOS 2.7–2.20 announcements and RouterOS 7.25.3 receiver handling of TLVs 13, 17 and a missing TLV 19",
@@ -3278,12 +3355,12 @@
           },
           {
             "number": 17,
-            "title": "RoMON R0: harvest + static recon + plan",
+            "title": "RoMON R0 + R0.1: relay-first plan, sources and static leads",
             "author": "mobileskyfi",
             "authorClass": "owner",
             "url": "https://github.com/tikoci/m2ir/pull/17",
             "createdAt": "2026-11-30T18:31:29Z",
-            "updatedAt": "2026-11-30T18:36:43Z",
+            "updatedAt": "2026-12-29T20:45:56Z",
             "isPR": true,
             "draft": false,
             "labels": [],
@@ -3334,7 +3411,7 @@
         "state": "ok",
         "openIssues": 1,
         "openPRs": 0,
-        "totalIssues": 4,
+        "totalIssues": 7,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -3408,9 +3485,9 @@
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-28T13:28:35Z",
-            "lastUpdatedAt": "2026-12-28T13:30:55Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/52304965002",
+            "runStartedAt": "2026-12-29T12:51:58Z",
+            "lastUpdatedAt": "2026-12-29T12:55:10Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/52524554512",
             "isHead": true
           }
         ]
@@ -3494,7 +3571,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-28T13:30:52Z",
+            "updatedAt": "2026-12-29T12:55:08Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3683,9 +3760,9 @@
             "headBranch": "main",
             "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-28T16:52:01Z",
-            "lastUpdatedAt": "2026-12-28T16:52:18Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/52341178460",
+            "runStartedAt": "2026-12-29T15:09:12Z",
+            "lastUpdatedAt": "2026-12-29T15:09:32Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/52548943584",
             "isHead": true
           },
           {
@@ -3756,7 +3833,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/app-t3code/issues/91",
             "createdAt": "2026-12-22T14:14:58Z",
-            "updatedAt": "2026-12-28T16:52:16Z",
+            "updatedAt": "2026-12-29T15:09:29Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -4422,7 +4499,7 @@
         "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/52341178460"
+        "https://github.com/tikoci/app-t3code/actions/runs/52548943584"
       ]
     },
     {
@@ -4654,6 +4731,23 @@
       ]
     },
     {
+      "id": "work-maintainer-prs:centrs",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open maintainer PR (2 drafts excluded)",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
+      ]
+    },
+    {
       "id": "work-maintainer-prs:m2ir",
       "rule": "work-maintainer-prs",
       "severity": "pending",
@@ -4671,23 +4765,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:quickchr",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "quickchr"
-      ],
-      "summary": "quickchr: 1 open maintainer PR (1 draft excluded)",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.quickchr.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/quickchr/pulls"
-      ]
-    },
-    {
       "id": "work-external-prs:restraml",
       "rule": "work-external-prs",
       "severity": "pending",
@@ -4702,24 +4779,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=84ba9af4a591bee241c6e5365f3c1b0a5d973a65",
-        "repos.centrs.ci.headSha=06aae0cd416675260d857d09c8d84165c0cd78d6"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/52317174302"
       ]
     },
     {
@@ -4752,10 +4811,28 @@
       "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
       "evidence": [
         "repos.quickchr.ci.workflows[Release].headSha=092d1eef6c690087902abb4b39dd3a48db3b6732",
-        "repos.quickchr.ci.headSha=68e3015fb2ab960f67a2be78b280497d633f69e4"
+        "repos.quickchr.ci.headSha=39355dadfbca8765a71d45465a83d5b303add116"
       ],
       "urls": [
         "https://github.com/tikoci/quickchr/actions/runs/48811884980"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:quickchr:RouterOS-Versions",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "quickchr"
+      ],
+      "summary": "quickchr: RouterOS Versions latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.quickchr.ci.workflows[RouterOS Versions].headSha=68e3015fb2ab960f67a2be78b280497d633f69e4",
+        "repos.quickchr.ci.headSha=39355dadfbca8765a71d45465a83d5b303add116"
+      ],
+      "urls": [
+        "https://github.com/tikoci/quickchr/actions/runs/52521890095"
       ]
     },
     {
