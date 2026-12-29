@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-28T20:51:22.804Z",
+  "generatedAt": "2026-12-29T03:44:01.477Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,8 +77,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 47,
-        "owner": 47,
+        "total": 46,
+        "owner": 46,
         "external": 0,
         "bot": 0
       },
@@ -93,30 +93,13 @@
       }
     },
     "page": {
-      "fetched": 47,
+      "fetched": 46,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 469,
-        "title": "research(mlag): do looped frames since 7.26rc1 follow the lost peer session or the build?",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/469",
-        "createdAt": "2026-12-28T20:30:48Z",
-        "updatedAt": "2026-12-28T20:30:48Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "area:examples",
-          "P2",
-          "research"
-        ],
-        "milestone": null
-      },
       {
         "number": 460,
         "title": "snapshot.load(): don't cont after a loadvm that failed past QEMU's reset",

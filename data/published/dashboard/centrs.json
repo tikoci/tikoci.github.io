@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-28T20:51:22.804Z",
+  "generatedAt": "2026-12-29T03:44:01.477Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,23 +9,23 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 12,
-        "owner": 12,
+        "total": 9,
+        "owner": 9,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 3,
-        "owner": 3,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 1,
-        "ownerDraft": 2,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 10,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,13 +33,26 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 744,
+        "title": "fix(execute): report a script that fails after printing as failed",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/744",
+        "createdAt": "2026-12-29T01:36:53Z",
+        "updatedAt": "2026-12-29T03:44:05Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 743,
         "title": "execute: a script that fails after printing output returns ok: true over REST and native API",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/743",
         "createdAt": "2026-12-28T02:13:46Z",
-        "updatedAt": "2026-12-28T02:13:46Z",
+        "updatedAt": "2026-12-29T03:44:05Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -47,47 +60,6 @@
           "cmd-execute",
           "proto-rest-api",
           "proto-native-api"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 740,
-        "title": "fix(cmr): name clients that match the labels but are not paired",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/740",
-        "createdAt": "2026-12-27T17:15:11Z",
-        "updatedAt": "2026-12-27T18:27:51Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 739,
-        "title": "fix(cmr)!: match RouterOS 7.26's fleet-command policy and drop beta support",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/739",
-        "createdAt": "2026-12-27T17:09:50Z",
-        "updatedAt": "2026-12-27T18:19:15Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 735,
-        "title": "test(cdb): check encryption against files saved by WinBox",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/735",
-        "createdAt": "2026-12-27T03:13:06Z",
-        "updatedAt": "2026-12-27T15:59:36Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "skip-review"
         ],
         "milestone": null
       },
@@ -141,23 +113,6 @@
         "milestone": null
       },
       {
-        "number": 657,
-        "title": "execute --cmr: a client that matches the labels but isn't paired is silently left out",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/657",
-        "createdAt": "2026-11-12T04:33:20Z",
-        "updatedAt": "2026-12-27T17:01:07Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-execute",
-          "provider-cmr"
-        ],
-        "milestone": "next"
-      },
-      {
         "number": 624,
         "title": "CHR integration: MAC-Telnet L2 tests flaky on main (console prompt timeout, MTWEI not ready)",
         "author": "Amm0Bot",
@@ -191,24 +146,6 @@
         "milestone": null
       },
       {
-        "number": 527,
-        "title": "CMR: move to the 7.26 release candidates and match RouterOS's fleet-command policy",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/527",
-        "createdAt": "2026-10-19T14:02:52Z",
-        "updatedAt": "2026-12-27T17:09:52Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-execute",
-          "cmd-api",
-          "provider-cmr"
-        ],
-        "milestone": "horizon"
-      },
-      {
         "number": 517,
         "title": "btest-client: EC-SRP5 auth fails only in the full integration suite (\"server confirmation did not verify\")",
         "author": "mobileskyfi",
@@ -239,22 +176,6 @@
         "draft": null,
         "labels": [
           "enhancement"
-        ],
-        "milestone": "horizon"
-      },
-      {
-        "number": 262,
-        "title": "winbox-cdb: encrypted-sample tests read from .scratch/ and silently skip everywhere else",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/262",
-        "createdAt": "2026-08-11T01:53:02Z",
-        "updatedAt": "2026-12-27T15:59:10Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "hardening",
-          "QA"
         ],
         "milestone": "horizon"
       },

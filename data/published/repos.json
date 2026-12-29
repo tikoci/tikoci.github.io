@@ -3,7 +3,7 @@
     "name": "bench-routeros-tools",
     "description": "Benchmark RouterOS agent-support strategies across MCPs, skills, and retrieval.",
     "stars": 2,
-    "language": "TypeScript",
+    "language": "RouterOS Script",
     "topics": [],
     "html_url": "https://github.com/tikoci/bench-routeros-tools",
     "category": "ai"
