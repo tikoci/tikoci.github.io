@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-29T03:44:01.477Z",
+  "generatedAt": "2026-12-29T12:40:23.052Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,29 +77,89 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 46,
-        "owner": 46,
+        "total": 48,
+        "owner": 48,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
-        "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerReady": 1,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 46,
+      "fetched": 50,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 476,
+        "title": "examples(networka): run Networka on two CHRs, and have it notice a broken link",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/476",
+        "createdAt": "2026-12-29T05:58:53Z",
+        "updatedAt": "2026-12-29T06:56:53Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 475,
+        "title": "research(networka): Networka against RouterOS, without containerlab",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/pull/475",
+        "createdAt": "2026-12-29T05:56:05Z",
+        "updatedAt": "2026-12-29T12:37:53Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 474,
+        "title": "networking: choose a NIC's MAC address at creation, so a RouterOS backup restores on a rebuilt CHR",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/474",
+        "createdAt": "2026-12-29T05:36:50Z",
+        "updatedAt": "2026-12-29T05:36:50Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement",
+          "area:networking",
+          "P4"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 473,
+        "title": "Networka against RouterOS: a lab on quickchr, then an example",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/473",
+        "createdAt": "2026-12-29T04:39:43Z",
+        "updatedAt": "2026-12-29T04:39:43Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:examples",
+          "P3",
+          "research"
+        ],
+        "milestone": null
+      },
       {
         "number": 460,
         "title": "snapshot.load(): don't cont after a loadvm that failed past QEMU's reset",

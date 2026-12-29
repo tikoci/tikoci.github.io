@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-29T03:44:01.477Z",
+  "generatedAt": "2026-12-29T12:40:23.052Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,60 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 9,
-        "owner": 9,
+        "total": 8,
+        "owner": 8,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 10,
+      "fetched": 8,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 744,
-        "title": "fix(execute): report a script that fails after printing as failed",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/744",
-        "createdAt": "2026-12-29T01:36:53Z",
-        "updatedAt": "2026-12-29T03:44:05Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 743,
-        "title": "execute: a script that fails after printing output returns ok: true over REST and native API",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/743",
-        "createdAt": "2026-12-28T02:13:46Z",
-        "updatedAt": "2026-12-29T03:44:05Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-execute",
-          "proto-rest-api",
-          "proto-native-api"
-        ],
-        "milestone": null
-      },
       {
         "number": 715,
         "title": "explain: nested named braces take quadratic time; a scope comment in a string's bracket is a false fail",
