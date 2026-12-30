@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-30T17:42:25.500Z",
+  "generatedAt": "2026-12-30T23:41:07.299Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,17 +9,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 10,
-        "owner": 10,
+        "total": 11,
+        "owner": 11,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
+        "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -33,33 +33,39 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 752,
-        "title": "feat(transfer): log in to SFTP with the resolved password (#750)",
+        "number": 754,
+        "title": "Flaky on Windows: btest UDP loopback tests pick a port Windows will not bind (EACCES)",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/752",
-        "createdAt": "2026-12-30T03:56:02Z",
-        "updatedAt": "2026-12-30T16:24:21Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 750,
-        "title": "transfer: let --via sftp log in with the resolved password, so uploads over 60 KB need no SSH key",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/750",
-        "createdAt": "2026-12-29T20:00:10Z",
-        "updatedAt": "2026-12-30T15:35:48Z",
+        "url": "https://github.com/tikoci/centrs/issues/754",
+        "createdAt": "2026-12-30T20:48:50Z",
+        "updatedAt": "2026-12-30T20:48:50Z",
         "isPR": false,
         "draft": null,
         "labels": [
-          "enhancement",
-          "cmd-transfer",
+          "bug",
+          "cmd-btest",
+          "CI"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 753,
+        "title": "execute/terminal: a --quickchr target over ssh still reads the user's OpenSSH configuration",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/753",
+        "createdAt": "2026-12-30T20:48:45Z",
+        "updatedAt": "2026-12-30T20:48:45Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "hardening",
+          "cmd-execute",
+          "cmd-terminal",
           "proto-ssh",
-          "from-app-t3code"
+          "provider-quickchr"
         ],
         "milestone": null
       },

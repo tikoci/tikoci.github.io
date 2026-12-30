@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T17:42:25.500Z",
+  "generatedAt": "2026-12-30T23:41:07.299Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4864
+    "rateLimitRemaining": 4865
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -1543,8 +1543,8 @@
       "ci": {
         "state": "ok",
         "defaultBranch": "main",
-        "headSha": "8601eea4e99ec55338771edf379f5a9552397f63",
-        "headUrl": "https://github.com/tikoci/centrs/commit/8601eea4e99ec55338771edf379f5a9552397f63",
+        "headSha": "101ebee8cc2349f5ee8b0af1610f10e620f0dd0a",
+        "headUrl": "https://github.com/tikoci/centrs/commit/101ebee8cc2349f5ee8b0af1610f10e620f0dd0a",
         "workflows": [
           {
             "configured": "CI",
@@ -1556,11 +1556,11 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "8601eea4e99ec55338771edf379f5a9552397f63",
+            "headSha": "101ebee8cc2349f5ee8b0af1610f10e620f0dd0a",
             "event": "push",
-            "runStartedAt": "2026-12-30T00:27:04Z",
-            "lastUpdatedAt": "2026-12-30T00:33:46Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52645820207",
+            "runStartedAt": "2026-12-30T20:48:35Z",
+            "lastUpdatedAt": "2026-12-30T20:52:08Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52837088412",
             "isHead": true
           },
           {
@@ -1578,7 +1578,7 @@
             "runStartedAt": "2026-12-30T00:27:09Z",
             "lastUpdatedAt": "2026-12-30T01:10:26Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52645833193",
-            "isHead": true
+            "isHead": false
           },
           {
             "configured": "QA",
@@ -1595,7 +1595,7 @@
             "runStartedAt": "2026-12-30T12:58:40Z",
             "lastUpdatedAt": "2026-12-30T13:39:05Z",
             "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52754876232",
-            "isHead": true
+            "isHead": false
           }
         ]
       },
@@ -1603,17 +1603,17 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 10,
-            "owner": 10,
+            "total": 11,
+            "owner": 11,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
+            "ownerReady": 0,
             "ownerDraft": 0,
             "draftUnknown": false
           }
@@ -1627,33 +1627,39 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 752,
-            "title": "feat(transfer): log in to SFTP with the resolved password (#750)",
+            "number": 754,
+            "title": "Flaky on Windows: btest UDP loopback tests pick a port Windows will not bind (EACCES)",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/pull/752",
-            "createdAt": "2026-12-30T03:56:02Z",
-            "updatedAt": "2026-12-30T16:24:21Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [],
-            "milestone": null
-          },
-          {
-            "number": 750,
-            "title": "transfer: let --via sftp log in with the resolved password, so uploads over 60 KB need no SSH key",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/750",
-            "createdAt": "2026-12-29T20:00:10Z",
-            "updatedAt": "2026-12-30T15:35:48Z",
+            "url": "https://github.com/tikoci/centrs/issues/754",
+            "createdAt": "2026-12-30T20:48:50Z",
+            "updatedAt": "2026-12-30T20:48:50Z",
             "isPR": false,
             "draft": null,
             "labels": [
-              "enhancement",
-              "cmd-transfer",
+              "bug",
+              "cmd-btest",
+              "CI"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 753,
+            "title": "execute/terminal: a --quickchr target over ssh still reads the user's OpenSSH configuration",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/753",
+            "createdAt": "2026-12-30T20:48:45Z",
+            "updatedAt": "2026-12-30T20:48:45Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "hardening",
+              "cmd-execute",
+              "cmd-terminal",
               "proto-ssh",
-              "from-app-t3code"
+              "provider-quickchr"
             ],
             "milestone": null
           },
@@ -1796,8 +1802,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 10,
-        "totalPRs": 1,
+        "totalIssues": 11,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3309,8 +3315,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 1,
-            "ownerDraft": 0,
+            "ownerReady": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
@@ -3323,15 +3329,15 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 30,
-            "title": "feat(romon): W3 and open secrets cases reviewed and promoted",
+            "number": 31,
+            "title": "feat(romon): W4 link lifetime and session slots measured",
             "author": "mobileskyfi",
             "authorClass": "owner",
-            "url": "https://github.com/tikoci/m2ir/pull/30",
-            "createdAt": "2026-12-30T02:54:28Z",
-            "updatedAt": "2026-12-30T04:05:57Z",
+            "url": "https://github.com/tikoci/m2ir/pull/31",
+            "createdAt": "2026-12-30T21:31:26Z",
+            "updatedAt": "2026-12-30T21:32:24Z",
             "isPR": true,
-            "draft": false,
+            "draft": true,
             "labels": [],
             "milestone": null
           },
@@ -4770,40 +4776,6 @@
       ]
     },
     {
-      "id": "work-maintainer-prs:centrs",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.centrs.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/pulls"
-      ]
-    },
-    {
-      "id": "work-maintainer-prs:m2ir",
-      "rule": "work-maintainer-prs",
-      "severity": "pending",
-      "category": "work",
-      "repos": [
-        "m2ir"
-      ],
-      "summary": "m2ir: 1 open maintainer PR",
-      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
-      "evidence": [
-        "repos.m2ir.work.counts.prs.ownerReady=1"
-      ],
-      "urls": [
-        "https://github.com/tikoci/m2ir/pulls"
-      ]
-    },
-    {
       "id": "work-external-prs:quickchr",
       "rule": "work-external-prs",
       "severity": "pending",
@@ -4835,6 +4807,42 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/pulls"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:centrs:QA",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: QA latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[QA].headSha=8601eea4e99ec55338771edf379f5a9552397f63",
+        "repos.centrs.ci.headSha=101ebee8cc2349f5ee8b0af1610f10e620f0dd0a"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/52754876232"
+      ]
+    },
+    {
+      "id": "ci-run-not-head:centrs:Release",
+      "rule": "ci-run-not-head",
+      "severity": "info",
+      "category": "ci",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: Release latest run is not on the current head commit",
+      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
+      "evidence": [
+        "repos.centrs.ci.workflows[Release].headSha=8601eea4e99ec55338771edf379f5a9552397f63",
+        "repos.centrs.ci.headSha=101ebee8cc2349f5ee8b0af1610f10e620f0dd0a"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/actions/runs/52645833193"
       ]
     },
     {
