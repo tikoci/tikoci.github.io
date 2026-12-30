@@ -98,11 +98,20 @@ jobs:
           # Preserve public dotfiles included by v3.
           include-hidden-files: true
 
+      # deploy-pages looks its artifact up once, and a just-finalized artifact
+      # can be missing from that listing: 0.3 s after upload it failed 17 of
+      # 200 deploys (2026-11-04 to 12-30), and upstream reports up to 46 s.
+      # Polling the REST API does not help: it can list the artifact while
+      # that lookup still misses it. Drop this once deploy-pages retries the
+      # lookup: https://github.com/actions/deploy-pages/issues/451
+      - name: Wait for the artifact listing
+        run: sleep 60
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         with:
-          timeout: 900000
+          timeout: 600000 # the action's maximum
 
       - name: Deployment recovery instructions
         if: failure()
@@ -110,7 +119,8 @@ jobs:
           cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'
           ### Deployment failed
           Inspect the failed step before changing code. If validation and artifact upload
-          passed but Pages timed out, start a **new run** from main:
+          passed but Pages timed out or found no `github-pages` artifact, start a
+          **new run** from main:
           ```sh
           gh workflow run deploy-pages.yaml --ref main
           ```

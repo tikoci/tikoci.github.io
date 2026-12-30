@@ -33,7 +33,7 @@ gh workflow run deploy-pages.yaml --ref main -f refresh=pages
 
 The `refresh` choice replaces the old manual `pages` boolean. Both CI workflows
 run `bun run check`, and Bun is pinned once in `package.json`. The deploy workflow
-serializes runs, gives Pages up to 15 minutes, and has a 45-minute job limit.
+serializes runs, gives Pages up to 10 minutes, and has a 45-minute job limit.
 IndexNow submission is bounded and optional; its failure does not undo a deployment.
 
 ## Recover a failed deployment
@@ -49,6 +49,13 @@ If validation and upload passed but Pages stayed at `syncing_files` or
 command above. Do not use **Re-run jobs** or `gh run rerun` for this workflow.
 Reruns are rejected before checkout: attempts share artifacts and re-uploading can
 leave two named `github-pages`, which `deploy-pages` refuses. PR checks may be rerun.
+
+If the deploy step says `No artifacts named "github-pages" were found` right after
+a successful upload, the artifact was not listed yet
+([deploy-pages #451](https://github.com/actions/deploy-pages/issues/451)). The
+workflow waits a minute before deploying to avoid this. If it still happens, start
+the same fresh default run.
+
 Repeated service timeouts need their deployment logs and GitHub Status checked;
 avoid a retry loop or unrelated site changes. Failed runs include these recovery
 instructions in their job summary.
