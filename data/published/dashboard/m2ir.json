@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2026-12-30T01:54:16.288Z",
+  "generatedAt": "2026-12-30T09:25:46.363Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,13 +33,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 29,
-        "title": "feat(romon): W2 and R3 reviewed and promoted — relay routing and secrets",
+        "number": 30,
+        "title": "feat(romon): W3 and open secrets cases reviewed and promoted",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/pull/29",
-        "createdAt": "2026-12-30T00:51:28Z",
-        "updatedAt": "2026-12-30T01:46:10Z",
+        "url": "https://github.com/tikoci/m2ir/pull/30",
+        "createdAt": "2026-12-30T02:54:28Z",
+        "updatedAt": "2026-12-30T04:05:57Z",
         "isPR": true,
         "draft": false,
         "labels": [],

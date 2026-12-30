@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2026-12-30T01:54:16.288Z",
+  "generatedAt": "2026-12-30T09:25:46.363Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -120,9 +120,9 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
+        "total": 2,
         "owner": 0,
-        "external": 1,
+        "external": 2,
         "bot": 0,
         "ownerReady": 0,
         "ownerDraft": 0,
@@ -130,13 +130,26 @@
       }
     },
     "page": {
-      "fetched": 17,
+      "fetched": 18,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 137,
+        "title": "Rank beta below rc in compareVersions",
+        "author": "DBrotkatze",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/restraml/pull/137",
+        "createdAt": "2026-12-30T03:49:21Z",
+        "updatedAt": "2026-12-30T03:52:50Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 136,
         "title": "Rebuild published schemas to pick up the CLI Reference descriptions (#134), starting with 7.25.2 extra",

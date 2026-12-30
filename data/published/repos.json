@@ -1,5 +1,28 @@
 [
   {
+    "name": "quickchr",
+    "description": "`quickchr` - Fastest path to MikroTik RouterOS CHR instance for testing and scripts -– agent ready, human friendly",
+    "stars": 13,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "automation",
+      "bun",
+      "chr",
+      "claude-ai",
+      "cli",
+      "copilot-enabled",
+      "mikrotik",
+      "routeros",
+      "testing-library",
+      "testing-tools",
+      "tikoci",
+      "wizard"
+    ],
+    "html_url": "https://github.com/tikoci/quickchr",
+    "category": "virtualization"
+  },
+  {
     "name": "bench-routeros-tools",
     "description": "Benchmark RouterOS agent-support strategies across MCPs, skills, and retrieval.",
     "stars": 2,
@@ -142,29 +165,6 @@
       "uefi"
     ],
     "html_url": "https://github.com/tikoci/fat-chr",
-    "category": "virtualization"
-  },
-  {
-    "name": "quickchr",
-    "description": "`quickchr` - Fastest path to MikroTik RouterOS CHR instance for testing and scripts -– agent ready, human friendly",
-    "stars": 12,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "automation",
-      "bun",
-      "chr",
-      "claude-ai",
-      "cli",
-      "copilot-enabled",
-      "mikrotik",
-      "routeros",
-      "testing-library",
-      "testing-tools",
-      "tikoci",
-      "wizard"
-    ],
-    "html_url": "https://github.com/tikoci/quickchr",
     "category": "virtualization"
   },
   {

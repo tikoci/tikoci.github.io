@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-30T01:54:16.288Z",
+  "generatedAt": "2026-12-30T09:25:46.363Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,17 +15,17 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 10,
+      "fetched": 11,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,13 +33,26 @@
     "pullsEnriched": true,
     "items": [
       {
+        "number": 752,
+        "title": "feat(transfer): log in to SFTP with the resolved password (#750)",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/752",
+        "createdAt": "2026-12-30T03:56:02Z",
+        "updatedAt": "2026-12-30T03:56:11Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
         "number": 750,
         "title": "transfer: let --via sftp log in with the resolved password, so uploads over 60 KB need no SSH key",
         "author": "mobileskyfi",
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/750",
         "createdAt": "2026-12-29T20:00:10Z",
-        "updatedAt": "2026-12-29T20:06:54Z",
+        "updatedAt": "2026-12-30T03:56:04Z",
         "isPR": false,
         "draft": null,
         "labels": [
