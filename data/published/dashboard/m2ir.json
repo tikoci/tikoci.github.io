@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2026-12-29T20:49:28.023Z",
+  "generatedAt": "2026-12-30T01:54:16.288Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -32,6 +32,19 @@
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 29,
+        "title": "feat(romon): W2 and R3 reviewed and promoted — relay routing and secrets",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/m2ir/pull/29",
+        "createdAt": "2026-12-30T00:51:28Z",
+        "updatedAt": "2026-12-30T01:46:10Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 26,
         "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
@@ -65,7 +78,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/m2ir/issues/24",
         "createdAt": "2026-12-29T19:55:01Z",
-        "updatedAt": "2026-12-29T20:34:17Z",
+        "updatedAt": "2026-12-29T21:45:23Z",
         "isPR": false,
         "draft": null,
         "labels": [],
@@ -81,19 +94,6 @@
         "updatedAt": "2026-12-19T14:55:55Z",
         "isPR": false,
         "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 17,
-        "title": "RoMON R0 + R0.1: relay-first plan, sources and static leads",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/pull/17",
-        "createdAt": "2026-11-30T18:31:29Z",
-        "updatedAt": "2026-12-29T20:45:56Z",
-        "isPR": true,
-        "draft": false,
         "labels": [],
         "milestone": null
       },

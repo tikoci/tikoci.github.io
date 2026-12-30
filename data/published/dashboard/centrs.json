@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2026-12-29T20:49:28.023Z",
+  "generatedAt": "2026-12-30T01:54:16.288Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,42 +9,29 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 12,
-        "owner": 12,
+        "total": 10,
+        "owner": 10,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 3,
-        "owner": 3,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
-        "ownerReady": 1,
-        "ownerDraft": 2,
+        "ownerReady": 0,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 15,
+      "fetched": 10,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 751,
-        "title": "fix(devices): use the CDB path saved in centrs.env",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/751",
-        "createdAt": "2026-12-29T20:11:11Z",
-        "updatedAt": "2026-12-29T20:49:10Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 750,
         "title": "transfer: let --via sftp log in with the resolved password, so uploads over 60 KB need no SSH key",
@@ -64,19 +51,6 @@
         "milestone": null
       },
       {
-        "number": 749,
-        "title": "docs: align with the PRs merged since 0.2.0-next.33",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/749",
-        "createdAt": "2026-12-29T19:58:36Z",
-        "updatedAt": "2026-12-29T20:17:52Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
-      {
         "number": 748,
         "title": "retrieve --oid: return the property → SNMP OID map over the API",
         "author": "mobileskyfi",
@@ -90,56 +64,6 @@
           "enhancement",
           "cmd-retrieve",
           "proto-snmp"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 747,
-        "title": "fix(devices): write a symlinked CDB through the link",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/pull/747",
-        "createdAt": "2026-12-29T19:54:44Z",
-        "updatedAt": "2026-12-29T20:49:26Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 746,
-        "title": "devices and discover --save ignore a CDB path set in centrs.env, so records go to a different CDB than retrieve reads",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/746",
-        "createdAt": "2026-12-29T19:51:59Z",
-        "updatedAt": "2026-12-29T20:06:49Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "cmd-devices",
-          "cmd-settings",
-          "from-app-t3code"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 745,
-        "title": "devices: a write through a symlinked CDB replaces the link and leaves the real file unchanged",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/centrs/issues/745",
-        "createdAt": "2026-12-29T19:51:58Z",
-        "updatedAt": "2026-12-29T20:27:58Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "hardening",
-          "cmd-devices",
-          "cmd-settings",
-          "from-app-t3code"
         ],
         "milestone": null
       },

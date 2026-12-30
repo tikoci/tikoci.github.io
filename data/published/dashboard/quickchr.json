@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-29T20:49:28.023Z",
+  "generatedAt": "2026-12-30T01:54:16.288Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,29 +77,42 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 49,
-        "owner": 49,
+        "total": 48,
+        "owner": 48,
         "external": 0,
         "bot": 0
       },
       "prs": {
         "total": 1,
-        "owner": 1,
-        "external": 0,
+        "owner": 0,
+        "external": 1,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 50,
+      "fetched": 49,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 485,
+        "title": "fix(cli): document --via console in exec help and validate --via values",
+        "author": "DBrotkatze",
+        "authorClass": "external",
+        "url": "https://github.com/tikoci/quickchr/pull/485",
+        "createdAt": "2026-12-29T23:25:11Z",
+        "updatedAt": "2026-12-29T23:28:15Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 482,
         "title": "One RouterOS terminal reader for quickchr and centrs, starting from centrs' version",
@@ -115,40 +128,6 @@
           "area:library-api",
           "P3",
           "needs-decision",
-          "consumer:centrs"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 481,
-        "title": "research(networka): corrections after the lab's last review (#473)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/pull/481",
-        "createdAt": "2026-12-29T19:43:12Z",
-        "updatedAt": "2026-12-29T20:40:32Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [
-          "skip-review"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 480,
-        "title": "start interrupted just after QEMU launches: stop and remove report success while the VM keeps running",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/quickchr/issues/480",
-        "createdAt": "2026-12-29T19:35:06Z",
-        "updatedAt": "2026-12-29T19:53:41Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [
-          "bug",
-          "area:qemu",
-          "area:library-api",
-          "P2",
           "consumer:centrs"
         ],
         "milestone": null
