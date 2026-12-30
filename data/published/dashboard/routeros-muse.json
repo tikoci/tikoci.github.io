@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-muse",
-  "generatedAt": "2026-12-30T09:25:46.363Z",
+  "generatedAt": "2026-12-30T17:42:25.500Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -39,7 +39,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/routeros-muse/pull/11",
         "createdAt": "2026-12-23T17:05:17Z",
-        "updatedAt": "2026-12-23T17:05:19Z",
+        "updatedAt": "2026-12-30T17:05:06Z",
         "isPR": true,
         "draft": false,
         "labels": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2026-12-30T09:25:46.363Z",
+  "generatedAt": "2026-12-30T17:42:25.500Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -54,7 +54,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/app-t3code/issues/91",
         "createdAt": "2026-12-22T14:14:58Z",
-        "updatedAt": "2026-12-29T15:09:29Z",
+        "updatedAt": "2026-12-30T14:28:45Z",
         "isPR": false,
         "draft": null,
         "labels": [
