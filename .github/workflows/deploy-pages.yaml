@@ -99,11 +99,14 @@ jobs:
           include-hidden-files: true
 
       # deploy-pages looks its artifact up once, and a just-finalized artifact
-      # can be missing from that listing: 0.3 s after upload it failed 17 of
-      # 200 deploys (2026-11-04 to 12-30), and upstream reports up to 46 s.
-      # Polling the REST API does not help: it can list the artifact while
-      # that lookup still misses it. Drop this once deploy-pages retries the
-      # lookup: https://github.com/actions/deploy-pages/issues/451
+      # can be missing from that listing: 17 of 200 deploys (2026-11-04 to
+      # 12-30) failed that way, less than a second after the upload. A minute
+      # is a mitigation, not a bound: upstream, one lookup missed at 0.4 s and
+      # the next, at 46 s, succeeded. Polling the REST API does not help: it
+      # can list the artifact while that lookup still misses it. Drop this once
+      # the pinned deploy-pages deploys by artifact ID, or retries the lookup
+      # for long enough here (the proposed fix waits 15 s in all):
+      # https://github.com/actions/deploy-pages/issues/451
       - name: Wait for the artifact listing
         run: sleep 60
 
