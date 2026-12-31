@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "rosetta",
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 39,
-        "owner": 38,
+        "total": 40,
+        "owner": 39,
         "external": 0,
         "bot": 1
       },
@@ -25,13 +25,26 @@
       }
     },
     "page": {
-      "fetched": 40,
+      "fetched": 41,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 288,
+        "title": "Surface RouterOS error messages from m2ir, and review what else is worth a dataset",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/rosetta/issues/288",
+        "createdAt": "2026-12-31T17:57:34Z",
+        "updatedAt": "2026-12-31T17:57:34Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 286,
         "title": "Remove the Copilot Gate workflow",

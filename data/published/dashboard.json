@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4869
+    "rateLimitRemaining": 4865
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -832,8 +832,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 48,
-            "owner": 48,
+            "total": 49,
+            "owner": 49,
             "external": 0,
             "bot": 0
           },
@@ -848,13 +848,30 @@
           }
         },
         "page": {
-          "fetched": 49,
+          "fetched": 50,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 486,
+            "title": "Lab: does scriptable safe mode undo a change that cuts off its own access?",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/quickchr/issues/486",
+            "createdAt": "2026-12-31T17:57:36Z",
+            "updatedAt": "2026-12-31T18:00:23Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "area:examples",
+              "P2",
+              "research"
+            ],
+            "milestone": null
+          },
           {
             "number": 485,
             "title": "fix(cli): document --via console in exec help and validate --via values",
@@ -1012,23 +1029,6 @@
               "consumer:app-t3code"
             ],
             "milestone": null
-          },
-          {
-            "number": 432,
-            "title": "examples(mlag): spanning tree on (RSTP/MSTP) with an access switch — cross-check narrowin's 7.26 numbers",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/quickchr/issues/432",
-            "createdAt": "2026-12-07T13:40:45Z",
-            "updatedAt": "2026-12-08T13:35:07Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement",
-              "area:examples",
-              "P3"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1036,7 +1036,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 1,
-        "totalIssues": 48,
+        "totalIssues": 49,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -1316,8 +1316,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 39,
-            "owner": 38,
+            "total": 40,
+            "owner": 39,
             "external": 0,
             "bot": 1
           },
@@ -1332,13 +1332,26 @@
           }
         },
         "page": {
-          "fetched": 40,
+          "fetched": 41,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 288,
+            "title": "Surface RouterOS error messages from m2ir, and review what else is worth a dataset",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/rosetta/issues/288",
+            "createdAt": "2026-12-31T17:57:34Z",
+            "updatedAt": "2026-12-31T17:57:34Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 286,
             "title": "Remove the Copilot Gate workflow",
@@ -1463,21 +1476,6 @@
               "enhancement"
             ],
             "milestone": null
-          },
-          {
-            "number": 261,
-            "title": "Expose skills using the MCP Skills extension resource layout (skill://<name>/SKILL.md)",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/rosetta/issues/261",
-            "createdAt": "2026-11-29T02:05:47Z",
-            "updatedAt": "2026-11-29T02:05:47Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": null
           }
         ]
       },
@@ -1485,7 +1483,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 39,
+        "totalIssues": 40,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -1613,8 +1611,8 @@
             "owner": 1,
             "external": 0,
             "bot": 0,
-            "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerReady": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
@@ -1633,9 +1631,9 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/757",
             "createdAt": "2026-12-31T05:43:21Z",
-            "updatedAt": "2026-12-31T15:17:42Z",
+            "updatedAt": "2026-12-31T20:01:49Z",
             "isPR": true,
-            "draft": true,
+            "draft": false,
             "labels": [
               "bug"
             ],
@@ -1648,7 +1646,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/issues/756",
             "createdAt": "2026-12-31T03:27:25Z",
-            "updatedAt": "2026-12-31T05:43:23Z",
+            "updatedAt": "2026-12-31T18:38:09Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -2740,8 +2738,8 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 6,
-            "owner": 6,
+            "total": 7,
+            "owner": 7,
             "external": 0,
             "bot": 0
           },
@@ -2756,13 +2754,28 @@
           }
         },
         "page": {
-          "fetched": 7,
+          "fetched": 8,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 102,
+            "title": "Failover between two providers: cover check-gateway and recursive routes",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/routeros-skills/issues/102",
+            "createdAt": "2026-12-31T17:57:34Z",
+            "updatedAt": "2026-12-31T17:57:34Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "skill:new"
+            ],
+            "milestone": null
+          },
           {
             "number": 101,
             "title": "routeros-cmr: re-ground on the 7.26 release candidates (pairing fixed in beta8, controller policy)",
@@ -2873,7 +2886,7 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 6,
+        "totalIssues": 7,
         "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
@@ -3237,29 +3250,72 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 1,
-            "owner": 1,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 2,
+            "owner": 2,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 2,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 1,
+          "fetched": 4,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 13,
+            "title": "Compare Haiku with and without a failover skill on two-isps",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/pull/13",
+            "createdAt": "2026-12-31T21:22:36Z",
+            "updatedAt": "2026-12-31T21:31:41Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
+          {
+            "number": 12,
+            "title": "Add research notes on what helps agents with RouterOS",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/pull/12",
+            "createdAt": "2026-12-31T18:02:02Z",
+            "updatedAt": "2026-12-31T18:02:27Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [
+              "skip-review"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 11,
+            "title": "Get data that can tell setups apart",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/bench-routeros-tools/issues/11",
+            "createdAt": "2026-12-31T17:57:49Z",
+            "updatedAt": "2026-12-31T17:57:49Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "enhancement"
+            ],
+            "milestone": null
+          },
           {
             "number": 2,
             "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",
@@ -3281,8 +3337,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 1,
-        "totalPRs": 0,
+        "totalIssues": 2,
+        "totalPRs": 2,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3317,36 +3373,23 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 8,
+          "fetched": 7,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 33,
-            "title": "feat(romon): T1 reviewed and promoted — WinBox terminal",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/m2ir/pull/33",
-            "createdAt": "2026-12-31T07:14:04Z",
-            "updatedAt": "2026-12-31T07:35:37Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 26,
             "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
@@ -3445,7 +3488,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 7,
-        "totalPRs": 1,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3553,13 +3596,13 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 45,
-            "title": "chore(deps-dev): Bump the bun group across 1 directory with 5 updates",
+            "number": 46,
+            "title": "chore(deps-dev): Bump the bun group across 1 directory with 6 updates",
             "author": "dependabot[bot]",
             "authorClass": "bot",
-            "url": "https://github.com/tikoci/tzsp-sniff/pull/45",
-            "createdAt": "2026-12-17T19:34:56Z",
-            "updatedAt": "2026-12-24T19:34:26Z",
+            "url": "https://github.com/tikoci/tzsp-sniff/pull/46",
+            "createdAt": "2026-12-31T19:34:20Z",
+            "updatedAt": "2026-12-31T19:34:21Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -3588,7 +3631,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/pull/42",
             "createdAt": "2026-12-10T19:34:40Z",
-            "updatedAt": "2026-12-24T19:34:09Z",
+            "updatedAt": "2026-12-31T19:34:07Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -4779,6 +4822,23 @@
       ],
       "urls": [
         "https://github.com/tikoci/mikrotik-gpl/actions"
+      ]
+    },
+    {
+      "id": "work-maintainer-prs:centrs",
+      "rule": "work-maintainer-prs",
+      "severity": "pending",
+      "category": "work",
+      "repos": [
+        "centrs"
+      ],
+      "summary": "centrs: 1 open maintainer PR",
+      "detail": "In-flight maintainer pull requests (ready for review unless marked draft). Tracks ongoing work, not problems.",
+      "evidence": [
+        "repos.centrs.work.counts.prs.ownerReady=1"
+      ],
+      "urls": [
+        "https://github.com/tikoci/centrs/pulls"
       ]
     },
     {

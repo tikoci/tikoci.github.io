@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "tzsp-sniff",
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,13 +33,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 45,
-        "title": "chore(deps-dev): Bump the bun group across 1 directory with 5 updates",
+        "number": 46,
+        "title": "chore(deps-dev): Bump the bun group across 1 directory with 6 updates",
         "author": "dependabot[bot]",
         "authorClass": "bot",
-        "url": "https://github.com/tikoci/tzsp-sniff/pull/45",
-        "createdAt": "2026-12-17T19:34:56Z",
-        "updatedAt": "2026-12-24T19:34:26Z",
+        "url": "https://github.com/tikoci/tzsp-sniff/pull/46",
+        "createdAt": "2026-12-31T19:34:20Z",
+        "updatedAt": "2026-12-31T19:34:21Z",
         "isPR": true,
         "draft": false,
         "labels": [
@@ -68,7 +68,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/tzsp-sniff/pull/42",
         "createdAt": "2026-12-10T19:34:40Z",
-        "updatedAt": "2026-12-24T19:34:09Z",
+        "updatedAt": "2026-12-31T19:34:07Z",
         "isPR": true,
         "draft": false,
         "labels": [

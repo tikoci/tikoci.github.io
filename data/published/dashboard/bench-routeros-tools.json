@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "bench-routeros-tools",
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,72 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 1,
-        "owner": 1,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 2,
+        "owner": 2,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 1,
+      "fetched": 4,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 13,
+        "title": "Compare Haiku with and without a failover skill on two-isps",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/13",
+        "createdAt": "2026-12-31T21:22:36Z",
+        "updatedAt": "2026-12-31T21:31:41Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 12,
+        "title": "Add research notes on what helps agents with RouterOS",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/pull/12",
+        "createdAt": "2026-12-31T18:02:02Z",
+        "updatedAt": "2026-12-31T18:02:27Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [
+          "skip-review"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 11,
+        "title": "Get data that can tell setups apart",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/bench-routeros-tools/issues/11",
+        "createdAt": "2026-12-31T17:57:49Z",
+        "updatedAt": "2026-12-31T17:57:49Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
       {
         "number": 2,
         "title": "Roadmap: wiresage condition, gold-set expansion, muse backend, Tier-2 device run",

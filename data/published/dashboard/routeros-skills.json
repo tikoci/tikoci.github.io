@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 6,
-        "owner": 6,
+        "total": 7,
+        "owner": 7,
         "external": 0,
         "bot": 0
       },
@@ -25,13 +25,28 @@
       }
     },
     "page": {
-      "fetched": 7,
+      "fetched": 8,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 102,
+        "title": "Failover between two providers: cover check-gateway and recursive routes",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-skills/issues/102",
+        "createdAt": "2026-12-31T17:57:34Z",
+        "updatedAt": "2026-12-31T17:57:34Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "skill:new"
+        ],
+        "milestone": null
+      },
       {
         "number": 101,
         "title": "routeros-cmr: re-ground on the 7.26 release candidates (pairing fixed in beta8, controller policy)",

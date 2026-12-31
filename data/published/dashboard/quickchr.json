@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "quickchr",
-  "generatedAt": "2026-12-31T15:21:15.010Z",
+  "generatedAt": "2026-12-31T21:53:31.976Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -77,8 +77,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 48,
-        "owner": 48,
+        "total": 49,
+        "owner": 49,
         "external": 0,
         "bot": 0
       },
@@ -93,13 +93,30 @@
       }
     },
     "page": {
-      "fetched": 49,
+      "fetched": 50,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 486,
+        "title": "Lab: does scriptable safe mode undo a change that cuts off its own access?",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/quickchr/issues/486",
+        "createdAt": "2026-12-31T17:57:36Z",
+        "updatedAt": "2026-12-31T18:00:23Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "area:examples",
+          "P2",
+          "research"
+        ],
+        "milestone": null
+      },
       {
         "number": 485,
         "title": "fix(cli): document --via console in exec help and validate --via values",
