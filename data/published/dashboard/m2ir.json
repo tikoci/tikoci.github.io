@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2026-12-31T06:34:47.811Z",
+  "generatedAt": "2026-12-31T15:21:15.010Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,36 @@
         "bot": 0
       },
       "prs": {
-        "total": 0,
-        "owner": 0,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 7,
+      "fetched": 8,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 33,
+        "title": "feat(romon): T1 reviewed and promoted — WinBox terminal",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/m2ir/pull/33",
+        "createdAt": "2026-12-31T07:14:04Z",
+        "updatedAt": "2026-12-31T07:35:37Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 26,
         "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",

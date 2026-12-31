@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "lsp-routeros-ts",
-  "generatedAt": "2026-12-31T06:34:47.811Z",
+  "generatedAt": "2026-12-31T15:21:15.010Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,13 +33,29 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 46,
-        "title": "build(deps-dev): bump the bun-root group with 6 updates",
+        "number": 48,
+        "title": "build(deps-dev): bump the bun-root group across 1 directory with 7 updates",
         "author": "dependabot[bot]",
         "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/46",
-        "createdAt": "2026-12-24T08:23:24Z",
-        "updatedAt": "2026-12-24T08:23:30Z",
+        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/48",
+        "createdAt": "2026-12-31T08:23:33Z",
+        "updatedAt": "2026-12-31T08:23:38Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "javascript"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 47,
+        "title": "build(deps): bump the bun-server group across 1 directory with 4 updates",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/47",
+        "createdAt": "2026-12-31T08:23:14Z",
+        "updatedAt": "2026-12-31T08:23:21Z",
         "isPR": true,
         "draft": false,
         "labels": [
@@ -55,23 +71,7 @@
         "authorClass": "bot",
         "url": "https://github.com/tikoci/lsp-routeros-ts/pull/45",
         "createdAt": "2026-12-24T08:23:01Z",
-        "updatedAt": "2026-12-24T08:23:09Z",
-        "isPR": true,
-        "draft": false,
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "milestone": null
-      },
-      {
-        "number": 44,
-        "title": "build(deps): bump the bun-server group in /server with 3 updates",
-        "author": "dependabot[bot]",
-        "authorClass": "bot",
-        "url": "https://github.com/tikoci/lsp-routeros-ts/pull/44",
-        "createdAt": "2026-12-24T08:23:00Z",
-        "updatedAt": "2026-12-24T08:23:07Z",
+        "updatedAt": "2026-12-31T08:23:02Z",
         "isPR": true,
         "draft": false,
         "labels": [

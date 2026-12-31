@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:34:47.811Z",
+  "generatedAt": "2026-12-31T15:21:15.010Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4868
+    "rateLimitRemaining": 4869
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -139,9 +139,9 @@
             "headBranch": "main",
             "headSha": "31c61532d4877525514a2fa8a1acd0d046b20643",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T11:30:47Z",
-            "lastUpdatedAt": "2026-12-30T11:32:16Z",
-            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/52740892119",
+            "runStartedAt": "2026-12-31T11:54:05Z",
+            "lastUpdatedAt": "2026-12-31T11:55:49Z",
+            "lastUrl": "https://github.com/tikoci/restraml/actions/runs/52959884930",
             "isHead": true
           },
           {
@@ -455,9 +455,9 @@
             "headBranch": "main",
             "headSha": "22bd30486d9764a071041580c2589a59a554d389",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T11:36:52Z",
-            "lastUpdatedAt": "2026-12-30T11:37:12Z",
-            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/52741859544",
+            "runStartedAt": "2026-12-31T11:58:14Z",
+            "lastUpdatedAt": "2026-12-31T11:58:33Z",
+            "lastUrl": "https://github.com/tikoci/mikropkl/actions/runs/52960427838",
             "isHead": true
           },
           {
@@ -821,9 +821,9 @@
             "headBranch": "main",
             "headSha": "5d872429c9ad5da97b886e501fb1276369f976ac",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T11:54:34Z",
-            "lastUpdatedAt": "2026-12-30T11:54:47Z",
-            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52744606569",
+            "runStartedAt": "2026-12-31T12:21:37Z",
+            "lastUpdatedAt": "2026-12-31T12:21:49Z",
+            "lastUrl": "https://github.com/tikoci/quickchr/actions/runs/52963703877",
             "isHead": true
           }
         ]
@@ -1590,12 +1590,12 @@
             "conclusion": "success",
             "lastConclusion": "success",
             "headBranch": "main",
-            "headSha": "8601eea4e99ec55338771edf379f5a9552397f63",
+            "headSha": "101ebee8cc2349f5ee8b0af1610f10e620f0dd0a",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T12:58:40Z",
-            "lastUpdatedAt": "2026-12-30T13:39:05Z",
-            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52754876232",
-            "isHead": false
+            "runStartedAt": "2026-12-31T13:18:17Z",
+            "lastUpdatedAt": "2026-12-31T14:01:49Z",
+            "lastUrl": "https://github.com/tikoci/centrs/actions/runs/52971690676",
+            "isHead": true
           }
         ]
       },
@@ -1633,7 +1633,7 @@
             "authorClass": "owner",
             "url": "https://github.com/tikoci/centrs/pull/757",
             "createdAt": "2026-12-31T05:43:21Z",
-            "updatedAt": "2026-12-31T06:17:04Z",
+            "updatedAt": "2026-12-31T15:17:42Z",
             "isPR": true,
             "draft": true,
             "labels": [
@@ -2135,13 +2135,29 @@
         "pullsEnriched": true,
         "items": [
           {
-            "number": 46,
-            "title": "build(deps-dev): bump the bun-root group with 6 updates",
+            "number": 48,
+            "title": "build(deps-dev): bump the bun-root group across 1 directory with 7 updates",
             "author": "dependabot[bot]",
             "authorClass": "bot",
-            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/46",
-            "createdAt": "2026-12-24T08:23:24Z",
-            "updatedAt": "2026-12-24T08:23:30Z",
+            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/48",
+            "createdAt": "2026-12-31T08:23:33Z",
+            "updatedAt": "2026-12-31T08:23:38Z",
+            "isPR": true,
+            "draft": false,
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 47,
+            "title": "build(deps): bump the bun-server group across 1 directory with 4 updates",
+            "author": "dependabot[bot]",
+            "authorClass": "bot",
+            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/47",
+            "createdAt": "2026-12-31T08:23:14Z",
+            "updatedAt": "2026-12-31T08:23:21Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -2157,23 +2173,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/lsp-routeros-ts/pull/45",
             "createdAt": "2026-12-24T08:23:01Z",
-            "updatedAt": "2026-12-24T08:23:09Z",
-            "isPR": true,
-            "draft": false,
-            "labels": [
-              "dependencies",
-              "javascript"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 44,
-            "title": "build(deps): bump the bun-server group in /server with 3 updates",
-            "author": "dependabot[bot]",
-            "authorClass": "bot",
-            "url": "https://github.com/tikoci/lsp-routeros-ts/pull/44",
-            "createdAt": "2026-12-24T08:23:00Z",
-            "updatedAt": "2026-12-24T08:23:07Z",
+            "updatedAt": "2026-12-31T08:23:02Z",
             "isPR": true,
             "draft": false,
             "labels": [
@@ -3317,23 +3317,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 7,
+          "fetched": 8,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 33,
+            "title": "feat(romon): T1 reviewed and promoted — WinBox terminal",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/pull/33",
+            "createdAt": "2026-12-31T07:14:04Z",
+            "updatedAt": "2026-12-31T07:35:37Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 26,
             "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
@@ -3432,7 +3445,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 7,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3505,9 +3518,9 @@
             "headBranch": "main",
             "headSha": "d34f657b36142e1b21c23689b6841cc15987ef91",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T12:01:36Z",
-            "lastUpdatedAt": "2026-12-30T12:03:56Z",
-            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/52745706538",
+            "runStartedAt": "2026-12-31T12:32:02Z",
+            "lastUpdatedAt": "2026-12-31T12:34:20Z",
+            "lastUrl": "https://github.com/tikoci/tzsp-sniff/actions/runs/52965172596",
             "isHead": true
           }
         ]
@@ -3591,7 +3604,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/tzsp-sniff/issues/41",
             "createdAt": "2026-12-08T15:45:45Z",
-            "updatedAt": "2026-12-30T12:03:54Z",
+            "updatedAt": "2026-12-31T12:34:18Z",
             "isPR": false,
             "draft": null,
             "labels": [],
@@ -3780,9 +3793,9 @@
             "headBranch": "main",
             "headSha": "1971d8d211a40b79d3095d981fac2a0128cde97c",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T14:28:27Z",
-            "lastUpdatedAt": "2026-12-30T14:28:48Z",
-            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/52770118894",
+            "runStartedAt": "2026-12-31T14:40:39Z",
+            "lastUpdatedAt": "2026-12-31T14:41:06Z",
+            "lastUrl": "https://github.com/tikoci/app-t3code/actions/runs/52983627448",
             "isHead": true
           },
           {
@@ -3853,7 +3866,7 @@
             "authorClass": "bot",
             "url": "https://github.com/tikoci/app-t3code/issues/91",
             "createdAt": "2026-12-22T14:14:58Z",
-            "updatedAt": "2026-12-30T14:28:45Z",
+            "updatedAt": "2026-12-31T14:41:02Z",
             "isPR": false,
             "draft": null,
             "labels": [
@@ -4519,7 +4532,7 @@
         "repos.app-t3code.ci.workflows[freshness].headSha=1971d8d211a40b79d3095d981fac2a0128cde97c"
       ],
       "urls": [
-        "https://github.com/tikoci/app-t3code/actions/runs/52770118894"
+        "https://github.com/tikoci/app-t3code/actions/runs/52983627448"
       ]
     },
     {
@@ -4627,7 +4640,7 @@
         "repos.tzsp-sniff.ci.workflows[Nightly].headSha=d34f657b36142e1b21c23689b6841cc15987ef91"
       ],
       "urls": [
-        "https://github.com/tikoci/tzsp-sniff/actions/runs/52745706538"
+        "https://github.com/tikoci/tzsp-sniff/actions/runs/52965172596"
       ]
     },
     {
@@ -4800,24 +4813,6 @@
       ],
       "urls": [
         "https://github.com/tikoci/restraml/pulls"
-      ]
-    },
-    {
-      "id": "ci-run-not-head:centrs:QA",
-      "rule": "ci-run-not-head",
-      "severity": "info",
-      "category": "ci",
-      "repos": [
-        "centrs"
-      ],
-      "summary": "centrs: QA latest run is not on the current head commit",
-      "detail": "The latest default-branch run tested an older commit than the branch head. Its verdict (pass or fail) may not describe the current tree — e.g. CI has not run since the last push.",
-      "evidence": [
-        "repos.centrs.ci.workflows[QA].headSha=8601eea4e99ec55338771edf379f5a9552397f63",
-        "repos.centrs.ci.headSha=101ebee8cc2349f5ee8b0af1610f10e620f0dd0a"
-      ],
-      "urls": [
-        "https://github.com/tikoci/centrs/actions/runs/52754876232"
       ]
     },
     {
