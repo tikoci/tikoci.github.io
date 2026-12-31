@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T23:41:07.299Z",
+  "generatedAt": "2026-12-31T06:34:47.811Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4865
+    "rateLimitRemaining": 4868
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -635,9 +635,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-30T05:21:29Z",
-            "lastUpdatedAt": "2026-12-30T05:21:50Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/52686071345",
+            "runStartedAt": "2026-12-31T05:23:43Z",
+            "lastUpdatedAt": "2026-12-31T05:24:20Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/52908182710",
             "isHead": true
           }
         ]
@@ -1603,29 +1603,86 @@
         "state": "ok",
         "counts": {
           "issues": {
-            "total": 11,
-            "owner": 11,
+            "total": 13,
+            "owner": 13,
             "external": 0,
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 11,
+          "fetched": 14,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 757,
+            "title": "fix(execute): report a script that stops without a location as failed (#756)",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/pull/757",
+            "createdAt": "2026-12-31T05:43:21Z",
+            "updatedAt": "2026-12-31T06:17:04Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [
+              "bug"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 756,
+            "title": "execute: a script that stops on an error without a location returns ok: true",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/756",
+            "createdAt": "2026-12-31T03:27:25Z",
+            "updatedAt": "2026-12-31T05:43:23Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "cmd-execute",
+              "proto-rest-api",
+              "proto-ssh",
+              "proto-native-api",
+              "agent-ready"
+            ],
+            "milestone": null
+          },
+          {
+            "number": 755,
+            "title": "execute/api: the parse check accepts `expected ,` rejections and refuses some valid scripts",
+            "author": "Amm0Bot",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/centrs/issues/755",
+            "createdAt": "2026-12-31T03:27:24Z",
+            "updatedAt": "2026-12-31T03:27:27Z",
+            "isPR": false,
+            "draft": null,
+            "labels": [
+              "bug",
+              "cmd-execute",
+              "cmd-explain",
+              "cmd-api",
+              "proto-rest-api",
+              "proto-ssh",
+              "proto-native-api",
+              "agent-ready"
+            ],
+            "milestone": null
+          },
           {
             "number": 754,
             "title": "Flaky on Windows: btest UDP loopback tests pick a port Windows will not bind (EACCES)",
@@ -1744,57 +1801,6 @@
               "proto-mac-telnet"
             ],
             "milestone": null
-          },
-          {
-            "number": 612,
-            "title": "CI: pilot snapshot-isolated CHR reuse for default integration fixtures",
-            "author": "Amm0Bot",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/612",
-            "createdAt": "2026-11-03T05:46:27Z",
-            "updatedAt": "2026-11-11T21:43:54Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "QA",
-              "CI",
-              "provider-quickchr"
-            ],
-            "milestone": null
-          },
-          {
-            "number": 517,
-            "title": "btest-client: EC-SRP5 auth fails only in the full integration suite (\"server confirmation did not verify\")",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/517",
-            "createdAt": "2026-10-18T03:01:25Z",
-            "updatedAt": "2026-11-12T00:15:13Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "bug",
-              "cmd-btest",
-              "QA",
-              "proto-btest",
-              "needs-research"
-            ],
-            "milestone": "horizon"
-          },
-          {
-            "number": 477,
-            "title": "text stdout is data: devices, settings, discover and explain still print Tips:/warnings on stdout",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/centrs/issues/477",
-            "createdAt": "2026-10-16T00:07:50Z",
-            "updatedAt": "2026-11-11T22:20:08Z",
-            "isPR": false,
-            "draft": null,
-            "labels": [
-              "enhancement"
-            ],
-            "milestone": "horizon"
           }
         ]
       },
@@ -1802,8 +1808,8 @@
         "state": "ok",
         "openIssues": 0,
         "openPRs": 0,
-        "totalIssues": 11,
-        "totalPRs": 0,
+        "totalIssues": 13,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
@@ -3311,36 +3317,23 @@
             "bot": 0
           },
           "prs": {
-            "total": 1,
-            "owner": 1,
+            "total": 0,
+            "owner": 0,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 1,
+            "ownerDraft": 0,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 8,
+          "fetched": 7,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
-          {
-            "number": 31,
-            "title": "feat(romon): W4 link lifetime and session slots measured",
-            "author": "mobileskyfi",
-            "authorClass": "owner",
-            "url": "https://github.com/tikoci/m2ir/pull/31",
-            "createdAt": "2026-12-30T21:31:26Z",
-            "updatedAt": "2026-12-30T21:32:24Z",
-            "isPR": true,
-            "draft": true,
-            "labels": [],
-            "milestone": null
-          },
           {
             "number": 26,
             "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
@@ -3439,7 +3432,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 7,
-        "totalPRs": 1,
+        "totalPRs": 0,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
