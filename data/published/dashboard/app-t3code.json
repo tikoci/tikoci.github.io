@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2027-01-01T11:14:51.407Z",
+  "generatedAt": "2027-01-01T18:55:00.716Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,57 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 16,
-        "owner": 15,
+        "total": 17,
+        "owner": 16,
         "external": 0,
         "bot": 1
       },
       "prs": {
-        "total": 1,
-        "owner": 0,
+        "total": 2,
+        "owner": 1,
         "external": 0,
         "bot": 1,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 1,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 17,
+      "fetched": 19,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 97,
+        "title": "Tell agents where they run: a note in /etc, and the basics they lack (#71)",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/pull/97",
+        "createdAt": "2027-01-01T18:15:50Z",
+        "updatedAt": "2027-01-01T18:15:57Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 96,
+        "title": "Support report: one redacted command to paste into an issue",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/96",
+        "createdAt": "2027-01-01T18:15:37Z",
+        "updatedAt": "2027-01-01T18:15:37Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "enhancement"
+        ],
+        "milestone": null
+      },
       {
         "number": 95,
         "title": "CI: Bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the actions group",
@@ -130,7 +158,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/71",
         "createdAt": "2026-11-25T20:34:11Z",
-        "updatedAt": "2026-11-25T20:34:11Z",
+        "updatedAt": "2027-01-01T18:15:39Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -223,7 +251,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/30",
         "createdAt": "2026-11-08T21:25:12Z",
-        "updatedAt": "2026-12-22T17:46:33Z",
+        "updatedAt": "2027-01-01T18:16:05Z",
         "isPR": false,
         "draft": null,
         "labels": [

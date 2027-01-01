@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2027-01-01T11:14:51.407Z",
+  "generatedAt": "2027-01-01T18:55:00.716Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,8 +9,8 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 8,
-        "owner": 7,
+        "total": 7,
+        "owner": 6,
         "external": 1,
         "bot": 0
       },
@@ -25,7 +25,7 @@
       }
     },
     "page": {
-      "fetched": 9,
+      "fetched": 8,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
@@ -33,13 +33,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 37,
-        "title": "feat(romon): R4 on the lab",
+        "number": 38,
+        "title": "feat(romon): R6 on the lab",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/pull/37",
-        "createdAt": "2027-01-01T03:03:51Z",
-        "updatedAt": "2027-01-01T03:03:58Z",
+        "url": "https://github.com/tikoci/m2ir/pull/38",
+        "createdAt": "2027-01-01T18:13:49Z",
+        "updatedAt": "2027-01-01T18:13:56Z",
         "isPR": true,
         "draft": true,
         "labels": [],
@@ -53,19 +53,6 @@
         "url": "https://github.com/tikoci/m2ir/issues/36",
         "createdAt": "2027-01-01T01:17:37Z",
         "updatedAt": "2027-01-01T01:17:37Z",
-        "isPR": false,
-        "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 26,
-        "title": "`/tool/romon/ssh`: ground the agent's SSH relay as a reference for RoMON",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/issues/26",
-        "createdAt": "2026-12-29T20:33:46Z",
-        "updatedAt": "2027-01-01T01:17:47Z",
         "isPR": false,
         "draft": null,
         "labels": [],

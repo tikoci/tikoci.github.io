@@ -1,5 +1,20 @@
 [
   {
+    "name": "netinstall",
+    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
+    "stars": 22,
+    "language": "Shell",
+    "topics": [
+      "containers",
+      "makefile",
+      "mikrotik",
+      "netinstall",
+      "routeros"
+    ],
+    "html_url": "https://github.com/tikoci/netinstall",
+    "category": "containers"
+  },
+  {
     "name": "rosetta",
     "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
     "stars": 63,
@@ -119,21 +134,6 @@
       "tikoci"
     ],
     "html_url": "https://github.com/tikoci/app-t3code",
-    "category": "containers"
-  },
-  {
-    "name": "netinstall",
-    "description": "Make RouterOS Netinstall easy!  Use a /container or `make` on desktop (even Mac), including automatic downloads",
-    "stars": 21,
-    "language": "Shell",
-    "topics": [
-      "containers",
-      "makefile",
-      "mikrotik",
-      "netinstall",
-      "routeros"
-    ],
-    "html_url": "https://github.com/tikoci/netinstall",
     "category": "containers"
   },
   {
