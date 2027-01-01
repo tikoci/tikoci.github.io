@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-skills",
-  "generatedAt": "2026-12-31T21:53:31.976Z",
+  "generatedAt": "2027-01-01T02:47:25.089Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -39,7 +39,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/routeros-skills/issues/102",
         "createdAt": "2026-12-31T17:57:34Z",
-        "updatedAt": "2026-12-31T17:57:34Z",
+        "updatedAt": "2026-12-31T22:20:33Z",
         "isPR": false,
         "draft": null,
         "labels": [

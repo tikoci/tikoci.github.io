@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "routeros-muse",
-  "generatedAt": "2026-12-31T21:53:31.976Z",
+  "generatedAt": "2027-01-01T02:47:25.089Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,36 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 0,
+        "total": 2,
+        "owner": 1,
         "external": 0,
         "bot": 1,
-        "ownerReady": 0,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 1,
+      "fetched": 2,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 12,
+        "title": "Call routeros-muse a proof of concept and point to app-t3code (D56)",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/routeros-muse/pull/12",
+        "createdAt": "2027-01-01T01:33:19Z",
+        "updatedAt": "2027-01-01T01:42:09Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [],
+        "milestone": null
+      },
       {
         "number": 11,
         "title": "Bump the bun group across 1 directory with 6 updates",

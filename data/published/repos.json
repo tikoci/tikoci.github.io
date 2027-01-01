@@ -1,5 +1,33 @@
 [
   {
+    "name": "rosetta",
+    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
+    "stars": 63,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "bun",
+      "claude-code",
+      "copilot",
+      "mcp",
+      "mcp-server",
+      "mikrotik",
+      "routeros",
+      "typescript"
+    ],
+    "html_url": "https://github.com/tikoci/rosetta",
+    "category": "ai"
+  },
+  {
+    "name": "routeros-muse",
+    "description": "RouterOS AI Console, for Meta Muse Code — applying coding agents and tooling to network management.  Prototype of web interface around TIKOCI RouterOS tooling, built as part of Meta Global AI Developer Hackathon '26.",
+    "stars": 2,
+    "language": "TypeScript",
+    "topics": [],
+    "html_url": "https://github.com/tikoci/routeros-muse",
+    "category": "ai"
+  },
+  {
     "name": "quickchr",
     "description": "`quickchr` - Fastest path to MikroTik RouterOS CHR instance for testing and scripts -– agent ready, human friendly",
     "stars": 13,
@@ -92,25 +120,6 @@
     ],
     "html_url": "https://github.com/tikoci/app-t3code",
     "category": "containers"
-  },
-  {
-    "name": "rosetta",
-    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
-    "stars": 62,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "bun",
-      "claude-code",
-      "copilot",
-      "mcp",
-      "mcp-server",
-      "mikrotik",
-      "routeros",
-      "typescript"
-    ],
-    "html_url": "https://github.com/tikoci/rosetta",
-    "category": "ai"
   },
   {
     "name": "netinstall",
@@ -246,15 +255,6 @@
     "topics": [],
     "html_url": "https://github.com/tikoci/enbeep",
     "category": "web-tools"
-  },
-  {
-    "name": "routeros-muse",
-    "description": "RouterOS AI Console, for Meta Muse Code — applying coding agents and tooling to network management.  Prototype of web interface around TIKOCI RouterOS tooling, built as part of Meta Global AI Developer Hackathon '26.",
-    "stars": 1,
-    "language": "TypeScript",
-    "topics": [],
-    "html_url": "https://github.com/tikoci/routeros-muse",
-    "category": "ai"
   },
   {
     "name": "serial2http",

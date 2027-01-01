@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2026-12-31T21:53:31.976Z",
+  "generatedAt": "2027-01-01T02:47:25.089Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,23 +15,39 @@
         "bot": 1
       },
       "prs": {
-        "total": 0,
+        "total": 1,
         "owner": 0,
         "external": 0,
-        "bot": 0,
+        "bot": 1,
         "ownerReady": 0,
         "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 16,
+      "fetched": 17,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 95,
+        "title": "CI: Bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the actions group",
+        "author": "dependabot[bot]",
+        "authorClass": "bot",
+        "url": "https://github.com/tikoci/app-t3code/pull/95",
+        "createdAt": "2027-01-01T01:01:43Z",
+        "updatedAt": "2027-01-01T01:01:44Z",
+        "isPR": true,
+        "draft": false,
+        "labels": [
+          "dependencies",
+          "github_actions"
+        ],
+        "milestone": null
+      },
       {
         "number": 93,
         "title": "A root shell runs programs from folders the app user can write",
