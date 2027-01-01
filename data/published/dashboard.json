@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T02:47:25.089Z",
+  "generatedAt": "2027-01-01T11:14:51.407Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -10,7 +10,7 @@
     "otherHttpCalls": 12,
     "maxConcurrency": 4,
     "timeoutMsPerRequest": 15000,
-    "rateLimitRemaining": 4871
+    "rateLimitRemaining": 4865
   },
   "sources": {
     "ros-current": "https://upgrade.mikrotik.com/routeros/NEWESTa7.<channel> (MikroTik upgrade feed; body \"<version> <build-ts>\")",
@@ -635,9 +635,9 @@
             "headBranch": "main",
             "headSha": "e39b57ff83873247ccd0a623ef8c2f2925d985da",
             "event": "schedule",
-            "runStartedAt": "2026-12-31T05:23:43Z",
-            "lastUpdatedAt": "2026-12-31T05:24:20Z",
-            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/52908182710",
+            "runStartedAt": "2027-01-01T05:45:03Z",
+            "lastUpdatedAt": "2027-01-01T05:45:20Z",
+            "lastUrl": "https://github.com/tikoci/fat-chr/actions/runs/53096249783",
             "isHead": true
           }
         ]
@@ -3353,23 +3353,36 @@
             "bot": 0
           },
           "prs": {
-            "total": 0,
-            "owner": 0,
+            "total": 1,
+            "owner": 1,
             "external": 0,
             "bot": 0,
             "ownerReady": 0,
-            "ownerDraft": 0,
+            "ownerDraft": 1,
             "draftUnknown": false
           }
         },
         "page": {
-          "fetched": 8,
+          "fetched": 9,
           "perPage": 100,
           "truncated": false,
           "countsAreLowerBounds": false
         },
         "pullsEnriched": true,
         "items": [
+          {
+            "number": 37,
+            "title": "feat(romon): R4 on the lab",
+            "author": "mobileskyfi",
+            "authorClass": "owner",
+            "url": "https://github.com/tikoci/m2ir/pull/37",
+            "createdAt": "2027-01-01T03:03:51Z",
+            "updatedAt": "2027-01-01T03:03:58Z",
+            "isPR": true,
+            "draft": true,
+            "labels": [],
+            "milestone": null
+          },
           {
             "number": 36,
             "title": "RoMON and WinBox terminal on RouterOS v6: one pass with a 6.49.23 target, after the v7 series",
@@ -3481,7 +3494,7 @@
         "openIssues": 1,
         "openPRs": 0,
         "totalIssues": 8,
-        "totalPRs": 0,
+        "totalPRs": 1,
         "truncated": false,
         "byLabel": {},
         "byMilestone": {},
