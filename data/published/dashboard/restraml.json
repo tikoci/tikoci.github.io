@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "restraml",
-  "generatedAt": "2027-01-02T00:46:15.529Z",
+  "generatedAt": "2027-01-02T07:47:49.196Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -187,7 +187,7 @@
         "authorClass": "external",
         "url": "https://github.com/tikoci/restraml/pull/133",
         "createdAt": "2026-12-25T19:09:53Z",
-        "updatedAt": "2026-12-25T23:02:56Z",
+        "updatedAt": "2027-01-02T06:03:08Z",
         "isPR": true,
         "draft": false,
         "labels": [],

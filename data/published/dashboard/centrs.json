@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2027-01-02T00:46:15.529Z",
+  "generatedAt": "2027-01-02T07:47:49.196Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -19,8 +19,8 @@
         "owner": 2,
         "external": 0,
         "bot": 1,
-        "ownerReady": 0,
-        "ownerDraft": 2,
+        "ownerReady": 2,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
@@ -39,9 +39,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/764",
         "createdAt": "2027-01-01T21:56:04Z",
-        "updatedAt": "2027-01-01T22:27:44Z",
+        "updatedAt": "2027-01-02T05:18:37Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -52,9 +52,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/pull/763",
         "createdAt": "2027-01-01T21:44:46Z",
-        "updatedAt": "2027-01-01T22:08:45Z",
+        "updatedAt": "2027-01-02T03:00:14Z",
         "isPR": true,
-        "draft": true,
+        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -83,7 +83,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/centrs/issues/761",
         "createdAt": "2027-01-01T21:20:33Z",
-        "updatedAt": "2027-01-01T21:44:48Z",
+        "updatedAt": "2027-01-02T02:49:31Z",
         "isPR": false,
         "draft": null,
         "labels": [
