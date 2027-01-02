@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2027-01-01T18:55:00.716Z",
+  "generatedAt": "2027-01-02T00:46:15.529Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -15,36 +15,23 @@
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 1,
+        "total": 0,
+        "owner": 0,
         "external": 0,
         "bot": 0,
         "ownerReady": 0,
-        "ownerDraft": 1,
+        "ownerDraft": 0,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 8,
+      "fetched": 7,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
-      {
-        "number": 38,
-        "title": "feat(romon): R6 on the lab",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/pull/38",
-        "createdAt": "2027-01-01T18:13:49Z",
-        "updatedAt": "2027-01-01T18:13:56Z",
-        "isPR": true,
-        "draft": true,
-        "labels": [],
-        "milestone": null
-      },
       {
         "number": 36,
         "title": "RoMON and WinBox terminal on RouterOS v6: one pass with a 6.49.23 target, after the v7 series",

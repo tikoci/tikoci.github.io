@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "centrs",
-  "generatedAt": "2027-01-01T18:55:00.716Z",
+  "generatedAt": "2027-01-02T00:46:15.529Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,29 +9,90 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 11,
-        "owner": 11,
+        "total": 13,
+        "owner": 13,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 1,
-        "owner": 0,
+        "total": 3,
+        "owner": 2,
         "external": 0,
         "bot": 1,
         "ownerReady": 0,
-        "ownerDraft": 0,
+        "ownerDraft": 2,
         "draftUnknown": false
       }
     },
     "page": {
-      "fetched": 12,
+      "fetched": 16,
       "perPage": 100,
       "truncated": false,
       "countsAreLowerBounds": false
     },
     "pullsEnriched": true,
     "items": [
+      {
+        "number": 764,
+        "title": "fix(api): judge an /execute script by its end marker (#762)",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/764",
+        "createdAt": "2027-01-01T21:56:04Z",
+        "updatedAt": "2027-01-01T22:27:44Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 763,
+        "title": "fix(execute): report a refused command over mac-telnet as failed (#761)",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/pull/763",
+        "createdAt": "2027-01-01T21:44:46Z",
+        "updatedAt": "2027-01-01T22:08:45Z",
+        "isPR": true,
+        "draft": true,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 762,
+        "title": "api: a failed /execute script can return ok: true, because api sends no end marker",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/762",
+        "createdAt": "2027-01-01T21:24:24Z",
+        "updatedAt": "2027-01-01T21:24:24Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "cmd-api",
+          "proto-rest-api",
+          "proto-native-api"
+        ],
+        "milestone": null
+      },
+      {
+        "number": 761,
+        "title": "execute over mac-telnet: a refused command returns ok: true, because a terminal gets no end marker",
+        "author": "Amm0Bot",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/centrs/issues/761",
+        "createdAt": "2027-01-01T21:20:33Z",
+        "updatedAt": "2027-01-01T21:44:48Z",
+        "isPR": false,
+        "draft": null,
+        "labels": [
+          "bug",
+          "cmd-execute",
+          "proto-mac-telnet"
+        ],
+        "milestone": null
+      },
       {
         "number": 760,
         "title": "build(deps-dev): bump the npm group with 2 updates",
