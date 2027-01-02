@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "m2ir",
-  "generatedAt": "2027-01-02T15:24:19.327Z",
+  "generatedAt": "2027-01-02T20:47:56.029Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -33,13 +33,13 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 39,
-        "title": "feat(romon): W6 and R6b reviewed and promoted",
+        "number": 40,
+        "title": "feat(romon): 7.26rc4 and 6.49.24 reviewed and promoted",
         "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/m2ir/pull/39",
-        "createdAt": "2027-01-02T04:22:07Z",
-        "updatedAt": "2027-01-02T05:48:52Z",
+        "url": "https://github.com/tikoci/m2ir/pull/40",
+        "createdAt": "2027-01-02T19:31:10Z",
+        "updatedAt": "2027-01-02T19:32:01Z",
         "isPR": true,
         "draft": true,
         "labels": [],

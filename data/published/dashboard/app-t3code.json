@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repo": "app-t3code",
-  "generatedAt": "2027-01-02T15:24:19.327Z",
+  "generatedAt": "2027-01-02T20:47:56.029Z",
   "collection": {
     "mode": "fresh",
     "cacheWrittenAt": null
@@ -9,17 +9,17 @@
   "work": {
     "counts": {
       "issues": {
-        "total": 17,
-        "owner": 17,
+        "total": 18,
+        "owner": 18,
         "external": 0,
         "bot": 0
       },
       "prs": {
-        "total": 2,
-        "owner": 2,
+        "total": 1,
+        "owner": 1,
         "external": 0,
         "bot": 0,
-        "ownerReady": 2,
+        "ownerReady": 1,
         "ownerDraft": 0,
         "draftUnknown": false
       }
@@ -33,15 +33,28 @@
     "pullsEnriched": true,
     "items": [
       {
-        "number": 105,
-        "title": "Image: no setuid or setgid programs",
-        "author": "Amm0Bot",
+        "number": 108,
+        "title": "VM: agent note, open lab network, and a link for the desktop app",
+        "author": "mobileskyfi",
         "authorClass": "owner",
-        "url": "https://github.com/tikoci/app-t3code/pull/105",
-        "createdAt": "2027-01-02T06:04:25Z",
-        "updatedAt": "2027-01-02T15:06:15Z",
+        "url": "https://github.com/tikoci/app-t3code/pull/108",
+        "createdAt": "2027-01-02T18:16:39Z",
+        "updatedAt": "2027-01-02T20:34:40Z",
         "isPR": true,
         "draft": false,
+        "labels": [],
+        "milestone": null
+      },
+      {
+        "number": 107,
+        "title": "VM: tell agents where they run, and make what they start reachable",
+        "author": "mobileskyfi",
+        "authorClass": "owner",
+        "url": "https://github.com/tikoci/app-t3code/issues/107",
+        "createdAt": "2027-01-02T17:52:44Z",
+        "updatedAt": "2027-01-02T18:16:41Z",
+        "isPR": false,
+        "draft": null,
         "labels": [],
         "milestone": null
       },
@@ -65,22 +78,9 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/101",
         "createdAt": "2027-01-01T22:02:36Z",
-        "updatedAt": "2027-01-01T22:10:11Z",
+        "updatedAt": "2027-01-02T20:11:31Z",
         "isPR": false,
         "draft": null,
-        "labels": [],
-        "milestone": null
-      },
-      {
-        "number": 98,
-        "title": "VM: run app-t3code in UTM (preview, not released)",
-        "author": "mobileskyfi",
-        "authorClass": "owner",
-        "url": "https://github.com/tikoci/app-t3code/pull/98",
-        "createdAt": "2027-01-01T20:58:37Z",
-        "updatedAt": "2027-01-02T14:58:02Z",
-        "isPR": true,
-        "draft": false,
         "labels": [],
         "milestone": null
       },
@@ -243,7 +243,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/30",
         "createdAt": "2026-11-08T21:25:12Z",
-        "updatedAt": "2027-01-02T14:54:09Z",
+        "updatedAt": "2027-01-02T17:52:46Z",
         "isPR": false,
         "draft": null,
         "labels": [
@@ -258,7 +258,7 @@
         "authorClass": "owner",
         "url": "https://github.com/tikoci/app-t3code/issues/29",
         "createdAt": "2026-11-08T21:25:10Z",
-        "updatedAt": "2027-01-02T15:03:21Z",
+        "updatedAt": "2027-01-02T17:08:51Z",
         "isPR": false,
         "draft": null,
         "labels": [
